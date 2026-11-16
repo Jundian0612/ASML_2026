@@ -6,6 +6,10 @@ This repository is used to organize course materials, assignments, notes, and re
 
 * [ASML 2026 Course Website](https://chtsao.gitlab.io/asml26/)
 
+## Project Presentation
+
+* [NBA Machine Learning Project Proposal (Overleaf)](https://www.overleaf.com/project/6afa58dfdc4c574be1cad050/share#3e5d3f05ea0ca98eb59f8d84241c6592d9580fec225537b3)
+
 ## Repository Contents
 
 This repository may include:
