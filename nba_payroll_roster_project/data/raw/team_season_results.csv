@@ -1,0 +1,181 @@
+season,team,wins,losses
+2020-21,Philadelphia 76ers,49,23
+2020-21,Brooklyn Nets,48,24
+2020-21,Milwaukee Bucks,46,26
+2020-21,New York Knicks,41,31
+2020-21,Atlanta Hawks,41,31
+2020-21,Miami Heat,40,32
+2020-21,Boston Celtics,36,36
+2020-21,Washington Wizards,34,38
+2020-21,Indiana Pacers,34,38
+2020-21,Charlotte Hornets,33,39
+2020-21,Chicago Bulls,31,41
+2020-21,Toronto Raptors,27,45
+2020-21,Cleveland Cavaliers,22,50
+2020-21,Orlando Magic,21,51
+2020-21,Detroit Pistons,20,52
+2020-21,Utah Jazz,52,20
+2020-21,Phoenix Suns,51,21
+2020-21,Denver Nuggets,47,25
+2020-21,Los Angeles Clippers,47,25
+2020-21,Dallas Mavericks,42,30
+2020-21,Portland Trail Blazers,42,30
+2020-21,Los Angeles Lakers,42,30
+2020-21,Golden State Warriors,39,33
+2020-21,Memphis Grizzlies,38,34
+2020-21,San Antonio Spurs,33,39
+2020-21,New Orleans Pelicans,31,41
+2020-21,Sacramento Kings,31,41
+2020-21,Minnesota Timberwolves,23,49
+2020-21,Oklahoma City Thunder,22,50
+2020-21,Houston Rockets,17,55
+2020-21,Atlantic Division,Atlantic Division,Atlantic Division
+2020-21,Central Division,Central Division,Central Division
+2020-21,Southeast Division,Southeast Division,Southeast Division
+2020-21,Northwest Division,Northwest Division,Northwest Division
+2020-21,Pacific Division,Pacific Division,Pacific Division
+2020-21,Southwest Division,Southwest Division,Southwest Division
+2021-22,Miami Heat,53,29
+2021-22,Boston Celtics,51,31
+2021-22,Milwaukee Bucks,51,31
+2021-22,Philadelphia 76ers,51,31
+2021-22,Toronto Raptors,48,34
+2021-22,Chicago Bulls,46,36
+2021-22,Brooklyn Nets,44,38
+2021-22,Cleveland Cavaliers,44,38
+2021-22,Atlanta Hawks,43,39
+2021-22,Charlotte Hornets,43,39
+2021-22,New York Knicks,37,45
+2021-22,Washington Wizards,35,47
+2021-22,Indiana Pacers,25,57
+2021-22,Detroit Pistons,23,59
+2021-22,Orlando Magic,22,60
+2021-22,Phoenix Suns,64,18
+2021-22,Memphis Grizzlies,56,26
+2021-22,Golden State Warriors,53,29
+2021-22,Dallas Mavericks,52,30
+2021-22,Utah Jazz,49,33
+2021-22,Denver Nuggets,48,34
+2021-22,Minnesota Timberwolves,46,36
+2021-22,Los Angeles Clippers,42,40
+2021-22,New Orleans Pelicans,36,46
+2021-22,San Antonio Spurs,34,48
+2021-22,Los Angeles Lakers,33,49
+2021-22,Sacramento Kings,30,52
+2021-22,Portland Trail Blazers,27,55
+2021-22,Oklahoma City Thunder,24,58
+2021-22,Houston Rockets,20,62
+2021-22,Atlantic Division,Atlantic Division,Atlantic Division
+2021-22,Central Division,Central Division,Central Division
+2021-22,Southeast Division,Southeast Division,Southeast Division
+2021-22,Northwest Division,Northwest Division,Northwest Division
+2021-22,Pacific Division,Pacific Division,Pacific Division
+2021-22,Southwest Division,Southwest Division,Southwest Division
+2022-23,Milwaukee Bucks,58,24
+2022-23,Boston Celtics,57,25
+2022-23,Philadelphia 76ers,54,28
+2022-23,Cleveland Cavaliers,51,31
+2022-23,New York Knicks,47,35
+2022-23,Brooklyn Nets,45,37
+2022-23,Miami Heat,44,38
+2022-23,Atlanta Hawks,41,41
+2022-23,Toronto Raptors,41,41
+2022-23,Chicago Bulls,40,42
+2022-23,Indiana Pacers,35,47
+2022-23,Washington Wizards,35,47
+2022-23,Orlando Magic,34,48
+2022-23,Charlotte Hornets,27,55
+2022-23,Detroit Pistons,17,65
+2022-23,Denver Nuggets,53,29
+2022-23,Memphis Grizzlies,51,31
+2022-23,Sacramento Kings,48,34
+2022-23,Phoenix Suns,45,37
+2022-23,Los Angeles Clippers,44,38
+2022-23,Golden State Warriors,44,38
+2022-23,Los Angeles Lakers,43,39
+2022-23,Minnesota Timberwolves,42,40
+2022-23,New Orleans Pelicans,42,40
+2022-23,Oklahoma City Thunder,40,42
+2022-23,Dallas Mavericks,38,44
+2022-23,Utah Jazz,37,45
+2022-23,Portland Trail Blazers,33,49
+2022-23,Houston Rockets,22,60
+2022-23,San Antonio Spurs,22,60
+2022-23,Atlantic Division,Atlantic Division,Atlantic Division
+2022-23,Central Division,Central Division,Central Division
+2022-23,Southeast Division,Southeast Division,Southeast Division
+2022-23,Northwest Division,Northwest Division,Northwest Division
+2022-23,Pacific Division,Pacific Division,Pacific Division
+2022-23,Southwest Division,Southwest Division,Southwest Division
+2023-24,Boston Celtics,64,18
+2023-24,New York Knicks,50,32
+2023-24,Milwaukee Bucks,49,33
+2023-24,Cleveland Cavaliers,48,34
+2023-24,Orlando Magic,47,35
+2023-24,Indiana Pacers,47,35
+2023-24,Philadelphia 76ers,47,35
+2023-24,Miami Heat,46,36
+2023-24,Chicago Bulls,39,43
+2023-24,Atlanta Hawks,36,46
+2023-24,Brooklyn Nets,32,50
+2023-24,Toronto Raptors,25,57
+2023-24,Charlotte Hornets,21,61
+2023-24,Washington Wizards,15,67
+2023-24,Detroit Pistons,14,68
+2023-24,Oklahoma City Thunder,57,25
+2023-24,Denver Nuggets,57,25
+2023-24,Minnesota Timberwolves,56,26
+2023-24,Los Angeles Clippers,51,31
+2023-24,Dallas Mavericks,50,32
+2023-24,Phoenix Suns,49,33
+2023-24,New Orleans Pelicans,49,33
+2023-24,Los Angeles Lakers,47,35
+2023-24,Sacramento Kings,46,36
+2023-24,Golden State Warriors,46,36
+2023-24,Houston Rockets,41,41
+2023-24,Utah Jazz,31,51
+2023-24,Memphis Grizzlies,27,55
+2023-24,San Antonio Spurs,22,60
+2023-24,Portland Trail Blazers,21,61
+2023-24,Atlantic Division,Atlantic Division,Atlantic Division
+2023-24,Central Division,Central Division,Central Division
+2023-24,Southeast Division,Southeast Division,Southeast Division
+2023-24,Northwest Division,Northwest Division,Northwest Division
+2023-24,Pacific Division,Pacific Division,Pacific Division
+2023-24,Southwest Division,Southwest Division,Southwest Division
+2024-25,Cleveland Cavaliers,64,18
+2024-25,Boston Celtics,61,21
+2024-25,New York Knicks,51,31
+2024-25,Indiana Pacers,50,32
+2024-25,Milwaukee Bucks,48,34
+2024-25,Detroit Pistons,44,38
+2024-25,Orlando Magic,41,41
+2024-25,Atlanta Hawks,40,42
+2024-25,Chicago Bulls,39,43
+2024-25,Miami Heat,37,45
+2024-25,Toronto Raptors,30,52
+2024-25,Brooklyn Nets,26,56
+2024-25,Philadelphia 76ers,24,58
+2024-25,Charlotte Hornets,19,63
+2024-25,Washington Wizards,18,64
+2024-25,Oklahoma City Thunder,68,14
+2024-25,Houston Rockets,52,30
+2024-25,Los Angeles Lakers,50,32
+2024-25,Denver Nuggets,50,32
+2024-25,Los Angeles Clippers,50,32
+2024-25,Minnesota Timberwolves,49,33
+2024-25,Golden State Warriors,48,34
+2024-25,Memphis Grizzlies,48,34
+2024-25,Sacramento Kings,40,42
+2024-25,Dallas Mavericks,39,43
+2024-25,Phoenix Suns,36,46
+2024-25,Portland Trail Blazers,36,46
+2024-25,San Antonio Spurs,34,48
+2024-25,New Orleans Pelicans,21,61
+2024-25,Utah Jazz,17,65
+2024-25,Atlantic Division,Atlantic Division,Atlantic Division
+2024-25,Central Division,Central Division,Central Division
+2024-25,Southeast Division,Southeast Division,Southeast Division
+2024-25,Northwest Division,Northwest Division,Northwest Division
+2024-25,Pacific Division,Pacific Division,Pacific Division
+2024-25,Southwest Division,Southwest Division,Southwest Division
