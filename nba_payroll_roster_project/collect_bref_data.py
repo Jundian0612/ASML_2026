@@ -23,11 +23,13 @@ RAW.mkdir(parents=True, exist_ok=True)
 CACHE.mkdir(parents=True, exist_ok=True)
 
 SEASONS = {
+    "2019-20": 2020,
     "2020-21": 2021,
     "2021-22": 2022,
     "2022-23": 2023,
     "2023-24": 2024,
     "2024-25": 2025,
+    "2025-26": 2026,
 }
 TEAM_ABBRS = {
     "ATL":"ATL", "BOS":"BOS", "BRK":"BRK", "CHO":"CHO", "CHI":"CHI",
@@ -48,6 +50,11 @@ TEAM_NAMES = {
 
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "ASML-course-project/1.0 (research notebook; respectful caching)"})
+
+EXTERNAL_SALARY_URL = (
+    "https://huggingface.co/datasets/Mr-Bridge/nba-salary-cap-contracts-2016-2026/"
+    "resolve/main/player_salaries.csv"
+)
 
 
 def get_html(url: str, pause: float = 1.5, offline: bool = False) -> str:
@@ -125,7 +132,10 @@ def collect_standings(offline: bool = False) -> pd.DataFrame:
                 team_col = next(c for c in table.columns if c not in {"w", "l", "w/l%", "gb", "ps/g", "pa/g", "srs"})
                 table = table.rename(columns={team_col: "team"})[["team", "w", "l", "w/l%"]].copy()
                 table["team"] = table["team"].astype(str).str.replace(r"[*+]+$", "", regex=True).str.strip()
-                table = table[table["team"].isin(table["team"].dropna())]
+                # Division and conference subtotal rows also contain W/L columns.
+                # Keep only the 30 canonical NBA team names so those rows cannot
+                # become false team-season observations.
+                table = table[table["team"].isin(TEAM_NAMES.values())]
                 for _, row in table.iterrows():
                     rows.append({"season": season, "team": row["team"], "wins": row["w"], "losses": row["l"]})
     result = pd.DataFrame(rows).drop_duplicates(["season", "team"])
@@ -157,8 +167,50 @@ def collect_rosters_and_salaries(offline: bool = False) -> pd.DataFrame:
             merged["team"] = TEAM_NAMES[abbr]
             rows.extend(merged[["season", "team", "player", "salary", "position"]].to_dict("records"))
     result = pd.DataFrame(rows)
-    result.to_csv(RAW / "player_salary_positions.csv", index=False)
+    # Preserve the B-Ref result separately.  It may be incomplete if B-Ref
+    # rate-limits a run; it must not overwrite a complete external salary file.
+    result.to_csv(RAW / "player_salary_positions_bref.csv", index=False)
     return result
+
+
+def collect_external_salaries(offline: bool = False) -> pd.DataFrame:
+    """Download a complete player-salary table used for payroll totals.
+
+    The dataset is a public CSV derived from the HoopsHype salary endpoint.
+    It is used here because Basketball-Reference rate-limits repeated team-page
+    requests.  Position labels are joined separately from the cached B-Ref
+    roster extract when available.
+    """
+    source_target = RAW / "player_salaries_external_source.csv"
+    target = RAW / "player_salaries_external.csv"
+    if source_target.exists() or offline:
+        if not source_target.exists():
+            raise FileNotFoundError(source_target)
+    else:
+        response = requests.get(EXTERNAL_SALARY_URL, timeout=60)
+        response.raise_for_status()
+        source_target.write_bytes(response.content)
+
+    salaries = pd.read_csv(source_target)
+    required = {"season", "player", "salary", "team"}
+    missing = required.difference(salaries.columns)
+    if missing:
+        raise ValueError(f"External salary file is missing columns: {sorted(missing)}")
+    salaries["salary"] = pd.to_numeric(salaries["salary"], errors="coerce")
+    salaries = salaries[salaries["season"].isin(SEASONS)].copy()
+    salaries = salaries.dropna(subset=["season", "team", "player", "salary"])
+    salaries.to_csv(target, index=False)
+
+    # Attach B-Ref positions only where a cached roster match exists.  Salary
+    # totals remain complete even when a position is unavailable.
+    bref_path = RAW / "player_salary_positions_bref.csv"
+    if bref_path.exists():
+        positions = pd.read_csv(bref_path, usecols=["season", "team", "player", "position"])
+        salaries = salaries.merge(positions, on=["season", "team", "player"], how="left")
+    else:
+        salaries["position"] = pd.NA
+    salaries.to_csv(RAW / "player_salary_positions.csv", index=False)
+    return salaries
 
 
 if __name__ == "__main__":
@@ -169,4 +221,7 @@ if __name__ == "__main__":
     print("Collecting Basketball-Reference team roster and salary tables (offline cache only)..." if offline else "Collecting Basketball-Reference team roster and salary tables...")
     players = collect_rosters_and_salaries(offline=offline)
     print(f"Saved {len(players)} player-team-season rows.")
+    print("Collecting complete external player salaries for payroll totals...")
+    external = collect_external_salaries(offline=offline)
+    print(f"Saved {len(external)} external salary rows across {external[['season','team']].drop_duplicates().shape[0]} team-seasons.")
     print("Salary-cap history remains a required input: save it as data/raw/salary_caps.csv using Basketball-Reference's salary-cap history table.")

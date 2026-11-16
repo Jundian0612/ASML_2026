@@ -29,12 +29,6 @@ season,team,wins,losses
 2020-21,Minnesota Timberwolves,23,49
 2020-21,Oklahoma City Thunder,22,50
 2020-21,Houston Rockets,17,55
-2020-21,Atlantic Division,Atlantic Division,Atlantic Division
-2020-21,Central Division,Central Division,Central Division
-2020-21,Southeast Division,Southeast Division,Southeast Division
-2020-21,Northwest Division,Northwest Division,Northwest Division
-2020-21,Pacific Division,Pacific Division,Pacific Division
-2020-21,Southwest Division,Southwest Division,Southwest Division
 2021-22,Miami Heat,53,29
 2021-22,Boston Celtics,51,31
 2021-22,Milwaukee Bucks,51,31
@@ -65,12 +59,6 @@ season,team,wins,losses
 2021-22,Portland Trail Blazers,27,55
 2021-22,Oklahoma City Thunder,24,58
 2021-22,Houston Rockets,20,62
-2021-22,Atlantic Division,Atlantic Division,Atlantic Division
-2021-22,Central Division,Central Division,Central Division
-2021-22,Southeast Division,Southeast Division,Southeast Division
-2021-22,Northwest Division,Northwest Division,Northwest Division
-2021-22,Pacific Division,Pacific Division,Pacific Division
-2021-22,Southwest Division,Southwest Division,Southwest Division
 2022-23,Milwaukee Bucks,58,24
 2022-23,Boston Celtics,57,25
 2022-23,Philadelphia 76ers,54,28
@@ -101,12 +89,6 @@ season,team,wins,losses
 2022-23,Portland Trail Blazers,33,49
 2022-23,Houston Rockets,22,60
 2022-23,San Antonio Spurs,22,60
-2022-23,Atlantic Division,Atlantic Division,Atlantic Division
-2022-23,Central Division,Central Division,Central Division
-2022-23,Southeast Division,Southeast Division,Southeast Division
-2022-23,Northwest Division,Northwest Division,Northwest Division
-2022-23,Pacific Division,Pacific Division,Pacific Division
-2022-23,Southwest Division,Southwest Division,Southwest Division
 2023-24,Boston Celtics,64,18
 2023-24,New York Knicks,50,32
 2023-24,Milwaukee Bucks,49,33
@@ -137,12 +119,6 @@ season,team,wins,losses
 2023-24,Memphis Grizzlies,27,55
 2023-24,San Antonio Spurs,22,60
 2023-24,Portland Trail Blazers,21,61
-2023-24,Atlantic Division,Atlantic Division,Atlantic Division
-2023-24,Central Division,Central Division,Central Division
-2023-24,Southeast Division,Southeast Division,Southeast Division
-2023-24,Northwest Division,Northwest Division,Northwest Division
-2023-24,Pacific Division,Pacific Division,Pacific Division
-2023-24,Southwest Division,Southwest Division,Southwest Division
 2024-25,Cleveland Cavaliers,64,18
 2024-25,Boston Celtics,61,21
 2024-25,New York Knicks,51,31
@@ -173,9 +149,33 @@ season,team,wins,losses
 2024-25,San Antonio Spurs,34,48
 2024-25,New Orleans Pelicans,21,61
 2024-25,Utah Jazz,17,65
-2024-25,Atlantic Division,Atlantic Division,Atlantic Division
-2024-25,Central Division,Central Division,Central Division
-2024-25,Southeast Division,Southeast Division,Southeast Division
-2024-25,Northwest Division,Northwest Division,Northwest Division
-2024-25,Pacific Division,Pacific Division,Pacific Division
-2024-25,Southwest Division,Southwest Division,Southwest Division
+2025-26,Detroit Pistons,60,22
+2025-26,Boston Celtics,56,26
+2025-26,New York Knicks,53,29
+2025-26,Cleveland Cavaliers,52,30
+2025-26,Toronto Raptors,46,36
+2025-26,Atlanta Hawks,46,36
+2025-26,Philadelphia 76ers,45,37
+2025-26,Orlando Magic,45,37
+2025-26,Charlotte Hornets,44,38
+2025-26,Miami Heat,43,39
+2025-26,Milwaukee Bucks,32,50
+2025-26,Chicago Bulls,31,51
+2025-26,Brooklyn Nets,20,62
+2025-26,Indiana Pacers,19,63
+2025-26,Washington Wizards,17,65
+2025-26,Oklahoma City Thunder,64,18
+2025-26,San Antonio Spurs,62,20
+2025-26,Denver Nuggets,54,28
+2025-26,Los Angeles Lakers,53,29
+2025-26,Houston Rockets,52,30
+2025-26,Minnesota Timberwolves,49,33
+2025-26,Phoenix Suns,45,37
+2025-26,Portland Trail Blazers,42,40
+2025-26,Los Angeles Clippers,42,40
+2025-26,Golden State Warriors,37,45
+2025-26,New Orleans Pelicans,26,56
+2025-26,Dallas Mavericks,26,56
+2025-26,Memphis Grizzlies,25,57
+2025-26,Sacramento Kings,22,60
+2025-26,Utah Jazz,22,60
