@@ -1,6 +1,6 @@
 # Raw data instructions
 
-The notebook expects these cached CSV files in this directory:
+This document was moved from data/raw during the 2026-11-28 folder organization. The notebook expects these cached CSV files in [data/raw](../data/raw/), not in this documentation directory:
 
 - `team_season_results.csv`: `season`, `team`, `wins`, `losses`
 - `player_salary_positions.csv`: external player salary rows joined to Basketball-Reference positions when available; `season`, `team`, `player`, `salary`, `position`
@@ -11,6 +11,6 @@ The notebook expects these cached CSV files in this directory:
 
 Basketball-Reference remains the primary source for standings and roster positions. The project includes `collect_bref_data.py`, which downloads and caches those pages and never overwrites cached HTML. Because B-Ref rate-limited repeated team-page requests during collection, complete player salary totals are obtained from the documented public HoopsHype-derived CSV at Hugging Face. This hybrid design prevents missing payrolls from being silently treated as zero or as complete B-Ref observations.
 
-The current `salary_caps.csv` contains the six season salary-cap values. The 2025-26 value is the official $154,647,000 cap announced by the NBA. Keep the source URL and download date with any future refresh. Salary definitions can differ across public sources, so this must be reported as a limitation.
+The [salary_caps.csv](../data/raw/salary_caps.csv) has seven records including 2019-20, as recorded in the research status. The 2025-26 value is $154,647,000. Keep the source URL and download date with any future refresh. Salary definitions can differ across public sources, so this must be reported as a limitation.
 
-The default sample is 2020-21 through 2024-25. Change it only after confirming that every selected season is complete.
+The historical intended sample was 2020-21 through 2024-25; the actual complete-case baseline is 2020-21 through 2023-24. Later seasons require an audit before inclusion. See [RESEARCH_STATUS.md](./RESEARCH_STATUS.md).

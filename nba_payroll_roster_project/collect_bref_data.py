@@ -23,7 +23,6 @@ RAW.mkdir(parents=True, exist_ok=True)
 CACHE.mkdir(parents=True, exist_ok=True)
 
 SEASONS = {
-    "2019-20": 2020,
     "2020-21": 2021,
     "2021-22": 2022,
     "2022-23": 2023,
@@ -181,17 +180,16 @@ def collect_external_salaries(offline: bool = False) -> pd.DataFrame:
     requests.  Position labels are joined separately from the cached B-Ref
     roster extract when available.
     """
-    source_target = RAW / "player_salaries_external_source.csv"
     target = RAW / "player_salaries_external.csv"
-    if source_target.exists() or offline:
-        if not source_target.exists():
-            raise FileNotFoundError(source_target)
+    if target.exists() or offline:
+        if not target.exists():
+            raise FileNotFoundError(target)
     else:
         response = requests.get(EXTERNAL_SALARY_URL, timeout=60)
         response.raise_for_status()
-        source_target.write_bytes(response.content)
+        target.write_bytes(response.content)
 
-    salaries = pd.read_csv(source_target)
+    salaries = pd.read_csv(target)
     required = {"season", "player", "salary", "team"}
     missing = required.difference(salaries.columns)
     if missing:

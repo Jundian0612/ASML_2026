@@ -1,0 +1,19 @@
+{
+  "rows": 4770,
+  "games_per_season": {
+    "2020-21": 1080,
+    "2021-22": 1230,
+    "2022-23": 1230,
+    "2023-24": 1230
+  },
+  "duplicate_games": 0,
+  "missing_cells": 0,
+  "score_target_consistent": true,
+  "team_game_counts_and_wins_match_baseline": true,
+  "team_season_features_and_differences_match_baseline": true,
+  "research_unit": "one regular-season game per row",
+  "existing_notebook_models": "team-season, not game-level",
+  "game_level_model_trained": false,
+  "as_of_feature_availability_verified": false,
+  "leakage_warning": "Full-season payroll/roster repeated per game may contain future information; scores must not be predictors."
+}
