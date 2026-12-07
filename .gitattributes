@@ -11,5 +11,8 @@ nba_payroll_roster_project/docs/README.md -text
 nba_payroll_roster_project/docs/REPRODUCIBILITY.md -text
 nba_payroll_roster_project/docs/RESULTS_INDEX.md -text
 nba_payroll_roster_project/docs/publication/** -text
+nba_payroll_roster_project/docs/reorganization_20261128.json -text
+nba_payroll_roster_project/figures/proposal_feedback_20261128_v1/manifest.json -text
+nba_payroll_roster_project/figures/proposal_feedback_20261128_v2/manifest.json -text
 nba_payroll_roster_project/results/prediction_phase2_20261206_v3/** -text
 nba_payroll_roster_project/results/prediction_phase3_20261207_v2/** -text

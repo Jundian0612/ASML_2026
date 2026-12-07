@@ -14,6 +14,8 @@ The original NBA Data and salary-supplement repositories did not provide a clear
 
 Historical data, course PDFs, proposal, notebook and prior workflow documents were already tracked before this release. This documentation change does not grant new permission for those materials, certify every historical file for publication, delete local originals or rewrite Git history. Existing-history safety/rights issues must be resolved separately before remote publication. Old tracked files are not newly staged merely because they exist.
 
+The subsequent requested cleanup removes the root textbook PDF from the current files and labels the official Springer textbook link in the root README. The current README contains no Overleaf link. Three legacy metadata documents now use relative paths, with exact originals retained locally. These current-tree edits do not erase older Git versions, revoke external share permissions or establish rights for historical copies.
+
 ## Reproduction Boundary
 
 Public results and hashes can be checked without training. Complete historical replay needs lawfully obtained matching inputs and local integrity archives, so an immediately executable clean-clone full model rebuild is not promised. No new training, tuning or final evaluation is performed by this documentation update.

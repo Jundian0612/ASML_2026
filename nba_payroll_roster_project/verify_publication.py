@@ -23,6 +23,7 @@ def main():
         assert sha(ROOT/name)==digest,name
     names=['../README.md','../.gitignore','../.gitattributes','../requirements-nba.txt','README.md','RESEARCH_REPORT.md','verify_publication.py','docs/INDEX.md','docs/README.md','docs/RESULTS_INDEX.md','docs/REPRODUCIBILITY.md']
     names+=['download_existing_nba_datasets.py','build_public_nba_research_dataset.py','audit_salary_public_sources.py','prepare_prediction_stage1.py','run_prediction_phase2.py','run_prediction_phase3.py','test_prediction_stage1.py','test_prediction_phase2.py','test_prediction_phase3.py','validate_prediction_phase2.py','validate_prediction_phase3.py']
+    names+=['docs/reorganization_20261128.json','figures/proposal_feedback_20261128_v1/manifest.json','figures/proposal_feedback_20261128_v2/manifest.json']
     names+=[p.relative_to(ROOT).as_posix() for p in PUB.rglob('*') if p.is_file() and p.name not in {'publication_manifest.json','publication_checks.json'}]
     names+=list(artifacts['original_artifact_sha256'])
     files=sorted(set(names));missing=[n for n in files if not (ROOT/n).is_file()];assert not missing,missing

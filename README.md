@@ -8,7 +8,7 @@ This repository contains coursework and a completed NBA research project connect
 
 - [Official course website](https://chtsao.gitlab.io/asml26/about/)
 - [Course posts and materials](https://chtsao.gitlab.io/asml26/posts/)
-- [The Elements of Statistical Learning, Second Edition](https://link.springer.com/book/10.1007/978-0-387-84858-7)
+- **Course textbook:** Hastie, Tibshirani and Friedman (2009), [The Elements of Statistical Learning, Second Edition](https://link.springer.com/book/10.1007/978-0-387-84858-7). The textbook PDF is not included in the current repository files.
 - [Week 3 coursework](Week3_HW1/)
 
 Course materials remain subject to their original rights. This documentation update does not redistribute additional textbook or lecture files.

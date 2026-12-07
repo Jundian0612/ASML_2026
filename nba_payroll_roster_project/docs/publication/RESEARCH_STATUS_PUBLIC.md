@@ -9,3 +9,5 @@ Updated 2026-12-07. Dataset development, model training/tuning/selection and fin
 5. Documentation release:18-chapter report, English repository/project navigation, public metadata and aggregate results. No new model, prediction, tuning, slide deck or oral script.
 
 Both primary F7 models failed to improve on same-model F0 in Final Testing. Payroll and salary-share gains were not stable; F2 roster showed small observed improvements only. Interpretation remains retrospective out-of-sample, not causal or proven live deployment. [Report](../../RESEARCH_REPORT.md), [results](../RESULTS_INDEX.md), [reproduction](../REPRODUCIBILITY.md).
+
+Publication cleanup: the current root README has no Overleaf link and explicitly identifies the official Springer textbook. The root textbook PDF is removed from the current file tree; three legacy metadata files use relative paths. Original metadata remain in a local-only archive. No model results changed; older Git versions are not rewritten.
