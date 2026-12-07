@@ -1,0 +1,17 @@
+{
+  "chapters": 18,
+  "report_characters": 62691,
+  "reviewed_files": 134,
+  "original_artifacts": 92,
+  "formal_png": 34,
+  "formal_pdf": 34,
+  "candidates": 300,
+  "frozen_configurations": 132,
+  "broken_relative_links": [],
+  "private_patterns_in_reviewed_text": [],
+  "math_delimiter_check": "balanced",
+  "references": 20,
+  "no_model_fit": true,
+  "no_new_prediction": true,
+  "limitations": "Static checks do not substitute for human visual review or license review; history gate is separate."
+}

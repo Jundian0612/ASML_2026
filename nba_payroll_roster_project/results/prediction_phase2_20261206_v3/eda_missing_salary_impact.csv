@@ -1,0 +1,5 @@
+experiment,split,n,incomplete_salary_rows,dynamic_missing_rows
+A,train,60,3,0
+A,validation,30,0,0
+B,train,2460,242,32
+B,validation,1230,0,15

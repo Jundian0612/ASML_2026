@@ -1,0 +1,81 @@
+experiment,candidate_id,split,block,repeat,loss_increase,method
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,0,0.05651848623717043,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,1,0.06405124368186704,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,2,0.05463785128128751,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,3,0.04644305086942094,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,4,0.05535641686196102,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,5,0.036973649120608215,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,6,0.05769618689522249,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,7,0.03211145243556843,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,8,0.06179191665521938,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Historical Performance,9,0.05062274032996569,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,0,-0.0027629078908099902,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,1,-0.0022762171037198353,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,2,-0.0012806614611317046,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,3,-0.001166472407190089,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,4,-0.00045628498740424295,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,5,-0.0021311787427273077,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,6,-0.001706564325538229,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,7,0.0024869295061859253,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,8,0.0027342143586841228,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Team Payroll,9,0.002870652869708945,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,0,0.008246426178650734,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,1,0.0014788550035198522,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,2,0.0013601291187261,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,3,0.004637371123091455,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,4,0.005049473250353181,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,5,0.007633296076106327,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,6,0.005620905344294158,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,7,0.009076479658982423,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,8,0.0035473786197564583,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Roster Composition,9,0.01012303298415565,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,0,-0.010479221146856177,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,1,0.003251702168829862,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,2,0.0003724604706565049,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,3,-0.0022225087453400794,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,4,-0.006332438686871444,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,5,0.0011175224869407474,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,6,-0.000289850787820789,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,7,-0.004781467220625724,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,8,-0.004724840561599497,joint row-block descriptive permutation
+A,A_Linear_Regression_F7_0,Test_post_assessment_exploratory,Position Salary Share,9,-0.0030965067714919803,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,0,0.10354099871431799,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,1,0.09969935227155402,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,2,0.09425557701040632,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,3,0.1149372298938578,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,4,0.10350927357589834,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,5,0.12279291742647513,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,6,0.11784779575245674,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,7,0.10150603313974571,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,8,0.1013679567528809,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Historical Performance,9,0.08826347653503708,joint row-block descriptive permutation
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,0,-0.00019912647610220713,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,1,0.001233415333677046,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,2,-0.0003200314661392367,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,3,-0.002530229364651415,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,4,0.0006958736051748682,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,5,-0.00013993171541160088,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,6,-8.117717729183571e-05,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,7,-0.0015155252163627786,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,8,-0.0027715667920146236,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Team Payroll,9,0.0018684438320373253,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,0,0.0062943290280491615,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,1,-0.0005348370190418894,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,2,0.008029720626342551,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,3,0.004657444711010261,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,4,0.0011107628291020522,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,5,0.0012500884970451098,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,6,0.003778720659678103,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,7,0.004917503740337392,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,8,0.008008528526009195,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Roster Composition,9,0.002261798783974145,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,0,-0.001593453605664541,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,1,-0.0036527491150208924,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,2,-0.0019841414562739024,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,3,-0.003678532686564595,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,4,0.0012397775216980156,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,5,-0.0003113584748938303,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,6,-0.004382289569425102,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,7,0.00032653084256673015,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,8,0.0021462343954540275,joint team-season block permutation then rebuild home-away differences
+B,B_LDA_F7_0,Test_post_assessment_exploratory,Position Salary Share,9,-0.004026175488737738,joint team-season block permutation then rebuild home-away differences

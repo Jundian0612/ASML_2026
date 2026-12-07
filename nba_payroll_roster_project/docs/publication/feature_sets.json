@@ -1,0 +1,142 @@
+{
+  "A": {
+    "F0": [
+      "lag_winning_percentage"
+    ],
+    "F1": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio"
+    ],
+    "F2": [
+      "lag_winning_percentage",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion"
+    ],
+    "F3": [
+      "lag_winning_percentage",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "F4": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion"
+    ],
+    "F5": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "F6": [
+      "lag_winning_percentage",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "F7": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ]
+  },
+  "B": {
+    "F0": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history"
+    ],
+    "F1": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference"
+    ],
+    "F2": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference"
+    ],
+    "F3": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "F4": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference"
+    ],
+    "F5": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "F6": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "F7": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ]
+  }
+}

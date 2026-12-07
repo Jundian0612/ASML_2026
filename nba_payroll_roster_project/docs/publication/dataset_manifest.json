@@ -1,0 +1,43 @@
+{
+  "scope": "2020-21 to 2024-25 Regular Season",
+  "row_counts": {
+    "player_records": 2583,
+    "team_seasons": 150,
+    "games": 6000,
+    "unknown_salary": 78
+  },
+  "sources": [
+    {
+      "url": "https://github.com/llimllib/nba_data",
+      "git_tree": "5e0a8663478472ab24268056bd651e32c978e1fa"
+    },
+    {
+      "url": "https://github.com/edwinjeon/NBA-Salary-Prediction",
+      "git_tree": "5caa66c66dfaed39344f440bb651b07fd7e6ae34"
+    }
+  ],
+  "original_manifest_sha256": "76bf053ab5ad19914f7a588aed1497cc3468fa9efc92291801a5a54289e014b7",
+  "original_output_sha256": {
+    "README.md": "0f428f6457a2315f0173a45ac96cc69fe3c8056713f21036de219bfd0b9e7635",
+    "column_inventory.json": "9dff9dcbf45f30496c6c740c199bd367a1999704c4834d48628bdf1351977363",
+    "data_dictionary.md": "e5f8641fdc4bde5a0d574b7337c36e8ef469365bb57feee56212fd1423095cef",
+    "data_quality_report.md": "a275108af1327f89bcd7cea0957abdff1961f3d46855b1165aee8916c7520641",
+    "dataset_comparison.csv": "6f1109704aa33b1543bf1ef98f37592125bf2d5c825e75ab517be02b6f0d1881",
+    "dataset_comparison.md": "80db8e03ca05f981517a93d8e6316c73f05da324356a3c6f8773d0bfbd533789",
+    "dataset_selection_report.md": "f3ea5b1866a0e37a3552268c9175ab3590b5ef00d2c6216f483f5c2ef37758a1",
+    "feature_allowlists.json": "ed098e02b0e7952fc5bd5a46db120400ac73cf95dfc0acf087bff0629781e51f",
+    "game_level_dataset.csv": "96ab2875db113602dafe4445bee3c043d9da164052cb5a3a80f7b5f6195e9c3d",
+    "identity_aliases.json": "03bb2fe813a70a674926c2f848ad4bab81a78c3905051375634687e70fd01451",
+    "model_experiment_plan.md": "355e1e960e679afb3056221f51100e9a000992043625f01c0cca0dd0a19f4107",
+    "player_salary_position.csv": "b56501796d7fdbc0350d1b7314f2c8432d3624e79fea8dd6eb07739e700d4500",
+    "quality_by_season.csv": "2cc2a4918b0bee1123edcbd631856488a5f8b74dbd19bdc1e2cfc75d29647941",
+    "quality_summary.json": "5ef32a45ea9f545760f8ad161d633d0daa4a7875922cc29d2bea808837c3d129",
+    "salary_join_conflicts.csv": "84676b3786015f12bca64979403ffc15ad423f2d1ec9699933c8080eeebe06fc",
+    "salary_missingness_scenarios.csv": "b6c0f18132b25b340200fac16e6b4ab6a354e9cefaf9a1ffd62e60984a2b7963",
+    "salary_records_outside_roster.csv": "847e22609960efd5cd17a2671917382c15212109cc88fe4af8618dddb590d171",
+    "source_code\\README.md": "754254f40e1d13e7424b660fa3442950841f923bd2243d0a15982e769b907d59",
+    "source_code\\build_public_nba_research_dataset.py": "0a63d6726864b548b6d45f1738f2fa4cd2e3de2b20d52d83cdd7a73651961a02",
+    "team_season_dataset.csv": "f38c9cfcb57520cb66b3ba3f5696a8501e7152145bca1aa0baaacdfdf4dfb92f"
+  },
+  "redistribution": "No source/integrated row data included; source rights require separate assessment; public access is not redistribution permission."
+}

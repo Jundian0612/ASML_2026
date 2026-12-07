@@ -1,0 +1,24 @@
+# Research Documentation Index
+
+## Essential Research Outputs
+
+- [Comprehensive Research Report](../RESEARCH_REPORT.md): integrated 18-chapter theory, evidence and limitations.
+- [Project README](../README.md): English orientation.
+- [Reproducibility](REPRODUCIBILITY.md), [Final Results](RESULTS_INDEX.md).
+- [Design](publication/experiment_design.md), [exact Features](publication/feature_sets.json), [Availability Audit](publication/feature_availability_audit.csv), [Split Summary](publication/dataset_split_summary.csv).
+- [Public Research Status](publication/RESEARCH_STATUS_PUBLIC.md): scientific milestones without private workflow details.
+
+## Supplementary Research Outputs
+
+- [Course Mapping](publication/course_material_mapping.md), [Math](publication/mathematical_formulations.md), [References](publication/references.bib).
+- [Dataset Comparison](publication/dataset_comparison.md), [Dictionary](publication/data_dictionary.md), [Dataset Manifest](publication/dataset_manifest.json), [Coverage](publication/data_coverage.csv).
+- [Grid](publication/hyperparameter_grid.md), [Figure Inventory](publication/figure_inventory.csv), [Figure Interpretation](publication/figure_interpretation.md).
+- [Artifact Manifest](publication/artifact_manifest.json), [Publication Scope](publication/PUBLICATION_SCOPE.md).
+
+## Historical Outputs
+
+The notebook, same-season EDA, proposal and Week 3 coursework predate the final design. They are preserved, not silently updated. Legacy In-sample AUC and payroll/cap ratio are not directly comparable to Home Win AUC or league-mean payroll ratio. Existing coursework/PDF files retain separate rights; this update grants no new license.
+
+## Local-only Files
+
+Full workflow status/rules, snapshots, integrated row datasets, individual predictions, model binaries, machine-specific manifests, internal audits and working logs remain local. Public counterparts omit workstation metadata. The archive is not needed to understand the report but is needed for exact historical replay. No private conversation or workstation paths are included here.

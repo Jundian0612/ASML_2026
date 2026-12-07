@@ -1,0 +1,133 @@
+experiment,candidate_id,model,feature_set,hyperparameters,primary_selected,family_representative
+A,A_Mean_Baseline_none_0,Mean Baseline,none,{},False,True
+A,A_Previous-season_WP_Baseline_none_0,Previous-season WP Baseline,none,{},False,True
+A,A_Linear_Regression_F0_0,Linear Regression,F0,{},False,False
+A,A_Linear_Regression_F1_0,Linear Regression,F1,{},False,False
+A,A_Linear_Regression_F2_0,Linear Regression,F2,{},False,False
+A,A_Linear_Regression_F3_0,Linear Regression,F3,{},False,False
+A,A_Linear_Regression_F4_0,Linear Regression,F4,{},False,False
+A,A_Linear_Regression_F5_0,Linear Regression,F5,{},False,False
+A,A_Linear_Regression_F6_0,Linear Regression,F6,{},False,False
+A,A_Linear_Regression_F7_0,Linear Regression,F7,{},True,True
+A,A_Ridge_Regression_F0_0,Ridge Regression,F0,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F1_0,Ridge Regression,F1,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F2_0,Ridge Regression,F2,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F3_0,Ridge Regression,F3,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F4_0,Ridge Regression,F4,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F5_0,Ridge Regression,F5,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F6_0,Ridge Regression,F6,"{""alpha"": 0.1}",False,False
+A,A_Ridge_Regression_F7_0,Ridge Regression,F7,"{""alpha"": 0.1}",False,True
+A,A_Lasso_Regression_F0_0,Lasso Regression,F0,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F1_0,Lasso Regression,F1,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F2_0,Lasso Regression,F2,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F3_0,Lasso Regression,F3,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F4_0,Lasso Regression,F4,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F5_0,Lasso Regression,F5,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F6_0,Lasso Regression,F6,"{""alpha"": 0.001, ""max_iter"": 10000}",False,False
+A,A_Lasso_Regression_F7_0,Lasso Regression,F7,"{""alpha"": 0.001, ""max_iter"": 10000}",False,True
+A,A_KNN_Regression_F0_1,KNN Regression,F0,"{""n_neighbors"": 10, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F1_1,KNN Regression,F1,"{""n_neighbors"": 10, ""weights"": ""uniform""}",False,True
+A,A_KNN_Regression_F2_0,KNN Regression,F2,"{""n_neighbors"": 5, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F3_0,KNN Regression,F3,"{""n_neighbors"": 5, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F4_1,KNN Regression,F4,"{""n_neighbors"": 10, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F5_2,KNN Regression,F5,"{""n_neighbors"": 20, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F6_0,KNN Regression,F6,"{""n_neighbors"": 5, ""weights"": ""uniform""}",False,False
+A,A_KNN_Regression_F7_0,KNN Regression,F7,"{""n_neighbors"": 5, ""weights"": ""uniform""}",False,False
+A,A_CART_Regression_F0_1,CART Regression,F0,"{""max_depth"": 2, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F1_2,CART Regression,F1,"{""max_depth"": 3, ""min_samples_leaf"": 5}",False,True
+A,A_CART_Regression_F2_1,CART Regression,F2,"{""max_depth"": 2, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F3_1,CART Regression,F3,"{""max_depth"": 2, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F4_2,CART Regression,F4,"{""max_depth"": 3, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F5_2,CART Regression,F5,"{""max_depth"": 3, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F6_1,CART Regression,F6,"{""max_depth"": 2, ""min_samples_leaf"": 5}",False,False
+A,A_CART_Regression_F7_2,CART Regression,F7,"{""max_depth"": 3, ""min_samples_leaf"": 5}",False,False
+A,A_Random_Forest_Regressor_F0_0,Random Forest Regressor,F0,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F1_0,Random Forest Regressor,F1,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F2_0,Random Forest Regressor,F2,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F3_0,Random Forest Regressor,F3,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F4_0,Random Forest Regressor,F4,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F5_1,Random Forest Regressor,F5,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,True
+A,A_Random_Forest_Regressor_F6_0,Random Forest Regressor,F6,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_Random_Forest_Regressor_F7_0,Random Forest Regressor,F7,"{""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+A,A_XGBoost_Regressor_F0_1,XGBoost Regressor,F0,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F1_0,XGBoost Regressor,F1,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,True
+A,A_XGBoost_Regressor_F2_0,XGBoost Regressor,F2,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F3_1,XGBoost Regressor,F3,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F4_0,XGBoost Regressor,F4,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F5_0,XGBoost Regressor,F5,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F6_0,XGBoost Regressor,F6,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+A,A_XGBoost_Regressor_F7_0,XGBoost Regressor,F7,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 1, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_Majority_Class_plus_Training_Prior_Baseline_none_0,Majority Class + Training Prior Baseline,none,{},False,True
+B,B_Logistic_Regression_F0_2,Logistic Regression,F0,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F1_2,Logistic Regression,F1,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F2_2,Logistic Regression,F2,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F3_2,Logistic Regression,F3,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F4_2,Logistic Regression,F4,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F5_2,Logistic Regression,F5,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F6_2,Logistic Regression,F6,"{""C"": 10.0, ""max_iter"": 2000}",False,False
+B,B_Logistic_Regression_F7_2,Logistic Regression,F7,"{""C"": 10.0, ""max_iter"": 2000}",False,True
+B,B_KNN_Classifier_F0_2,KNN Classifier,F0,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F1_2,KNN Classifier,F1,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F2_2,KNN Classifier,F2,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F3_2,KNN Classifier,F3,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F4_2,KNN Classifier,F4,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F5_2,KNN Classifier,F5,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F6_2,KNN Classifier,F6,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,False
+B,B_KNN_Classifier_F7_2,KNN Classifier,F7,"{""n_neighbors"": 75, ""weights"": ""uniform""}",False,True
+B,B_LDA_F0_0,LDA,F0,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F1_0,LDA,F1,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F2_0,LDA,F2,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F3_0,LDA,F3,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F4_0,LDA,F4,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F5_0,LDA,F5,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F6_0,LDA,F6,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",False,False
+B,B_LDA_F7_0,LDA,F7,"{""shrinkage"": ""auto"", ""solver"": ""lsqr""}",True,True
+B,B_QDA_F0_1,QDA,F0,"{""reg_param"": 0.5}",False,True
+B,B_QDA_F1_1,QDA,F1,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F2_1,QDA,F2,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F3_1,QDA,F3,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F4_1,QDA,F4,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F5_1,QDA,F5,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F6_1,QDA,F6,"{""reg_param"": 0.5}",False,False
+B,B_QDA_F7_1,QDA,F7,"{""reg_param"": 0.5}",False,False
+B,B_CART_Classifier_F0_1,CART Classifier,F0,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,True
+B,B_CART_Classifier_F1_1,CART Classifier,F1,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F2_1,CART Classifier,F2,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F3_1,CART Classifier,F3,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F4_1,CART Classifier,F4,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F5_1,CART Classifier,F5,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F6_1,CART Classifier,F6,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_CART_Classifier_F7_1,CART Classifier,F7,"{""max_depth"": 3, ""min_samples_leaf"": 50}",False,False
+B,B_RBF_SVM_F0_0,RBF SVM,F0,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F1_0,RBF SVM,F1,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F2_0,RBF SVM,F2,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F3_0,RBF SVM,F3,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F4_0,RBF SVM,F4,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F5_0,RBF SVM,F5,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,True
+B,B_RBF_SVM_F6_0,RBF SVM,F6,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_RBF_SVM_F7_0,RBF SVM,F7,"{""C"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf"", ""probability"": false}",False,False
+B,B_Random_Forest_Classifier_F0_1,Random Forest Classifier,F0,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F1_1,Random Forest Classifier,F1,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F2_1,Random Forest Classifier,F2,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,True
+B,B_Random_Forest_Classifier_F3_1,Random Forest Classifier,F3,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F4_1,Random Forest Classifier,F4,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F5_1,Random Forest Classifier,F5,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F6_1,Random Forest Classifier,F6,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_Random_Forest_Classifier_F7_1,Random Forest Classifier,F7,"{""max_depth"": 5, ""min_samples_leaf"": 30, ""n_estimators"": 200, ""n_jobs"": 1}",False,False
+B,B_XGBoost_Classifier_F0_1,XGBoost Classifier,F0,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F1_1,XGBoost Classifier,F1,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F2_1,XGBoost Classifier,F2,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,True
+B,B_XGBoost_Classifier_F3_1,XGBoost Classifier,F3,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F4_1,XGBoost Classifier,F4,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F5_1,XGBoost Classifier,F5,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F6_1,XGBoost Classifier,F6,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_XGBoost_Classifier_F7_1,XGBoost Classifier,F7,"{""device"": ""cpu"", ""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 100, ""n_jobs"": 1, ""reg_lambda"": 10, ""tree_method"": ""hist""}",False,False
+B,B_Linear_SVM_F0_1,Linear SVM,F0,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F1_0,Linear SVM,F1,"{""C"": 0.1, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F2_1,Linear SVM,F2,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F3_1,Linear SVM,F3,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F4_1,Linear SVM,F4,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F5_0,Linear SVM,F5,"{""C"": 0.1, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Linear_SVM_F6_1,Linear SVM,F6,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,True
+B,B_Linear_SVM_F7_1,Linear SVM,F7,"{""C"": 1.0, ""kernel"": ""linear"", ""probability"": false}",False,False
+B,B_Historical_Performance_Baseline_F0_0,Historical Performance Baseline,F0,"{""C"": 1.0, ""max_iter"": 2000}",False,True

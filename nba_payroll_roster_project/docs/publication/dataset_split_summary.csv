@@ -1,0 +1,9 @@
+experiment,split,target_season,Rows
+A,test,2024-25,30
+A,train,2021-22,30
+A,train,2022-23,30
+A,validation,2023-24,30
+B,test,2024-25,1230
+B,train,2021-22,1230
+B,train,2022-23,1230
+B,validation,2023-24,1230

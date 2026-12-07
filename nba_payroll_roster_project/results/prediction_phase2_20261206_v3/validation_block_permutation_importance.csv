@@ -1,0 +1,121 @@
+experiment,candidate_id,split,block,repeat,loss_increase,method
+A,A_Linear_Regression_F7_0,validation,Historical Performance,0,0.05127082167056099,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,1,0.041327029070995475,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,2,0.02444804627042077,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,3,0.030998866754026105,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,4,0.03645862454347662,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,5,0.0302585578063225,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,6,0.035189725708200725,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,7,0.03324907072635233,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,8,0.053122423955500986,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Historical Performance,9,0.027002466871453495,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,0,0.0064019078025916165,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,1,0.0026212064164813087,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,2,0.009387313773615014,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,3,0.005878599006205132,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,4,0.006949582346381961,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,5,0.005876833292323053,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,6,0.005859197524862275,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,7,-0.0009896876950173938,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,8,0.006091522486870532,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Team Payroll,9,0.004128675297477097,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,0,0.01131634597633463,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,1,0.0022236520058051823,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,2,0.0034149628438446544,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,3,0.0034895593517852708,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,4,0.0025112616555622858,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,5,0.005488396312616134,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,6,0.0015685717461606796,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,7,0.0006370587695972707,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,8,0.0004387829118041864,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Roster Composition,9,-0.004939212973968779,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,0,0.004256818309456095,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,1,0.003544918156356547,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,2,0.003505114249825886,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,3,-0.00099904841044951,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,4,0.0018678721598633374,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,5,0.004458346567629667,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,6,0.0033899127516781313,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,7,0.004571910545301483,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,8,-0.001065310306403805,"joint block row permutation; diagnostic, not independent-game inference"
+A,A_Linear_Regression_F7_0,validation,Position Salary Share,9,0.0035947855800806394,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,0,0.07166838912981865,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,1,0.08960326166547228,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,2,0.09184078935210593,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,3,0.0858236351997913,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,4,0.08242261329425715,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,5,0.07028402154145375,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,6,0.07527405844663348,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,7,0.07981739120151676,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,8,0.09481235394650533,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Historical Performance,9,0.07625698877368925,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_LDA_F7_0,validation,Team Payroll,0,0.005379626683270744,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,1,0.0031117370042025305,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,2,0.0016057397440828458,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,3,0.00010339578795259818,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,4,0.002781854386027627,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,5,0.002573013446813044,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,6,0.0022568299181766616,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,7,0.005689981898254204,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,8,0.0027478597158303586,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Team Payroll,9,6.786679651549221e-05,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,0,0.0015840451830079205,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,1,0.0023859721248414845,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,2,0.003287523798778169,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,3,0.0010927844097534667,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,4,0.0050605333687241405,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,5,0.0027359484065533346,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,6,0.0013090584740926836,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,7,0.0022154148483661817,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,8,0.004097442970381726,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Roster Composition,9,0.008919911303316486,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,0,0.0005081383192104827,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,1,-0.001386568960414336,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,2,0.0025881547143598027,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,3,0.0010193983906703341,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,4,-0.0006445991592295419,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,5,-0.0004913848730637715,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,6,0.0012891346944883253,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,7,0.0037766703739857688,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,8,0.0008858923476188219,same team-season permutation for both home and away; full block jointly
+B,B_LDA_F7_0,validation,Position Salary Share,9,1.3847409792377974e-05,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,0,0.09028054722711887,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,1,0.07913468751235819,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,2,0.06624558758360188,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,3,0.08349858145004074,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,4,0.09493254976619325,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,5,0.08389352161600128,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,6,0.08131181358361006,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,7,0.08630145799382971,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,8,0.08931800012422642,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Historical Performance,9,0.08479119688730685,"joint block row permutation; diagnostic, not independent-game inference"
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,0,0.0008026119546273858,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,1,0.006969662900704998,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,2,0.0040924481416880765,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,3,0.0043613937830376814,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,4,0.0045633647543971145,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,5,0.003664019420551723,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,6,0.005131429918516783,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,7,0.004766365689248597,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,8,0.0009603094172143667,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Team Payroll,9,0.0012195652163888848,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,0,0.0013705957061543872,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,1,0.004689064796968623,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,2,0.0037336870509446785,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,3,0.005962218407599362,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,4,0.0033459279914747064,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,5,0.004204387500201245,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,6,0.00048305031029971524,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,7,0.004431272833619659,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,8,0.0018312950901162584,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Roster Composition,9,0.00598988523134214,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,0,0.0032266341645723617,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,1,-0.0014047311442221266,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,2,0.0006618087497193281,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,3,0.0038893446265095832,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,4,-0.0025043788403218414,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,5,0.0006516432300975872,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,6,0.001265817103917044,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,7,-0.00022837918486229292,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,8,0.0011741054118808991,same team-season permutation for both home and away; full block jointly
+B,B_Logistic_Regression_F7_2,validation,Position Salary Share,9,0.0028755707559395827,same team-season permutation for both home and away; full block jointly

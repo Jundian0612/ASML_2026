@@ -1,13 +1,111 @@
-# NBA 研究文件索引
+# Predicting NBA Team Performance Using Payroll and Roster Composition
 
-程式與 Notebook 保留於專案根目錄；研究文件集中於此處。結果說明與實驗紀錄留在各結果資料夾，以便與產出一起查閱。
+## Abstract
 
-- [RESEARCH_STATUS.md](docs/RESEARCH_STATUS.md)：研究進度、環境版本、老師回饋、已知限制及下一步。
-- [RESEARCH_RULES.md](docs/RESEARCH_RULES.md)：長期研究與 Agent 工作規則。
-- [ASML2026_proposal.pdf](docs/ASML2026_proposal.pdf)：原 proposal，內容未修改。
-- [DATA_SOURCES.md](docs/DATA_SOURCES.md)：原 raw-data README；檔案需求及來源說明。
-- [reorganization_20261128.json](docs/reorganization_20261128.json)：整理前 SHA-256 與舊路徑／新路徑對照。
-- [圖表與結果索引](figures/README.md)：baseline 及各版 proposal 圖表。
-- [處理後資料說明](data/processed/README.md)：team-season／game-level 資料及建立方法。
+This completed study asks whether payroll, roster position composition and position salary allocation improve prediction beyond historical performance. Annual features are lagged; game-level history contains only completed earlier games. Limited hyperparameter searches use fixed temporal splits. The Validation-selected models are **Linear Regression/F7** and **LDA/F7**. Both F7 configurations performed worse than same-model F0 on Final Testing. This is **retrospective out-of-sample prediction**, not causal inference or validated historical live deployment.
 
-舊 SVG 原檔保存在 [archive/legacy_svg/](docs/archive/legacy_svg)，僅為保留歷史成果；後續圖片只產出 PNG。原始資料、PNG、Notebook saved outputs 及歷史 manifest 均未覆寫。
+The [18-chapter comprehensive report](RESEARCH_REPORT.md) is the maintained, self-contained account, with Traditional Chinese explanations, mathematical derivations, actual results and references.
+
+## Research Objectives
+
+1. Assess financial and positional features' incremental predictive value.
+2. Compare linear, regularized, local, tree and ensemble models under common splits.
+3. Separate model effects from feature effects through within-family comparisons.
+4. Report negative/unstable results without Test-based reselection.
+
+## Data Sources and Dataset Summary
+
+- [NBA Data](https://github.com/llimllib/nba_data): historical rosters, NBA IDs, positions, game logs and schedules.
+- [NBA Salary Prediction](https://github.com/edwinjeon/NBA-Salary-Prediction): annual salary-only CSV.
+- [Candidate comparison](docs/publication/dataset_comparison.md): actual selection and access limitations, not mixed salary definitions.
+
+| Item | Coverage |
+|---|---:|
+| Seasons | 2020–21 through 2024–25 |
+| Roster player-season records | 2,583 |
+| Team-seasons | 150 |
+| Regular-season games | 6,000 |
+| Player ID / position coverage | 100% / 100% |
+| Known salary records | 2,505 (96.98%) |
+| Unknown salaries | 78; 74 in 2024–25 |
+
+Payroll is the **known annual salary reference subtotal for the historical final-roster cohort**, not a cap/tax/dead-cap/cash ledger. Unknown salaries are not zero. The 2024–25 Test annual predictors use 2023–24, not the incomplete 2024–25 salary snapshot.
+
+## Feature Engineering
+
+Prior-season WP, payroll divided by the source-season league mean, G/F roster proportions and known-salary shares. Center is omitted from models to avoid exact compositional collinearity. Game-level annual variables are Home minus Away; historical F0 adds strictly pregame cumulative/recent-5/recent-10 win rates, calendar rest differences and two no-history flags. Only model-matrix NA receives fit-pool median imputation; player salaries themselves are not imputed. Scaling is fit-only.
+
+| Set | Added to Historical Performance | A / B Predictors |
+|---|---|---:|
+| F0 | None | 1 / 7 |
+| F1 | Payroll | 2 / 8 |
+| F2 | Roster | 3 / 9 |
+| F3 | Salary Share | 3 / 9 |
+| F4 | Payroll + Roster | 4 / 10 |
+| F5 | Payroll + Salary Share | 4 / 10 |
+| F6 | Roster + Salary Share | 5 / 11 |
+| F7 | All blocks | 6 / 12 |
+
+## Experimental Design
+
+| Split | Target Seasons | Regression Rows | Classification Games |
+|---|---|---:|---:|
+| Initial history | 2020–21 | — | — |
+| Training | 2021–22 / 2022–23 | 60 | 2,460 |
+| Validation | 2023–24 | 30 | 1,230 |
+| Development refit | 2021–22 through 2023–24 | 90 | 3,690 |
+| Final Testing | 2024–25 | 30 | 1,230 |
+
+A predicts next-season WP, selecting by Validation RMSE. B predicts Home Win probability/class, selecting by Validation Log Loss with fixed class threshold 0.5. No primary Random Split. SVM base/preprocessing and sigmoid calibration have separate chronological blocks. Testing never tunes, selects, recalibrates or updates parameters.
+
+## Model Families
+
+Regression: Mean/previous-WP baselines, Linear, Ridge, Lasso, KNN, CART, RF and XGBoost. Classification: majority/prior and fixed historical Logistic baselines, Logistic, LDA, QDA, KNN, CART, Linear/RBF SVM, RF and XGBoost. QDA passed recorded Training-only numerical gates.
+
+All 300 finite candidates succeeded; 132 model-by-feature settings were frozen. [Grid](docs/publication/hyperparameter_grid.md), [all candidates](results/prediction_phase2_20261206_v3/hyperparameter_search_results.csv), [frozen configurations](results/prediction_phase2_20261206_v3/selected_models.json).
+
+## Validation and Final Testing Results
+
+| Model | Features | Validation Primary Loss | Final Test Primary Loss |
+|---|---|---:|---:|
+| Linear Regression | F0 | RMSE 0.130180 | RMSE 0.131047 |
+| Linear Regression, primary | F7 | RMSE 0.126179 | RMSE 0.134273 |
+| LDA | F0 | Log Loss 0.631621 | Log Loss 0.626310 |
+| LDA, primary | F7 | Log Loss 0.629941 | Log Loss 0.628417 |
+
+Linear/F7 Test MAE=0.104905, R-squared=0.296813. LDA/F7 Test Accuracy=65.12%, ROC AUC=0.6973, Brier=0.219332. Confusion matrix: `[[291,270],[159,510]]`, true rows/predicted columns, positive Home Win.
+
+## Key Findings and Limitations
+
+- F7's small Validation gains did not persist in either primary family's Test.
+- Payroll/position salary shares showed no stable incremental improvement; F2 roster showed small observed, not established significant/stable, gains.
+- Frozen alternatives sometimes ranked better on Test; the primary models were **not reselected**.
+- Complexity and lower Training error did not guarantee generalization.
+- Historical publication vintages are unverified; final roster is not each game's membership or availability; payroll is partial reference data.
+- One Test season, 30 teams and dependent repeated-team games limit inference. Earlier descriptive work had inspected Test-season outcomes; no pristine prospective holdout is claimed. No iid significance, causal effect or proven live deployment is asserted.
+
+## Directory Structure
+
+Programs and the historical notebook stay in the project root to preserve imports. [Documentation index](docs/INDEX.md) distinguishes essential/supplementary/history/local-only files. [Results index](docs/RESULTS_INDEX.md) links original formal paths without duplicate figure directories. New datasets, caches, models and logs remain local; no scientific outputs are overwritten.
+
+## Installation and Reproducibility
+
+Windows CPython 3.14.0, [pinned environment](../requirements-nba.txt). Optional reader setup below was **not executed by this documentation release**; run from the repository root:
+
+```powershell
+py -3.14 -m venv .venv-nba
+.\.venv-nba\Scripts\python.exe -m pip install -r requirements-nba.txt
+.\.venv-nba\Scripts\python.exe -B nba_payroll_roster_project\verify_publication.py
+```
+
+Verification does not train. Full historical replay requires separately authorized identical source snapshots and local integrity archives. Clean-clone one-command retraining is not claimed. [Reproducibility guide](docs/REPRODUCIBILITY.md).
+
+## Documentation and References
+
+- [Full report](RESEARCH_REPORT.md), [index](docs/INDEX.md), [results](docs/RESULTS_INDEX.md).
+- [Design](docs/publication/experiment_design.md), [features](docs/publication/feature_sets.json), [availability](docs/publication/feature_availability_audit.csv).
+- [Mathematics](docs/publication/mathematical_formulations.md), [course](docs/publication/course_material_mapping.md), [references](docs/publication/references.bib).
+- [Figures](docs/publication/figure_inventory.csv), [interpretations](docs/publication/figure_interpretation.md).
+- [Dictionary](docs/publication/data_dictionary.md), [dataset metadata](docs/publication/dataset_manifest.json), [publication scope](docs/publication/PUBLICATION_SCOPE.md).
+
+ASML Weeks 1–12 and selected ESLII chapters support the methods. Codex assisted implementation, checking and writing; human review remains necessary. Full AI disclosure is in Chapter 18. No final slides or oral script are created by this documentation update.

@@ -1,0 +1,15 @@
+# Preserve scientific artifact bytes and SHA-256 across Windows/Linux clones.
+.gitattributes -text
+README.md -text
+requirements-nba.txt -text
+.gitignore -text
+nba_payroll_roster_project/*.py -text
+nba_payroll_roster_project/README.md -text
+nba_payroll_roster_project/RESEARCH_REPORT.md -text
+nba_payroll_roster_project/docs/INDEX.md -text
+nba_payroll_roster_project/docs/README.md -text
+nba_payroll_roster_project/docs/REPRODUCIBILITY.md -text
+nba_payroll_roster_project/docs/RESULTS_INDEX.md -text
+nba_payroll_roster_project/docs/publication/** -text
+nba_payroll_roster_project/results/prediction_phase2_20261206_v3/** -text
+nba_payroll_roster_project/results/prediction_phase3_20261207_v2/** -text

@@ -1,0 +1,21 @@
+experiment,candidate_id,reference_id,comparison,n,mean_paired_loss_difference,median_paired_loss_difference,fraction_lower_loss,inference
+A,A_Linear_Regression_F7_0,A_Mean_Baseline_none_0,selected_vs_baseline,30,-0.007610130950354663,-0.004566739890120616,0.5666666666666667,descriptive paired; no iid significance claim
+A,A_Linear_Regression_F7_0,A_Previous-season_WP_Baseline_none_0,selected_vs_baseline,30,-0.0036938112993532787,7.402703770500148e-05,0.5,descriptive paired; no iid significance claim
+A,A_Linear_Regression_F7_0,A_Linear_Regression_F0_0,same_family_F7_vs_F0,30,0.000856020774465213,-0.0004032379847694852,0.5333333333333333,descriptive paired; no iid significance claim
+A,A_Ridge_Regression_F7_0,A_Ridge_Regression_F0_0,same_family_F7_vs_F0,30,0.0008544894325060027,-0.00040281528622323093,0.5333333333333333,descriptive paired; no iid significance claim
+A,A_Lasso_Regression_F7_0,A_Lasso_Regression_F0_0,same_family_F7_vs_F0,30,0.0007361714127663263,-0.0001709435581450239,0.5333333333333333,descriptive paired; no iid significance claim
+A,A_KNN_Regression_F7_0,A_KNN_Regression_F0_1,same_family_F7_vs_F0,30,0.005781727146539759,-0.0001472337894110651,0.5333333333333333,descriptive paired; no iid significance claim
+A,A_CART_Regression_F7_2,A_CART_Regression_F0_1,same_family_F7_vs_F0,30,0.003472862847760044,0.0,0.26666666666666666,descriptive paired; no iid significance claim
+A,A_Random_Forest_Regressor_F7_0,A_Random_Forest_Regressor_F0_0,same_family_F7_vs_F0,30,0.0005243338807971214,6.659874054487342e-05,0.4666666666666667,descriptive paired; no iid significance claim
+A,A_XGBoost_Regressor_F7_0,A_XGBoost_Regressor_F0_1,same_family_F7_vs_F0,30,0.0013489361992824246,-0.00018541504980532387,0.5,descriptive paired; no iid significance claim
+B,B_LDA_F7_0,B_Majority_Class_plus_Training_Prior_Baseline_none_0,selected_vs_baseline,1230,-0.06115752289149011,-0.11548022824919196,0.6471544715447154,descriptive paired; no iid significance claim
+B,B_LDA_F7_0,B_Historical_Performance_Baseline_F0_0,selected_vs_baseline,1230,0.001700062154901797,0.0012209110174266347,0.47804878048780486,descriptive paired; no iid significance claim
+B,B_Logistic_Regression_F7_2,B_Logistic_Regression_F0_2,same_family_F7_vs_F0,1230,0.0018320479378862505,0.001568840253044712,0.4869918699186992,descriptive paired; no iid significance claim
+B,B_KNN_Classifier_F7_2,B_KNN_Classifier_F0_2,same_family_F7_vs_F0,1230,0.004574053138443829,0.0186921330121525,0.416260162601626,descriptive paired; no iid significance claim
+B,B_LDA_F7_0,B_LDA_F0_0,same_family_F7_vs_F0,1230,0.002106894022229929,0.0010884309075513965,0.4861788617886179,descriptive paired; no iid significance claim
+B,B_QDA_F7_1,B_QDA_F0_1,same_family_F7_vs_F0,1230,0.005174528202581956,0.00038805195249118265,0.4967479674796748,descriptive paired; no iid significance claim
+B,B_CART_Classifier_F7_1,B_CART_Classifier_F0_1,same_family_F7_vs_F0,1230,0.0,0.0,0.0,descriptive paired; no iid significance claim
+B,B_RBF_SVM_F7_0,B_RBF_SVM_F0_0,same_family_F7_vs_F0,1230,0.0006418866390610491,-0.00027256978642387075,0.5024390243902439,descriptive paired; no iid significance claim
+B,B_Random_Forest_Classifier_F7_1,B_Random_Forest_Classifier_F0_1,same_family_F7_vs_F0,1230,0.0035607204158660728,0.0036159870077804857,0.45691056910569106,descriptive paired; no iid significance claim
+B,B_XGBoost_Classifier_F7_1,B_XGBoost_Classifier_F0_1,same_family_F7_vs_F0,1230,0.0010110949268761586,0.003963600169761994,0.44471544715447153,descriptive paired; no iid significance claim
+B,B_Linear_SVM_F7_1,B_Linear_SVM_F0_1,same_family_F7_vs_F0,1230,0.003299425151369613,0.006126382389548102,0.43902439024390244,descriptive paired; no iid significance claim

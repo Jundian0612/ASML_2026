@@ -1,0 +1,19 @@
+experiment,candidate_id,feature,standardized_coefficient,interpretation
+A,A_Linear_Regression_F7_0,lag_winning_percentage,0.07285224187213167,noncausal conditional linear association; correlated/compositional predictors
+A,A_Linear_Regression_F7_0,lag_payroll_ratio,0.01844438318160848,noncausal conditional linear association; correlated/compositional predictors
+A,A_Linear_Regression_F7_0,lag_guard_roster_proportion,0.00993077527553727,noncausal conditional linear association; correlated/compositional predictors
+A,A_Linear_Regression_F7_0,lag_forward_roster_proportion,-0.015151800479307021,noncausal conditional linear association; correlated/compositional predictors
+A,A_Linear_Regression_F7_0,lag_guard_salary_share,-0.024031499319055183,noncausal conditional linear association; correlated/compositional predictors
+A,A_Linear_Regression_F7_0,lag_forward_salary_share,-0.008094453909041177,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_winning_percentage_difference,0.25634361659834926,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,pregame_cumulative_wp_difference,0.34695263258206355,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,pregame_recent5_wp_difference,0.023495610901532155,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,pregame_recent10_wp_difference,0.04546245750552429,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,rest_days_difference,0.13129114662131716,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,home_no_current_season_history,0.08956754006862519,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,away_no_current_season_history,-0.08330194211780027,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_payroll_ratio_difference,0.0859001694459808,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_guard_roster_proportion_difference,0.03345862420905433,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_forward_roster_proportion_difference,-0.07478868819827682,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_guard_salary_share_difference,-0.09593301046401762,noncausal conditional linear association; correlated/compositional predictors
+B,B_LDA_F7_0,lag_forward_salary_share_difference,-0.015584865578896545,noncausal conditional linear association; correlated/compositional predictors
