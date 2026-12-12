@@ -19,6 +19,8 @@ Course materials remain subject to their original rights. This documentation upd
 
 Do payroll and positional allocation add predictive information beyond historical performance? The dataset covers **2020–21 through 2024–25**: **2,583 roster player-season records, 150 team-seasons and 6,000 Regular Season games**. Salary is known for 2,505 records (96.98%); 78 remain unknown.
 
+Completed extensions assess **superstar salary concentration (Top-k, HHI and Gini), position-specific concentration, actual position minutes, roster continuity and pregame player-status information**. They retain the original models and are explicitly **post-test exploratory**, not new independent confirmatory tests.
+
 Payroll means the **known annual salary reference subtotal of the historical final roster**, not an official cap, tax, dead-cap or cash-payment ledger. Unknown salary is not set to zero.
 
 ### Methodology
@@ -59,6 +61,19 @@ Lower RMSE/Log Loss is better. **F7 did not outperform F0 within either primary 
 
 Historical publication vintages are unverified; final rosters are not game-day availability; only one Test season is available; repeated teams/games are dependent. Predictive association is not causality. [Full interpretation and limitations](nba_payroll_roster_project/RESEARCH_REPORT.md).
 
+### Completed Exploratory Extensions
+
+| Fixed comparison | Evaluation cohort | F0 loss | Extended loss |
+|---|---|---:|---:|
+| Linear Regression + lagged G/F minutes shares | 2024–25, 30 teams | RMSE 0.131047 | RMSE 0.126639 |
+| LDA + lagged G/F minutes-share differences | 2024–25, 1,230 games | Log Loss 0.626310 | Log Loss 0.623876 |
+| LDA + separate T−60 injury-status counts | 2023–24, 1,198 matched games | Log Loss 0.629470 | Log Loss 0.618340 |
+| LDA + separate T−60 injury-status counts | 2024–25, 1,218 matched games | Log Loss 0.626648 | Log Loss 0.622088 |
+
+Salary concentration showed smaller, less consistent incremental value; lagged position minutes and pregame status information showed directionally consistent observed improvements across the two evaluation seasons. These are **exploratory associations**, not causal findings or proven deployment performance. Injury cohorts use their own matched F0; losses from different samples are not directly ranked. Complete salary-weighted availability remains unestimated rather than treating unknown status as available.
+
+The external package's **40 result rows** reproduced primary losses and sample counts in all 40; **39/40** also matched every reported metric. One retention-baseline AUC discrepancy remains. Windows Python 3.14 now reads all eight cached Parquet inputs with pinned pyarrow 26.0.1; no other package versions were changed.
+
 ## Documentation
 
 | Resource | Contents |
@@ -73,6 +88,10 @@ Historical publication vintages are unverified; final rosters are not game-day a
 | [Figures](nba_payroll_roster_project/docs/publication/figure_inventory.csv) | Original formal PNG/PDF paths |
 | [Reproducibility](nba_payroll_roster_project/docs/REPRODUCIBILITY.md) | Environment, verification and replay boundaries |
 | [References](nba_payroll_roster_project/docs/publication/references.bib) | Course, textbook, datasets and software |
+| [Consolidated results](nba_payroll_roster_project/docs/research_consolidation_20261212_v1/README.md) | Formal and exploratory results, complete metrics and comparison scopes |
+| [Complete figure and EDA index](nba_payroll_roster_project/docs/research_consolidation_20261212_v1/FIGURE_AND_EDA_INDEX.md) | 53 entries with source paths, methods and interpretation |
+| [Seven-reference verification](nba_payroll_roster_project/docs/research_consolidation_20261212_v1/SEVEN_REFERENCES_VERIFICATION.md) | DOI metadata, reading scope and citation clarifications |
+| [Publication review](nba_payroll_roster_project/docs/research_consolidation_20261212_v1/PUBLICATION_REVIEW.md) | Aggregate-only candidate scope and local-only exclusions |
 
 The [original proposal](nba_payroll_roster_project/docs/ASML2026_proposal.pdf) is historical and predates the final prediction design. No final presentation is claimed or linked.
 
@@ -89,6 +108,7 @@ ASML_2026/
     *.py                              # Programs kept in place for imports
     nba_payroll_roster_analysis.ipynb  # Historical notebook
     docs/publication/                 # Public metadata and citations
+    docs/research_consolidation_20261212_v1/ # Completed research/result/reference index
     results/prediction_phase2_20261206_v3/  # Selected aggregate tables/figures
     results/prediction_phase3_20261207_v2/  # Frozen aggregate tables/figures
     data/                             # Historical tracked data; new datasets local-only
@@ -96,6 +116,8 @@ ASML_2026/
 ```
 
 Full local archives also contain workflow documents, source datasets, individual predictions, serialized models and logs; these are outside the new publication allowlist. Programs were not moved into artificial folders that break path dependencies.
+
+The externally supplied follow-up package and raw injury/source caches stay local because redistribution permission has not been established. Only reviewed original documentation, code and aggregate analyses are candidates for a later commit; this consolidation itself performs no commit or push.
 
 ## Reproducibility
 

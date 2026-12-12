@@ -1,5 +1,14 @@
 # Frozen Research Results
 
+## Final Consolidation and Post-test Extensions
+
+- [Complete Regression metrics](research_consolidation_20261212_v1/complete_regression_results.csv): RMSE, MAE, R-squared, matched baseline and scope.
+- [Complete Classification metrics](research_consolidation_20261212_v1/complete_classification_results.csv): Log Loss, Accuracy, AUC, Brier, Precision, Recall and F1.
+- [Core feature blocks](research_consolidation_20261212_v1/core_feature_block_results.csv), [interpretation](research_consolidation_20261212_v1/CONSOLIDATED_RESEARCH.md).
+- [Figure/EDA index](research_consolidation_20261212_v1/FIGURE_AND_EDA_INDEX.md), [seven verified references](research_consolidation_20261212_v1/SEVEN_REFERENCES_VERIFICATION.md), [external benchmarks](research_consolidation_20261212_v1/EXTERNAL_BENCHMARKS.md).
+
+Original formal and post-test exploratory rows remain separate. Different cohorts, cutoff times or frozen hyperparameters are not pooled into a single leaderboard. Supplied package originals, source data and individual predictions are not redistributed.
+
 ## Phase 2 — Training and Validation
 
 - [All 300 candidates](../results/prediction_phase2_20261206_v3/hyperparameter_search_results.csv).

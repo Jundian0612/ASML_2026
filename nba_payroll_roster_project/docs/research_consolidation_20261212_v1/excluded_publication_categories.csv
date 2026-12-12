@@ -1,0 +1,8 @@
+category,location,reason
+External supplied six files,data/nba_followup/,Redistribution permission unconfirmed; preserve local originals
+"Raw inputs, injury report snapshots, official downloaded PDFs",data/datasets/ and local audit source folders,Source rights and cache; use links/manifests not bulk redistribution
+Individual predictions and fitted binaries,local results predictions/models,Not needed for aggregate publication; retained for reproducibility
+Workflow instructions and internal research status,local ignored workflow files,Preserve working rules/private operational context; publish clean research narrative
+Local audit and Crossref raw records,ignored local consolidation audit,Internal checks; public selected metadata only
+Virtual environments and credentials,ignored local environment/configuration,Machine-specific or sensitive; pinned dependencies provided instead
+Unrelated pre-existing uncommitted changes,existing figure reorganization and other work,Not silently staged or deleted

@@ -51,3 +51,17 @@ Thumbs.db
 /nba_payroll_roster_project/complete_publication_tables.py
 /nba_payroll_roster_project/prepare_final_report_materials.py
 /nba_payroll_roster_project/validate_final_report_preparation.py
+
+# External package: redistribution permission has not been established.
+/nba_payroll_roster_project/data/nba_followup/
+/nba_payroll_roster_project/results/external_followup_audit_20261211_v1/
+/nba_payroll_roster_project/results/external_followup_audit_20261212_v1/
+/nba_payroll_roster_project/results/extension_completion_20261212_v1/
+/nba_payroll_roster_project/results/extension_completion_20261212_v2/*
+!/nba_payroll_roster_project/results/extension_completion_20261212_v2/figures/
+/nba_payroll_roster_project/docs/local_consolidation_audit_20261212_v1/
+
+# Legacy local checks contain workstation paths; preserve without publication.
+/nba_payroll_roster_project/results/salary_stage3_checks_20261130_v1/validation.json
+/nba_payroll_roster_project/results/salary_validation_checks_20261130_v1/environment_versions.json
+/nba_payroll_roster_project/results/salary_validation_checks_20261130_v1/validation.json

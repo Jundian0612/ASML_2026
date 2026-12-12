@@ -1,5 +1,12 @@
 # Research Documentation Index
 
+## Final Consolidation — Formal and Exploratory Research
+
+- [348-row results and complete metrics](research_consolidation_20261212_v1/README.md).
+- [Integrated interpretation](research_consolidation_20261212_v1/CONSOLIDATED_RESEARCH.md), [53-entry figure/EDA index](research_consolidation_20261212_v1/FIGURE_AND_EDA_INDEX.md).
+- [Original seven DOI references](research_consolidation_20261212_v1/SEVEN_REFERENCES_VERIFICATION.md), [additional reading](research_consolidation_20261212_v1/ADDITIONAL_LITERATURE.md).
+- [Publication review](research_consolidation_20261212_v1/PUBLICATION_REVIEW.md): supplied package, raw data, private notes and predictions remain local. No new model training, Commit or Push.
+
 ## Essential Research Outputs
 
 - [Comprehensive Research Report](../RESEARCH_REPORT.md): integrated 18-chapter theory, evidence and limitations.

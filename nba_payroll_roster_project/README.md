@@ -6,6 +6,8 @@ This completed study asks whether payroll, roster position composition and posit
 
 The [18-chapter comprehensive report](RESEARCH_REPORT.md) is the maintained, self-contained account, with Traditional Chinese explanations, mathematical derivations, actual results and references.
 
+The report now integrates completed **post-test exploratory extensions** on superstar salary concentration, position-specific concentration, exact position minutes, roster continuity and T−60 injury status. Financial concentration's incremental value is less stable; lagged position minutes and pregame status show directionally consistent observed loss reductions in the two evaluation seasons. These extensions are not new independent confirmatory tests and do not replace the original selected models.
+
 ## Research Objectives
 
 1. Assess financial and positional features' incremental predictive value.
@@ -84,13 +86,28 @@ Linear/F7 Test MAE=0.104905, R-squared=0.296813. LDA/F7 Test Accuracy=65.12%, RO
 - Historical publication vintages are unverified; final roster is not each game's membership or availability; payroll is partial reference data.
 - One Test season, 30 teams and dependent repeated-team games limit inference. Earlier descriptive work had inspected Test-season outcomes; no pristine prospective holdout is claimed. No iid significance, causal effect or proven live deployment is asserted.
 
-## Directory Structure
+## Completed Extension Research
 
-Programs and the historical notebook stay in the project root to preserve imports. [Documentation index](docs/INDEX.md) distinguishes essential/supplementary/history/local-only files. [Results index](docs/RESULTS_INDEX.md) links original formal paths without duplicate figure directories. New datasets, caches, models and logs remain local; no scientific outputs are overwritten.
+| Feature block / fixed model | 2023–24 evaluation | 2024–25 evaluation | Interpretation |
+|---|---|---|---|
+| Lagged G/F minute shares / Linear | RMSE 0.130180 → 0.126668, n=30 | RMSE 0.131047 → 0.126639, n=30 | Observed improvements in both seasons |
+| Lagged G/F minute differences / LDA | Log Loss 0.631621 → 0.629267, n=1,230 | Log Loss 0.626310 → 0.623876, n=1,230 | Actual past minutes, not current-game information |
+| T−60 separate Out/Doubtful/Questionable / LDA | Log Loss 0.629470 → 0.618340, n=1,198 | Log Loss 0.626648 → 0.622088, n=1,218 | Matched listing cohorts; not complete roster availability |
+| Top1/3/5, HHI/Gini, position HHI / Linear and LDA | Finite single-block comparisons completed | Small or unstable increments; Top-k did not improve | No new tuning or Test-based reselection |
+| Historical retained minutes / Linear and LDA | Matched shorter training history | Did not improve its matched F0 | Not pairwise prior shared success |
+| Salary-weighted availability | Reference bounds only | Point features remain NA | Unknown/unlisted is not Available |
+
+All 40 external result rows match primary loss/sample counts; 39 also match all reported metrics. One 2023–24 retention F0 AUC differs by approximately 0.00000133. Exact minutes, continuity and original injury inputs are now readable with pyarrow 26.0.1; all four original injury model rows match. T0 external and T−60 extension cohorts/cutoffs are different and are never directly ranked.
+
+The [complete results index](docs/research_consolidation_20261212_v1/README.md) provides Regression RMSE/MAE/R-squared and Classification Log Loss/Accuracy/AUC/Brier/Precision/Recall/F1, with formulas, sample scopes, baselines and source paths. [Seven-reference verification](docs/research_consolidation_20261212_v1/SEVEN_REFERENCES_VERIFICATION.md) records exact DOI metadata and actual reading boundaries; [additional literature](docs/research_consolidation_20261212_v1/ADDITIONAL_LITERATURE.md) is not treated as a same-data benchmark.
+
+## Directory Structure and Publication Scope
+
+Programs and the historical notebook stay in the project root to preserve imports. [Documentation index](docs/INDEX.md) distinguishes essential/supplementary/history/local-only files. [Results index](docs/RESULTS_INDEX.md) links original formal paths without duplicate figure directories. [Consolidation](docs/research_consolidation_20261212_v1/README.md) adds complete aggregate tables and a [53-entry figure inventory](docs/research_consolidation_20261212_v1/FIGURE_AND_EDA_INDEX.md). New datasets, external six-file package, caches, individual predictions, models and private audit notes remain local; no scientific outputs are overwritten. Redistribution rights for the supplied package are unconfirmed, so its original code/documents/data are not release candidates.
 
 ## Installation and Reproducibility
 
-Windows CPython 3.14.0, [pinned environment](../requirements-nba.txt). Optional reader setup below was **not executed by this documentation release**; run from the repository root:
+Windows CPython 3.14.0, [pinned environment](../requirements-nba.txt), including pyarrow26.0.1 added during the preceding authorized environment repair. Existing package versions are unchanged. The commands below are setup instructions for a reader, **not commands executed during this consolidation**; run from the repository root:
 
 ```powershell
 py -3.14 -m venv .venv-nba
