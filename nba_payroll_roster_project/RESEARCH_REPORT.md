@@ -232,7 +232,7 @@ B Training Home Win=1,383/2,460（56.22%）、Validation=668/1,230（54.31%）�
 
 ### 3.1 Statistical Learning, Conditional Risk and Bias–Variance
 
-令  $`D=\{(X_i,Y_i)\}_{i=1}^n`$  為 Training observations， $`\hat f_D`$  為估計函數。Regression 輸出連續勝率；Classification 估計機率  $`p(x)=P(Y=1\mid X=x)`$  與類別。一般風險為
+令  $`D=\lbrace (X_i,Y_i)\rbrace _{i=1}^n`$  為 Training observations， $`\hat f_D`$  為估計函數。Regression 輸出連續勝率；Classification 估計機率  $`p(x)=P(Y=1\mid X=x)`$  與類別。一般風險為
 
 $$
 R(f)=\mathbb E[L(Y,f(X))],\qquad R^*=\inf_f R(f).
@@ -256,7 +256,7 @@ $$
 
 #### 3.1.2 Bayes Classifier and Probability Losses
 
-Binary 0–1 Loss 下，預測 1 的 conditional risk 為  $`1-p(x)`$，預測 0 為  $`p(x)`$，故等成本 Bayes Rule 為  $`1\{p(x)\ge 1/2\}`$，Bayes conditional risk 為  $`\min(p,1-p)`$。不對稱成本時 threshold 可不同，但本研究事前固定 0.5，未以 Test 調 threshold。
+Binary 0–1 Loss 下，預測 1 的 conditional risk 為  $`1-p(x)`$，預測 0 為  $`p(x)`$，故等成本 Bayes Rule 為  $`1\lbrace p(x)\ge 1/2\rbrace`$，Bayes conditional risk 為  $`\min(p,1-p)`$。不對稱成本時 threshold 可不同，但本研究事前固定 0.5，未以 Test 調 threshold。
 
 若以機率  $`q`$  作決策，conditional Log Loss 為  $`-p\log q-(1-p)\log(1-q)`$；導數為  $`-p/q+(1-p)/(1-q)`$，在  $`q=p`$  達最低值（邊界取極限）。同理 conditional Brier Loss 為  $`p(1-q)^2+(1-p)q^2=p(1-p)+(q-p)^2`$，最優亦為  $`p`$。這說明估計 Posterior Probability 不等同僅追求分類正確率。
 
@@ -267,7 +267,7 @@ Binary 0–1 Loss 下，預測 1 的 conditional risk 為  $`1-p(x)`$，預測 0
 若  $`Y=f^*(x)+\epsilon`$，固定  $`x`$、 $`E[\epsilon\mid x]=0`$、Variance 有限且未來 Noise 與 Training sample 獨立，則
 
 $$
-E_{D,Y}[(Y-\hat f_D(x))^2\mid x]=\sigma^2(x)+\{E_D[\hat f_D(x)]-f^*(x)\}^2+\mathrm{Var}_D(\hat f_D(x)).
+E_{D,Y}[(Y-\hat f_D(x))^2\mid x]=\sigma^2(x)+\lbrace E_D[\hat f_D(x)]-f^*(x)\rbrace ^2+\mathrm{Var}_D(\hat f_D(x)).
 $$
 
 加減  $`E_D\hat f_D(x)`$  後，零均值交叉項消失，得到 Noise、Squared Bias 與 Variance。這是標準條件下的恆等式；本研究沒有獨立重複抽樣估計三個分量，不能以一條 Training/Validation 曲線直接量出它們。NBA 比賽有球隊、對手及時間相依，季節分布亦可能不同。
@@ -276,7 +276,7 @@ $$
 
 ### 3.2 Feature Engineering and Mathematical Definitions
 
-令  $`R_{jt}`$  為 Team  $`j`$  在 Source Season  $`t`$  的 unique final-roster players， $`K_{jt}\subseteq R_{jt}`$  為薪資已知者； $`s_{it}`$  為年度參考 Salary， $`w_{ip}\ge0`$  是 Position  $`p\in\{G,F,C\}`$  權重且合計 1。
+令  $`R_{jt}`$  為 Team  $`j`$  在 Source Season  $`t`$  的 unique final-roster players， $`K_{jt}\subseteq R_{jt}`$  為薪資已知者； $`s_{it}`$  為年度參考 Salary， $`w_{ip}\ge0`$  是 Position  $`p\in\lbrace G,F,C\rbrace`$  權重且合計 1。
 
 $$
 P^{obs}_{jt}=\sum_{i\in K_{jt}}s_{it},\quad \bar P_t=\frac1{30}\sum_{j=1}^{30}P^{obs}_{jt},\quad PR_{jt}=P^{obs}_{jt}/\bar P_t.
@@ -294,13 +294,13 @@ $$
 WP_{jt}=W_{jt}/G_{jt},\qquad \Delta Z_g=Z_{home,t}-Z_{away,t}.
 $$
 
-對 Experiment A，Features 是上述 Season  $`t`$  變數、Target 為  $`WP_{j,t+1}`$。對 B，年度 predictors 均為 Home–Away Difference。動態資料以  $`H_j(g)=\{h:date(h)<date(g),\ h\text{ is a completed same-season regular game of }j\}`$  定義：
+對 Experiment A，Features 是上述 Season  $`t`$  變數、Target 為  $`WP_{j,t+1}`$。對 B，年度 predictors 均為 Home–Away Difference。動態資料以  $`H_j(g)=\lbrace h:date(h)<date(g),\ h\text{ is a completed same-season regular game of }j\rbrace`$  定義：
 
 $$
 CWP_j(g)=\frac{\sum_{h\in H_j(g)}Win_{jh}}{\lvert H_j(g)\rvert},\quad R_kWP_j(g)=\frac{\sum_{h\in Last_k(H_j(g))}Win_{jh}}{\min(k,\lvert H_j(g)\rvert)},\ k=5,10.
 $$
 
-無同季歷史時分母為零，保留 NA，並設  $`N_j(g)=1\{\lvert H_j(g)\rvert=0\}`$；不把首場當 0% 勝率。Rest Days 為比賽日期減前次同季 Regular Season 比賽日期再減 1；首場仍 NA，不假裝含季前、季後及傷病的完整休息。兩隊 Difference 只要任一方無歷史便可為 NA，交給當前 fit pool median 處理，兩個 flags 保留。未發現同隊同日多場的模糊排序；若有，date-only 不能以 ID 猜時間。
+無同季歷史時分母為零，保留 NA，並設  $`N_j(g)=1\lbrace \lvert H_j(g)\rvert=0\rbrace`$；不把首場當 0% 勝率。Rest Days 為比賽日期減前次同季 Regular Season 比賽日期再減 1；首場仍 NA，不假裝含季前、季後及傷病的完整休息。兩隊 Difference 只要任一方無歷史便可為 NA，交給當前 fit pool median 處理，兩個 flags 保留。未發現同隊同日多場的模糊排序；若有，date-only 不能以 ID 猜時間。
 
 | Block | Actual Variables | Source / Implementation | Missingness / Availability |
 |---|---|---|---|
@@ -506,8 +506,8 @@ $$
 #### 4.1.3 A4 Ridge／A5 Lasso
 
 $$
-\hat\beta_R=\arg\min\{\mathrm{SSE}+\alpha\lVert \beta\rVert_2^2\},\quad
-\hat\beta_L=\arg\min\{\tfrac1{2n}\mathrm{SSE}+\alpha\lVert \beta\rVert_1\}.
+\hat\beta_R=\arg\min\lbrace \mathrm{SSE}+\alpha\lVert \beta\rVert_2^2\rbrace ,\quad
+\hat\beta_L=\arg\min\lbrace \tfrac1{2n}\mathrm{SSE}+\alpha\lVert \beta\rVert_1\rbrace .
 $$
 
 intercept 不 penalize；features 先用 fit pool StandardScaler。Ridge shrinkage 降低不穩定性但增加 bias；Lasso 可產生 sparsity，相關 predictors 可能互相替代，不等於選出真因果變數。兩套 objective scaling 不同，不直接比較 alpha 數值大小。家族代表 F7：Ridge alpha=.1；Lasso alpha=.001,max_iter=10000；所有 F sets 實際設定見凍結 CSV。
@@ -598,7 +598,7 @@ RMSE 約為勝率 13.43 percentage points，不表示每隊都偏差此值；MAE
 
 ### 4.2 Experiment B — Game-level Win/Loss Prediction
 
-Target  $`Y_g=1`$  表示 Home-designated Team 贏球；每個模型輸出  $`\hat p_g`$  與  $`\hat y_g=1\{\hat p_g\ge0.5\}`$。Decision Boundary 決定機率達 threshold 的區域，Decision Score 則未必為 Posterior Probability。以下十一項方法（Historical Baseline 與同規格 Logistic 的證據不重複計算）均為實際執行，QDA 的 Training sample/rank/condition gates 通過。
+Target  $`Y_g=1`$  表示 Home-designated Team 贏球；每個模型輸出  $`\hat p_g`$  與  $`\hat y_g=1\lbrace \hat p_g\ge0.5\rbrace`$。Decision Boundary 決定機率達 threshold 的區域，Decision Score 則未必為 Posterior Probability。以下十一項方法（Historical Baseline 與同規格 Logistic 的證據不重複計算）均為實際執行，QDA 的 Training sample/rank/condition gates 通過。
 
 <a name="b1-majority-class--priorb2-historical-performance-baselineweeks45esl24"></a>
 
@@ -612,7 +612,7 @@ Target  $`Y_g=1`$  表示 Home-designated Team 贏球；每個模型輸出  $`\h
 
 $$
 p_\beta(x)=\frac1{1+e^{-(\beta_0+z^T\beta)}},\quad
-\hat\beta=\arg\min\left\{\sum_i\ell_{log}(y_i,p_\beta(x_i))+\frac1{2C}\lVert \beta\rVert_2^2\right\}.
+\hat\beta=\arg\min\left\lbrace \sum_i\ell_{log}(y_i,p_\beta(x_i))+\frac1{2C}\lVert \beta\rVert_2^2\right\rbrace .
 $$
 
 此為 scikit-learn1.7.2/lbfgs、等權重的等價 objective，亦可除以 n 寫 average loss 加  $`1/(2Cn)`$  penalty；intercept 不 penalize。代表 F7/C10,max_iter2000；historical 基準 C1。模型假設線性 log-odds，不要求 features marginally Gaussian。可解釋及有界機率，限制為 misspecification 與相關 features；estimated posterior 不是已知真值。
@@ -655,7 +655,7 @@ leaf probability 為該 leaf 的 Training class fraction，split criterion 為 G
 
 #### 4.2.6 B8 Linear SVM／B9 RBF SVM
 
-以  $`u_i=2y_i-1\in\{-1,1\}`$：
+以  $`u_i=2y_i-1\in\lbrace -1,1\rbrace`$：
 
 $$
 \min_{w,b,\xi}\frac12\lVert w\rVert^2+C\sum_i\xi_i,\quad
@@ -942,7 +942,7 @@ Lag-only Logistic C10 Log Loss .655603，rolling 對照 .626752，是不同資�
 對已知年度薪資集合  $`K`$，令  $`s_i>0`$、 $`S_K=\sum_{i\in K}s_i`$、 $`q_i=s_i/S_K`$， $`n=\lvert K\rvert`$。未知金額不參與小計，但保留缺失標記，並非視為 0。Top-k 描述少數高薪者占比，HHI 著重份額平方，Gini 則描述整體分配差異；它們均不是球員品質的直接量測。
 
 $$
-Top_k=\sum_{i=1}^{\min(k,n)}q_{[i]},\qquad k\in\{1,3,5\}.
+Top_k=\sum_{i=1}^{\min(k,n)}q_{[i]},\qquad k\in\lbrace 1,3,5\rbrace .
 $$
 
 $$
@@ -999,7 +999,7 @@ $$
 
 ### 5.2 Position-specific Salary Concentration
 
-令  $`w_{ip}\in\{0,1/2,1\}`$  為既有 G/F/C Fractional Allocation， $`a_{ip}=s_iw_{ip}`$、 $`S_p=\sum_{i\in K}a_{ip}`$。Position Salary Share 是「全部已知薪資中，多少配置給該位置」；Position-specific HHI 是「該位置的薪資是否集中在少數球員」。
+令  $`w_{ip}\in\lbrace 0,1/2,1\rbrace`$  為既有 G/F/C Fractional Allocation， $`a_{ip}=s_iw_{ip}`$、 $`S_p=\sum_{i\in K}a_{ip}`$。Position Salary Share 是「全部已知薪資中，多少配置給該位置」；Position-specific HHI 是「該位置的薪資是否集中在少數球員」。
 
 $$
 PositionSalaryShare_p=\frac{S_p}{S_K},\qquad PlayerPositionShare_{ip}=\frac{a_{ip}}{S_p}.
