@@ -79,7 +79,7 @@ The external package's **40 result rows** reproduced primary losses and sample c
 | Resource | Contents |
 |---|---|
 | [NBA project README](nba_payroll_roster_project/README.md) | Detailed project orientation |
-| [Comprehensive research report](nba_payroll_roster_project/RESEARCH_REPORT.md) | 18 chapters; Traditional Chinese, English terminology and mathematics |
+| [Comprehensive research report](nba_payroll_roster_project/RESEARCH_REPORT.md) | 8 chapters and 2 appendices; Traditional Chinese, English terminology and mathematics |
 | [Documentation index](nba_payroll_roster_project/docs/INDEX.md) | Essential, supplementary and historical material |
 | [Frozen design](nba_payroll_roster_project/docs/publication/experiment_design.md) | Features, chronology and assessment |
 | [Mathematical formulations](nba_payroll_roster_project/docs/publication/mathematical_formulations.md) | Integrated theory navigation |
@@ -121,14 +121,14 @@ The externally supplied follow-up package and raw injury/source caches stay loca
 
 ## Reproducibility
 
-Recorded environment: Windows CPython 3.14.0, [pinned dependencies](requirements-nba.txt), seed 42, one CPU thread. Public artifact verification fits no models:
+Recorded environment: Windows CPython 3.14.0, [pinned dependencies](requirements-nba.txt), seed 42, one CPU thread. The historical publication verifier fits no models and targets its original 18-chapter document snapshot:
 
 ```powershell
 .\.venv-nba\Scripts\python.exe -B nba_payroll_roster_project\verify_publication.py
 ```
 
-Source datasets require separate lawful acquisition. Raw/integrated data, row-level predictions, private manifests, models and third-party teaching texts are not added by this release. Full historical replay requires the corresponding local archive; a clean clone is not advertised as a one-command complete reproduction. See the [guide](nba_payroll_roster_project/docs/REPRODUCIBILITY.md).
+The current report has eight chapters; historical documentation-hash and chapter-count checks are version-specific, not a validator for the restructured report. See [Appendix B](nba_payroll_roster_project/RESEARCH_REPORT.md#appendix-b-reproducibility) for current verification boundaries. Source datasets require separate lawful acquisition. Raw/integrated data, row-level predictions, private manifests, models and third-party teaching texts are not added by this release. Full historical replay requires the corresponding local archive; a clean clone is not advertised as a one-command complete reproduction. See the [guide](nba_payroll_roster_project/docs/REPRODUCIBILITY.md).
 
 ## References and AI Usage
 
-The study draws on [ASML](https://chtsao.gitlab.io/asml26/posts/), Hastie, Tibshirani and Friedman (2009), and the documented public dataset repositories. OpenAI Codex assisted implementation, checking and writing; the researcher remains responsible for reviewing sources, assumptions and conclusions. AI is not independent empirical evidence. [Full disclosure](nba_payroll_roster_project/RESEARCH_REPORT.md#chapter-18-references-and-ai-usage-disclosure).
+The study draws on [ASML](https://chtsao.gitlab.io/asml26/posts/), Hastie, Tibshirani and Friedman (2009), and the documented public dataset repositories. OpenAI Codex assisted implementation, checking and writing; the researcher remains responsible for reviewing sources, assumptions and conclusions. AI is not independent empirical evidence. [Full disclosure](nba_payroll_roster_project/README.md#documentation-and-references).

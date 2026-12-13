@@ -4,7 +4,7 @@
 
 This completed study asks whether payroll, roster position composition and position salary allocation improve prediction beyond historical performance. Annual features are lagged; game-level history contains only completed earlier games. Limited hyperparameter searches use fixed temporal splits. The Validation-selected models are **Linear Regression/F7** and **LDA/F7**. Both F7 configurations performed worse than same-model F0 on Final Testing. This is **retrospective out-of-sample prediction**, not causal inference or validated historical live deployment.
 
-The [18-chapter comprehensive report](RESEARCH_REPORT.md) is the maintained, self-contained account, with Traditional Chinese explanations, mathematical derivations, actual results and references.
+The [eight-chapter comprehensive report with two appendices](RESEARCH_REPORT.md) is the maintained, self-contained account, with Traditional Chinese explanations, mathematical derivations, actual results and references.
 
 The report now integrates completed **post-test exploratory extensions** on superstar salary concentration, position-specific concentration, exact position minutes, roster continuity and T−60 injury status. Financial concentration's incremental value is less stable; lagged position minutes and pregame status show directionally consistent observed loss reductions in the two evaluation seasons. These extensions are not new independent confirmatory tests and do not replace the original selected models.
 
@@ -115,7 +115,7 @@ py -3.14 -m venv .venv-nba
 .\.venv-nba\Scripts\python.exe -B nba_payroll_roster_project\verify_publication.py
 ```
 
-Verification does not train. Full historical replay requires separately authorized identical source snapshots and local integrity archives. Clean-clone one-command retraining is not claimed. [Reproducibility guide](docs/REPRODUCIBILITY.md).
+The historical verifier does not train, but its original 18-chapter and documentation-hash assertions are version-specific. For the restructured report, see [Appendix B](RESEARCH_REPORT.md#appendix-b-reproducibility); original scientific artifacts remain unchanged. Full historical replay requires separately authorized identical source snapshots and local integrity archives. Clean-clone one-command retraining is not claimed. [Reproducibility guide](docs/REPRODUCIBILITY.md).
 
 ## Documentation and References
 
@@ -125,4 +125,4 @@ Verification does not train. Full historical replay requires separately authoriz
 - [Figures](docs/publication/figure_inventory.csv), [interpretations](docs/publication/figure_interpretation.md).
 - [Dictionary](docs/publication/data_dictionary.md), [dataset metadata](docs/publication/dataset_manifest.json), [publication scope](docs/publication/PUBLICATION_SCOPE.md).
 
-ASML Weeks 1–12 and selected ESLII chapters support the methods. Codex assisted implementation, checking and writing; human review remains necessary. Full AI disclosure is in Chapter 18. No final slides or oral script are created by this documentation update.
+ASML Weeks 1–12 and selected ESLII chapters support the methods. OpenAI Codex assisted code development, data processing and verification, source organization, mathematical explanations and drafting. Numerical findings come from saved experiments; the researcher reviews assumptions, citations and conclusions. AI assistance is not independent scientific evidence. This statement remains available for course-submission disclosure requirements.

@@ -9,7 +9,7 @@
 
 ## Essential Research Outputs
 
-- [Comprehensive Research Report](../RESEARCH_REPORT.md): integrated 18-chapter theory, evidence and limitations.
+- [Comprehensive Research Report](../RESEARCH_REPORT.md): integrated eight-chapter report with two appendices, theory, evidence and limitations.
 - [Project README](../README.md): English orientation.
 - [Reproducibility](REPRODUCIBILITY.md), [Final Results](RESULTS_INDEX.md).
 - [Design](publication/experiment_design.md), [exact Features](publication/feature_sets.json), [Availability Audit](publication/feature_availability_audit.csv), [Split Summary](publication/dataset_split_summary.csv).
