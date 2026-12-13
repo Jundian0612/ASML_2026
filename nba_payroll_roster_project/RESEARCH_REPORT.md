@@ -1218,3 +1218,46 @@ Windows既有.venv-nba、CPU1、seed42，套件精確版本在根目錄requireme
 | [The Elements of Statistical Learning](https://doi.org/10.1007/978-0-387-84858-7) | 2009 | Supervised learning／風險與模型評估之理論教材 | 提供Conditional Expectation、LDA、regularization與ensemble依據，非NBA特定實證結論 |
 | [Strictly Proper Scoring Rules, Prediction, and Estimation](https://doi.org/10.1198/016214506000001437) | 2007 | Proper scoring rules／機率估計理論 | 支持LogLoss及Brier的目標，不能保證有限sample改善顯著；2007卷期年保留 |
 | [Out-of-sample tests of forecasting accuracy: an analysis and review](https://doi.org/10.1016/s0169-2070(00)00065-0) | 2000 | Out-of-sample方法回顧／fixed與rolling origins | 更新動態inputs與重新fit參數不同；多個評估period較能揭露不穩定，非授權本研究重調參 |
+
+
+## Critical Literature Review and Comparative Evaluation — Documentation Amendment
+
+本節補充完成研究的批判性閱讀，不新增模型或獨立驗證。[逐篇14項評論](docs/critical_review_20261212_v1/CRITICAL_LITERATURE_REVIEW.md)、[11欄文獻矩陣](docs/critical_review_20261212_v1/RESEARCH_COMPARISON_MATRIX.md)、[模型假設與實際分數](docs/critical_review_20261212_v1/MODEL_STRENGTHS_AND_LIMITATIONS.md)構成完整分析。Author-stated、Our appraisal、Unknown分開；Abstract-only不推測split、樣本或結果。原七篇及重要七篇增補文獻均列閱讀範圍。此為研究特色比較，不主張首創性。
+
+### Constructs, Horizons and Fair Comparisons
+
+Katayama的active／regular／all-player cohort與Kim的minutes cohorts提醒：改變納入集合即改變dispersion分母與估計問題。我們已知final-roster薪資小計不等於當場在隊資源；Top-k、HHI、Gini未拆expected／conditional薪資，不能宣稱已重做Simmons/Berri。本研究2023–24與2024–25同季相關及lagged loss的不穩定，不足以推翻他們各自的關係分析。
+
+Mukherjee的pairwise prior shared success含成功的隊友關係；我們historical retained minutes僅衡量保留資源，不含逐對關係及成功品質，負結果不是對其理論的否證。該文更長歷史／跨運動／skills與relations，比我們完整；我們補充的是salary配置的共同baseline增量，不是取代其協作構念。
+
+Horvat歷史效率與窗口更新、Rios長序列、Ouyang前2/3節與全場統計具有不同資訊集合。我們固定模型並更新strictly pre-game histories，不等於其所有rolling安排。Ouyang in-game任務合法，只有挪用當場統計聲稱T−60才時間錯置；SHAP預測歸因不等於可干預的勝負效果。Rios Abstract的9,840 games是sequence length，不是已核實Test樣本數；其72.35% Accuracy不可與本研究直接排名。
+
+Sarlis歷史傷病類型與missed-game burden提供較深健康分類；T−60則檢驗發布時間及當時status增量，兩者互補不互證。Out／Doubtful／Questionable分開、Unknown與Not Yet Submitted不當Available；報告列示不完整，完整salary-weighted availability及player-quality weighting仍缺。
+
+### Model Effect versus Feature Effect
+
+相同資料D及凍結估計流程下，增量是 $\Delta=L_D(\hat f_{F0})-L_D(\hat f_{F0+B})$。不同family／hyperparameters／樣本會同時帶入Model或Tuning Effect。新增模型文件逐項列F0與F7的HP是否相同，避免把所有差距歸features。
+
+| Configuration | Validation Primary Loss | Test Primary Loss | Interpretation |
+|---|---|---|---|
+| OLS/F0 | RMSE0.130180 | RMSE0.131047 | 同模型historical對照 |
+| OLS/F7, selected | RMSE0.126179 | RMSE0.134273 | Validation小優勢未延續 |
+| RF Regressor/F5 | RMSE0.132304 | RMSE0.135431 | 較OLS/F7差，但F set也不同 |
+| XGBoost Regressor/F1 | RMSE0.138755 | RMSE0.137054 | 不代表所有boosting配置必差 |
+| LDA/F0 | LL0.631621 | LL0.626310 | 同模型historical對照 |
+| LDA/F7, selected | LL0.629941 | LL0.628417 | Test未優於同模型F0 |
+| RF Classifier/F2 | LL0.631428 | LL0.625891 | Test低於LDA/F7，不據此改主模型 |
+
+故不能宣稱linear或ensemble普遍最佳。Ridge/Lasso近似OLS不表示正則化無效，QDA gates通過但loss較差不表示未成功執行。SVM額外時間校準、較小base-fit pool亦須納入比較。Training／Validation差距只是診斷，沒有直接估出Bias–Variance分解各項。
+
+### Contributions with Explicit Counterweights
+
+可支持的研究特色是Incremental Predictive Value、Dual Tasks、position-specific concentration、Temporal Evaluation、Matched F0、proper probability metrics、T−60及負結果透明度。原正式主模型不變；新的minutes與injury改善皆為Post-test Exploratory，並非全指標改善或新Confirmatory Test。
+
+主要不足：A小樣本／一個正式Test季；B重複team與dyadic dependence；未知薪資與非cap/cash的reference口徑；historical publication availability未驗證；不完整game-date membership；缺player-quality-weighted availability及pairwise shared success；沒有同場同cutoff外部benchmark。別篇長期cohort、關係網絡、傷病分類、live calibration inference或long sequences做得更深，不因其目標不同而說它有缺點。
+
+ESLII提供風險／正則化／模型比較框架；Gneiting/Raftery支持LogLoss/Brier的strict propriety，不保證有限樣本顯著；Tashman提醒fixed origins、rolling inputs及parameter recalibration需分開。我們未充分實現多季外部origins、dependent uncertainty、完整分布預測或continuous calibration inference。Future Work只作缺口說明，本次不啟動新研究。
+
+### Numerical Correction and Provenance
+
+外部比較文件的Linear/F7 Test RMSE由誤植0.134873修正為正式CSV的0.13427348713386175，展示六位0.134273。完整Correction Ledger與hash amendment見 [Review Manifest](docs/critical_review_20261212_v1/review_manifest.json)。原CSV、模型、predictions及科學manifest不改，舊documentation seal保留作舊版本快照。本輪未重訓、未調參、未Commit／Push。

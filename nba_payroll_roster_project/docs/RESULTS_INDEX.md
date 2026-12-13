@@ -29,3 +29,10 @@ Primary models remain Linear/F7 and LDA/F7. Test rankings never reselect them. O
 ## Figures
 
 [Inventory](publication/figure_inventory.csv) provides original PNG/PDF paths, split labels and hashes. [Interpretation](publication/figure_interpretation.md) describes axes, purpose and limits. No figures were regenerated. Individual predictions and source rows remain local; [scope](publication/PUBLICATION_SCOPE.md) and [hashes](publication/artifact_manifest.json) explain the reviewed aggregate-only package.
+
+## Critical Literature and Model Evaluation (2026-12-12)
+
+- [Critical Review: fourteen fields per study](critical_review_20261212_v1/CRITICAL_LITERATURE_REVIEW.md).
+- [Comparative Research Matrix](critical_review_20261212_v1/RESEARCH_COMPARISON_MATRIX.md).
+- [Model Strengths, Limitations and Frozen Scores](critical_review_20261212_v1/MODEL_STRENGTHS_AND_LIMITATIONS.md).
+- [Documentation Amendment / Hash Record](critical_review_20261212_v1/README.md). Original result CSVs and frozen models remain unchanged.

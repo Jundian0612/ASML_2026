@@ -29,3 +29,10 @@ The notebook, same-season EDA, proposal and Week 3 coursework predate the final 
 ## Local-only Files
 
 Full workflow status/rules, snapshots, integrated row datasets, individual predictions, model binaries, machine-specific manifests, internal audits and working logs remain local. Public counterparts omit workstation metadata. The archive is not needed to understand the report but is needed for exact historical replay. No private conversation or workstation paths are included here.
+
+## Critical Literature and Model Evaluation (2026-12-12)
+
+- [Critical Review: fourteen fields per study](critical_review_20261212_v1/CRITICAL_LITERATURE_REVIEW.md).
+- [Comparative Research Matrix](critical_review_20261212_v1/RESEARCH_COMPARISON_MATRIX.md).
+- [Model Strengths, Limitations and Frozen Scores](critical_review_20261212_v1/MODEL_STRENGTHS_AND_LIMITATIONS.md).
+- [Documentation Amendment / Hash Record](critical_review_20261212_v1/README.md). Original result CSVs and frozen models remain unchanged.
