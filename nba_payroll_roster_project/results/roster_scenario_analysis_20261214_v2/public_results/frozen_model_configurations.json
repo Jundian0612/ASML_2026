@@ -1,0 +1,420 @@
+[
+  {
+    "task": "A",
+    "model": "Linear Regression",
+    "feature_set": "F7",
+    "candidate_id": "A_Linear_Regression_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {},
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "3574e38c7957f7551d5fea2c6dbeecdd9a708a2a5b6ab5b429a91e94816fd6c6",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "Ridge Regression",
+    "feature_set": "F7",
+    "candidate_id": "A_Ridge_Regression_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "alpha": 0.1
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "f0c72ec8d0dbda2a2a6535c6614970c3dbf387afb4df27e1b73bdaa55a2a4136",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "Lasso Regression",
+    "feature_set": "F7",
+    "candidate_id": "A_Lasso_Regression_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "alpha": 0.001,
+      "max_iter": 10000
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "649d2acade0e9c1d182d902632bc2606563da9739ef1acbc00d41c177b45dafd",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "KNN Regression",
+    "feature_set": "F7",
+    "candidate_id": "A_KNN_Regression_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "f3892d2df045c12d86aeb746505a328220c4b5dafd62f6b9117a22eb5c2a5588",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "CART Regression",
+    "feature_set": "F7",
+    "candidate_id": "A_CART_Regression_F7_2",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 5
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "96b350fb658c7b1dd1e370db4f692f44486e38b2ee24e308d7eb40b794a77735",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "feature_set": "F7",
+    "candidate_id": "A_Random_Forest_Regressor_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "max_depth": 2,
+      "min_samples_leaf": 5,
+      "n_estimators": 200,
+      "n_jobs": 1
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "3012c36295fd76b92279c2c34d7e79b495315511c79319964c0c8208b3ec4f29",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "feature_set": "F7",
+    "candidate_id": "A_XGBoost_Regressor_F7_0",
+    "features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ],
+    "hyperparameters": {
+      "device": "cpu",
+      "learning_rate": 0.03,
+      "max_depth": 1,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "reg_lambda": 10,
+      "tree_method": "hist"
+    },
+    "fit_n": 90,
+    "calibration_n": 0,
+    "artifact_sha256": "be18d142adf540b090a618c3d0b42d978e6b63c98e0eb6e20e1567fe17792a90",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "Logistic Regression",
+    "feature_set": "F7",
+    "candidate_id": "B_Logistic_Regression_F7_2",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "C": 10.0,
+      "max_iter": 2000
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "0509a08ee1870d3bd55778e489a09e70c1404aeef119f4e1723b85575276b8fc",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "KNN Classifier",
+    "feature_set": "F7",
+    "candidate_id": "B_KNN_Classifier_F7_2",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "n_neighbors": 75,
+      "weights": "uniform"
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "7a2317bf170b2b4f47ed1c7aebeb48920e80bcd6334e15a3a8258e784b63583c",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "LDA",
+    "feature_set": "F7",
+    "candidate_id": "B_LDA_F7_0",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "shrinkage": "auto",
+      "solver": "lsqr"
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "4fa82f14082162fa57d91f5655e3ab04891e0807ffb11f67b06edbacd3e7cece",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "QDA",
+    "feature_set": "F7",
+    "candidate_id": "B_QDA_F7_1",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "reg_param": 0.5
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "f24dbec8ccbf64ba2edd5f6804c2635045c07f2c61d37f246946c5919c5034c8",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "CART Classifier",
+    "feature_set": "F7",
+    "candidate_id": "B_CART_Classifier_F7_1",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 50
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "d9d0e49c41ed9fb7e38d28581d687ac01cbaec3a70475a39728a70f196614301",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "RBF SVM",
+    "feature_set": "F7",
+    "candidate_id": "B_RBF_SVM_F7_0",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "C": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "probability": false
+    },
+    "fit_n": 2460,
+    "calibration_n": 1230,
+    "artifact_sha256": "cb6a0998ffc1570c4bed2f761a2f82a950dfee31014c52cadecced2c75a5cb78",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "feature_set": "F7",
+    "candidate_id": "B_Random_Forest_Classifier_F7_1",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 30,
+      "n_estimators": 200,
+      "n_jobs": 1
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "1e4d1c5c0c03f98ca0c313a3e6848e203dadc5b0832451851a47d1b4040b777a",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "feature_set": "F7",
+    "candidate_id": "B_XGBoost_Classifier_F7_1",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "device": "cpu",
+      "learning_rate": 0.03,
+      "max_depth": 2,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "reg_lambda": 10,
+      "tree_method": "hist"
+    },
+    "fit_n": 3690,
+    "calibration_n": 0,
+    "artifact_sha256": "20a64264c1f2770439affbc65978e03d50160552067b8f54725bebb697d45da7",
+    "hash_and_preprocessing_verified": true
+  },
+  {
+    "task": "B",
+    "model": "Linear SVM",
+    "feature_set": "F7",
+    "candidate_id": "B_Linear_SVM_F7_1",
+    "features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ],
+    "hyperparameters": {
+      "C": 1.0,
+      "kernel": "linear",
+      "probability": false
+    },
+    "fit_n": 2460,
+    "calibration_n": 1230,
+    "artifact_sha256": "7f55aad09a7656cea2e7cb1deb7c750dd75051b5c2e059421c3b7ba94a86caf3",
+    "hash_and_preprocessing_verified": true
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "version": "v2",
+  "positioning": "Post-test Exploratory Model-based Scenario Analysis",
+  "v1_composition_threshold_B": 0,
+  "v2_rule": "P95 leave-one-out nearest-neighbor distances on distinct historical support vectors; diagnostic scalers use the same distinct vectors; round12 for floating-point noise",
+  "paired_prediction_max_errors": {
+    "regression_scenario_predictions.csv": 0.0,
+    "classification_scenario_predictions.csv": 0.0,
+    "ternary_prediction_grid.csv": 0.0,
+    "roster_composition_ice_values.csv": 0.0,
+    "minutes_composition_ice_values.csv": 0.0
+  },
+  "analytical_max_error": 9.020562075079397e-17,
+  "formal_models_reused": 16,
+  "necessary_minutes_refits_entire_task": 2,
+  "additional_refits_v2": 0,
+  "protocol_tests_passed": 6,
+  "analysis_test_feature_label_reads": 0,
+  "scenario_rows": 854,
+  "grid_predictions_computed": 214232,
+  "grid_points_per_profile": 1756,
+  "original_files_preserved": 2279,
+  "new_experiments_in_publication": false,
+  "private_evidence_sha256": "4f53c39152f89093effa7d7d44e0af07460d2c39d8e7ef68ba39d619e5003a9d"
+}

@@ -1,0 +1,4 @@
+quantile,profile_id,payroll_ratio
+0.25,low_P25,0.8632910332968111
+0.5,median_P50,1.0214483121503573
+0.75,high_P75,1.0986830819786784

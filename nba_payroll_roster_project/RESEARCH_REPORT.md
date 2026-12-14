@@ -16,6 +16,8 @@
 
 薪資集中度效果較小且不穩，Retention 未改善共同基準。研究定位為 **Retrospective Out-of-sample Prediction**，不宣稱已驗證真實歷史部署或因果效果。
 
+Experiment C 進一步以既有凍結 F7 模型執行 **Post-test Exploratory Model-based Scenario Analysis**：固定薪資、歷史戰績與其他輸入，只沿合法 G/F/C 組成替換路徑改變陣容。主 Reference 下，OLS 的 +5 pp Forward→Guard 反應為 +1.930291 個勝率百分點，RF／XGBoost 的平衡 cohort 平均反應僅 +0.303701／+0.025882 pp。此為條件模型反應，不是新的預測性能驗證、因果效果或真實最佳陣容。
+
 ## Contents
 
 - [Chapter 1. Introduction and Research Questions](#chapter-1-introduction-and-research-questions)
@@ -32,6 +34,7 @@
   - [5.4 Minutes Played and Roster Continuity](#54-minutes-played-and-roster-continuity)
   - [5.5 Injury and Player Availability](#55-injury-and-player-availability)
   - [5.6 Extended Experimental Results](#56-extended-experimental-results)
+  - [5.7 Experiment C — Roster Composition Scenario Analysis](#57-experiment-c--roster-composition-scenario-analysis)
 - [Chapter 6. Literature Review and Comparative Evaluation](#chapter-6-literature-review-and-comparative-evaluation)
 - [Chapter 7. Discussion and Research Limitations](#chapter-7-discussion-and-research-limitations)
 - [Chapter 8. Conclusions](#chapter-8-conclusions)
@@ -65,6 +68,7 @@ NBA 球隊必須在薪資規範、球員能力與陣容配置之間分配有限�
 | RQ6 | Regression 與 Classification 的發現是否一致？ | 分別按 RMSE／Log Loss 解讀 |
 | RQ7 | 改善是否具有統計或實務意義？ | Loss 幅度、相依性與不確定性限制 |
 | RQ8 | 哪些資料與驗證限制仍影響結論？ | Publication Vintage、Salary Basis、Membership 與單一 Test Season |
+| RQ-C | 固定薪資、歷史表現與其餘模型輸入，改變陣容組成時預測如何反應？ | 凍結 F7 的合法 Scenario、Joint Support、Ternary 與 ICE；不是 Causal Effect |
 
 ### 1.3 Association versus Prediction versus Causality
 
@@ -72,7 +76,7 @@ Association 是觀測變數之間的共同變動；Prediction 是以已定義資
 
 ### 1.4 Research Framework
 
-年度配置先 Lag 一季，再與嚴格賽前的歷史表現整合；模型在 Validation 後凍結，再以 Development Data 重新擬合並評估正式 Test。已看過 Test 後提出的延伸問題另標示 Exploratory，不回頭改主模型。
+年度配置先 Lag 一季，再與嚴格賽前的歷史表現整合；模型在 Validation 後凍結，再以 Development Data 重新擬合並評估正式 Test。已看過 Test 後提出的延伸問題另標示 Exploratory，不回頭改主模型。Experiment C 是框架中的另一分支：不重新訓練或評估新模型，只向既有估計器輸入受約束的配置，檢查 Joint Support 與條件反應；它不沿箭頭返回正式 Model Selection。
 
 ![Research Framework](results/prediction_phase3_20261207_v2/figures/02_research_framework.png)
 
@@ -90,6 +94,9 @@ flowchart LR
     B --> M
     M --> Y[Predicted value or probability]
     Y --> E[Evaluate after outcome occurs]
+    M --> C[Post-test frozen-model scenarios]
+    Q[Constrained G F C changes with other inputs fixed] --> C
+    C --> I[Support diagnostics and ICE - not causal effects]
 ```
 
 </details>
@@ -1198,6 +1205,139 @@ Minutes4/4與其Coverage可重現；Retention8/8 primary Loss、7/8 full-reporte
 
 兩年方向一致的主要 Loss 改善出現在 Minutes 與 T−60，並非每個分類指標同步改善；例如2024–25 Minutes 的 Accuracy 由64.72%降至64.31%。Top-k 在2024–25未改善；HHI／Gini變動很小、Position HHI跨年不一致。全部結果可由 [348列完整彙整](docs/research_consolidation_20261212_v1/all_research_results.csv) 追溯，其中兩列為未擬合的狀態記錄，不把 NA 當成功模型。
 
+### 5.7 Experiment C — Roster Composition Scenario Analysis
+
+#### 5.7.1 Research Question and Fixed-budget Scenario Design
+
+正式採用 v2。本分析不問「哪一配置已證實能多贏球」，而問：固定指定模型、Payroll Ratio、Position Salary Shares、Historical Performance 與其他 Features 後，改變名單位置比例，模型預測如何反應？A 輸出下一季 Winning Percentage；B 固定實際比賽的對手與其他資訊，重算 Home−Away Composition Differences，輸出 Home Win Probability。
+
+七個 A/F7 與九個 B/F7 Phase3 模型全部重用，不用家族代表 F1／F5 冒充 F7。SVM 沿用原 chronological calibration；Minutes 原先無儲存 artifact，僅按既有 F0＋Minutes 規格以 Development90／3690 必要擬合兩個模型，v2 直接重用。沒有新 Hyperparameter Search、Test 擬合或根據情境結果重選模型。
+
+令配置為 $`q=(RC_G,RC_F,RC_C)`$，固定其餘輸入 $`z`$，要求
+
+$$
+RC_G+RC_F+RC_C=1,\qquad RC_G,RC_F,RC_C\geq0.
+$$
+
+$$
+\Delta\hat y(q;q_0,z)=\hat f(q,z)-\hat f(q_0,z),\qquad \Delta_{pp}=100\Delta\hat y.
+$$
+
+此處採 Scenario−Reference：正值為較高模型輸出，不是 Loss Improvement，也不是因果收益。15個位置槽的 A=6/6/3、B=8/4/3、C=4/8/3、D=6/4/5；另有6.5/5.5/3與5.5/6.5/3的 Fractional Allocation。這些不是實際球員交易名單。固定財務輸入不保證真有一組球員能同時滿足薪資、能力、合約與配置。
+
+Reference A 是 Pacers Source2020–21／Target2021–22 的實際 Development row；Reference B 是2022-10-24 MIA–TOR的實際輸入。四隊案例使用 Source2022–23／Target2023–24，不混合球季。2% Simplex、15-slot整數與半slot網格合併去重後每Profile共1,756點，全部通過原Pipeline預測。
+
+#### 5.7.2 Historical Support and Version Correction
+
+共同Mask要求合法Simplex、觀測G/F/C範圍、Composition Convex Hull、Composition NN與完整Feature NN；B另查Home年度六維Joint Support。Diagnostic Standardization與模型Scaler分開，門檻為Development中不同支持向量之LOO NN距離P95，不依模型預測調整。Mask相同不代表簽約可行性已確認。
+
+v1把同一年度配置的重複逐場列當不同支持位置，導致B的Composition LOO P95=0。v2以不同向量估Diagnostic Scaler與距離門檻，12位小數只吸收CSV浮點噪音。五類配對輸出（A/B Scenario、Grid、Roster ICE、Minutes ICE）的預測與差值最大差均為0；只訂正支持標記、支持域摘要與圖表。v1僅保留本機歷史，不作正式結果。
+
+主Reference在1,756點中，A有192點通過所有Gate，B有174點。Regression A/B支持、C超Hull、D不符範圍與Hull；Classification只有A支持，B未通過Home年度Joint Support，C超Hull，D不符範圍與Hull。外插仍保存模型輸出，但不作建議。
+
+#### 5.7.3 Cross-model Prediction Comparison
+
+表中為百分比，`*`為Extrapolation；不能將B的單場Probability稱為下一季勝率。
+
+**Experiment A — Next-season Winning Percentage**
+
+| model | A | B | C | D |
+|---|---|---|---|---|
+| Linear Regression | 48.457579 | 53.605023 | 43.310135 * | 51.717111 * |
+| Random Forest Regressor | 50.253522 | 50.552158 | 48.332141 * | 50.418354 * |
+| XGBoost Regressor | 49.234182 | 49.234182 | 49.128932 * | 49.234182 * |
+
+**Experiment B — Home Win Probability**
+
+| model | A | B | C | D |
+|---|---|---|---|---|
+| LDA | 60.255992 | 63.940162 * | 56.451778 * | 62.903106 * |
+| Logistic Regression | 60.070276 | 63.698239 * | 56.328321 * | 62.593106 * |
+| Random Forest Classifier | 59.348670 | 59.913638 * | 56.854163 * | 59.666006 * |
+| XGBoost Classifier | 57.567072 | 57.567072 * | 56.742078 * | 57.567072 * |
+
+完整16個家族／F7設定的抽象情境值見 [Public Scenario Results](results/roster_scenario_analysis_20261214_v2/public_results/aggregate_scenario_results.csv)，不是逐場實際比賽Predictions。相同支持域內，A的OLS/RF Spearman=0.940470，OLS/XGB=0.758236；B的Logistic/LDA=0.999453，但LDA/XGB=0.412148。排名近似不代表幅度相同，Across-model Spread也不是Confidence Interval。
+
+#### 5.7.4 Ternary Plot and Budget-level Analysis
+
+Guard左下、Forward右下、Center頂點。每個格點顏色來自真實模型輸出，三模型使用共同尺度、方向與Profile支持Mask；灰色是不支持，不是低勝率。沒有對Tree Response插值或平滑。A的支持域內OLS/RF/XGB預測範圍分別約43.3359%–56.6168%、48.3321%–50.5522%、49.1289%–49.2342%。
+
+![Experiment C Regression Ternary Comparison](results/roster_scenario_analysis_20261214_v2/figure_label_review/figures/ternary_regression_comparison.png)
+
+**Figure — Frozen F7 Regression Response.** 固定Reference歷史表現、Payroll與Position Salary Shares，只改G/F/C；OLS變化較大，RF與XGB較平。星號情境不代表可靠實際配置。
+
+Budget使用Development Payroll Ratio的P25/P50/P75=0.863291/1.021448/1.098683。固定其餘同一Reference，OLS的B−A皆+5.147444pp，RF約+0.451995/+0.298636/+0.298636pp，XGB均0。OLS是加法模型；XGB/F7 depth1是stump加法結構，不能假設所有Ensemble皆學到交互作用。共同191點中，RF跨預算的最大Scenario−Reference反應差為0.365596pp，跨History三層級為1.553046pp；這是條件模型差異，非因果互動。
+
+![Experiment C Budget-level Ternary Comparison](results/roster_scenario_analysis_20261214_v2/figure_label_review/figures/ternary_budget_comparison.png)
+
+**Figure — Payroll Levels and Roster Response.** Rows是三模型、Columns是Payroll分位數；固定歷史與位置薪資占比，只改預算及G/F/C。色階相同，但Joint Support可隨預算改變，不能把支持域大小變化當效果。
+
+![Experiment C Classification Ternary Comparison](results/roster_scenario_analysis_20261214_v2/figure_label_review/figures/ternary_classification_comparison.png)
+
+**Figure — Fixed-game Home Win Probability.** 對手與其他逐場資訊固定，只改Home Composition。Logistic/LDA的反應幅度大於RF/XGB；只有Scenario A通過全部支持Gate，不能按外插最高Probability選真實陣容。
+
+#### 5.7.5 ICE and Sensitivity Analysis
+
+三條守恆路徑為F→G、C→G、C→F，delta為−15至+15pp、步長1pp；只展示合法且有支持的點。A用90個Development Profiles，B依seed42每Home Team×Season抽一個完整輸入，共90個。Balanced Mean使用整段±5pp都支持的固定cohort，避免每點換樣本造成假反應。
+
+OLS原尺度係數由Standardized係數除以原Scaler尺度取得：Guard=0.141593346748、Forward=−0.244464928747。
+
+$$
+\Delta\widehat{WP}=\beta_G^{raw}\Delta RC_G+\beta_F^{raw}\Delta RC_F.
+$$
+
+F→G固定C，斜率為 $`\beta_G^{raw}-\beta_F^{raw}`$。+5pp F→G/C→G/C→F，OLS分別+1.930291/+0.707967/−1.222325pp；解析式與Pipeline最大差9.0205621e−17。以下為平衡cohort實際平均，不是每支球隊均同方向：
+
+| task | model | path | supported_n | balanced_cohort_n | balanced_mean_difference_pp |
+|---|---|---|---|---|---|
+| A | Linear Regression | Forward to Guard | 75 | 61 | 1.930291 |
+| A | Linear Regression | Center to Guard | 70 | 63 | 0.707967 |
+| A | Linear Regression | Center to Forward | 68 | 61 | -1.222325 |
+| A | Random Forest Regressor | Forward to Guard | 75 | 61 | 0.303701 |
+| A | Random Forest Regressor | Center to Guard | 70 | 63 | 0.156805 |
+| A | Random Forest Regressor | Center to Forward | 68 | 61 | -0.155251 |
+| A | XGBoost Regressor | Forward to Guard | 75 | 61 | 0.025882 |
+| A | XGBoost Regressor | Center to Guard | 70 | 63 | 0.000000 |
+| A | XGBoost Regressor | Center to Forward | 68 | 61 | -0.034509 |
+| B | Logistic Regression | Forward to Guard | 75 | 61 | 1.291867 |
+| B | Logistic Regression | Center to Guard | 70 | 63 | 0.398969 |
+| B | Logistic Regression | Center to Forward | 68 | 61 | -0.894542 |
+| B | LDA | Forward to Guard | 75 | 61 | 1.312133 |
+| B | LDA | Center to Guard | 70 | 63 | 0.374811 |
+| B | LDA | Center to Forward | 68 | 61 | -0.939098 |
+| B | Random Forest Classifier | Forward to Guard | 75 | 61 | 0.386599 |
+| B | Random Forest Classifier | Center to Guard | 70 | 63 | 0.104472 |
+| B | Random Forest Classifier | Center to Forward | 68 | 61 | -0.292234 |
+| B | XGBoost Classifier | Forward to Guard | 75 | 61 | 0.134418 |
+| B | XGBoost Classifier | Center to Guard | 70 | 63 | 0.010354 |
+| B | XGBoost Classifier | Center to Forward | 68 | 61 | -0.096111 |
+
+![Experiment C Composition-preserving ICE](results/roster_scenario_analysis_20261214_v2/figures/roster_composition_ice.png)
+
+**Figure — Individual and Balanced Conditional Response.** X為重新分配的Composition百分點、Y為相對各自Reference的預測變化pp；灰點是個別Profile、紅點是固定cohort平均。OLS具有固定斜率，RF/XGB有平台與跳躍；不是傳統破壞Composition的單變數PDP，也沒有估計ALE。
+
+#### 5.7.6 Roster versus Minutes
+
+Roster F7與既有F0＋Minutes是不同規格，Minutes不含Payroll或Position Salary Shares。保留原Unknown質量 $`U`$，Minutes三元座標條件化於non-Unknown，原始模型輸入回轉為
+
+$$
+PMS_p=(1-U)q_p,\qquad \sum_{p\in\lbrace G,F,C\rbrace}q_p=1,\qquad PMS_G+PMS_F+PMS_C+U=1.
+$$
+
+同Profile與支持交集的+5pp F→G：A Roster/Minutes為+1.930291/+1.753967pp（N65），B為+1.304382/+1.253459pp（N67）。C→F則A為−1.222325/+0.067618pp、B為−0.942978/+0.091832pp（各N65）。分母、模型與控制Features不同，不是純Feature Effect或性能排名。
+
+![Experiment C Roster versus Minutes](results/roster_scenario_analysis_20261214_v2/figures/roster_vs_minutes_comparison.png)
+
+**Figure — Matched-profile Sensitivity.** 相同替換方向下比較各自模型輸出反應，不把Minutes說成控制薪資。不同路徑的共同樣本數也不同。
+
+#### 5.7.7 Interpretation, Public Results and Reproducibility
+
+兩任務的主要模型在受支持cohort平均上大致呈F→G正、C→F負，但幅度差異大、個別Profile可能不同，XGB Regression的C→G為0。此不支持所有模型一致的真實最適陣容，也不證明Guard普遍比其他位置重要。四隊GSW/PHX/OKC/BOS使用同Source2022–23，不同起點使OLS相對Reference變化不同，並非各隊有不同OLS斜率。
+
+本次共854情境列、214,232 Grid預測、133,920 Roster ICE及16,740 Minutes ICE；沒有新增Test評估或改選主模型。6項Protocol Tests及原模型Hash／Preprocessing核對通過。公開只發表抽象情境與彙總，不上傳逐筆Grid／ICE或原始資料；完整重播需要合法來源與本機相符模型。
+
+完整方法見 [Experiment C Report](results/roster_scenario_analysis_20261214_v2/ROSTER_SCENARIO_ANALYSIS.md)，每張圖的實際解釋與PNG/PDF見 [Figure Index](results/roster_scenario_analysis_20261214_v2/FIGURE_INDEX.md)，可直接引用的研究成果見 [Research Handoff](EXPERIMENT_C_PRESENTATION_HANDOFF.md)。
+
 <a name="literature-and-external-analytics"></a>
 <a name="critical-literature-review-and-comparative-evaluation--documentation-amendment"></a>
 
@@ -1279,6 +1419,8 @@ Horvat 的 Efficiency Windows 與我們固定模型／動態輸入不同；Ouyan
 | Papadaki & Tsagris (2020 preprint) | 補充反向問題的時間外增量檢驗，而非以此評斷其研究優劣。 | Salary determination／player-level nonlinear modeling 不是本研究已完成的工作。 |
 | Yeh, Rice & Dubin (2020 preprint) | Financial／position／availability block 的 pre-game 增量問題。 | Calibration surfaces 與統計比較方法比我們的描述性 bins 更完整。 |
 
+Experiment C 補充的是固定估計器的條件敏感度，而不是更好的 Out-of-sample Score。Katayama／Kim 的 Cohort、Mukherjee 的 Shared Success 與 Sarlis 的 Availability 仍是不同構念，不能因本模型偏好某配置就宣稱驗證或否證其機制。[Goldstein et al., ICE](https://arxiv.org/abs/1309.6392) 的 Abstract 說明個別反應可揭露平均曲線遮蔽的異質性；[Apley & Zhu, ALE](https://arxiv.org/abs/1612.08468) 的 Abstract 提醒相依Features下PDP外插風險。這兩份補充只讀Abstract；本研究實作受Composition與Joint Support約束的Scenario／ICE，沒有宣稱已估計ALE、因果效應或該文獻全部方法。
+
 ### 6.4 External Model Benchmarks
 
 所有外部數字是作者 reported results，除 nba_followup 本地重播以外均未在此資料重現。不以跨資料集 Accuracy 排序。
@@ -1350,6 +1492,8 @@ Snapshot-vintage 未證、final roster 非每場 Available Payroll、Unknown Sal
 
 從薪資到球員品質、從名單到實際上場、從傷病列示到完整可用資源，都有 Measurement Gap。Minutes 與 T−60 的探索結果比較一致，只能說這些觀測代理在本資料的有限流程中有較穩定的方向，不能證明它們是唯一機制或已可部署。
 
+Experiment C 將「Feature加入後Loss有無改善」與「固定模型改輸入的反應」分開。OLS在支持域內較敏感，RF/XGB較平，不表示OLS更接近真實干預效果；樹深、資料訊號與切分規則只解釋模型結構，不能用Scenario圖重新選正式模型。固定其他Features也沒有控制所有真實混淆因素，改名單人數與固定薪資占比可能無實際球員組合對應。
+
 ### 7.3 Contributions with Explicit Counterweights
 
 | Research Characteristic | What Is Actually Supported | Counterweight / Remaining Limitation |
@@ -1362,6 +1506,7 @@ Snapshot-vintage 未證、final roster 非每場 Available Payroll、Unknown Sal
 | Probability Evaluation | Log Loss、Brier、AUC、threshold 及分箱診斷 | ECE 依 bin、未作完整 dependent calibration inference |
 | T−60 Information | 固定 cutoff、時間區與 status 語義、共同樣本 | 部分報告列示，不保證全 roster；未完整 game-date membership |
 | Transparency | 原主模型不換、外部 40 個 primary loss 吻合但 39/40 全 metrics | 外部來源再散布／clean-clone replay 有限；全部 extension 均 post-test |
+| Constrained Scenario Analysis | 凍結F7、同預算／歷史條件、共同支持Mask與ICE；揭露跨模型幅度差異 | 非因果或真實最適化；v1支持門檻技術訂正透明保留，無新confirmatory性能驗證 |
 
 ### 7.4 Data, Statistical and Model Limitations
 
@@ -1376,6 +1521,8 @@ Snapshot-vintage 未證、final roster 非每場 Available Payroll、Unknown Sal
 9. **Missing Quality and Relational Signals:** 沒有 Player-quality-weighted Availability、Pairwise Shared Success 或完整微觀協作資訊。
 10. **Lack of Same-game External Benchmark:** 未取得同場、同 Cutoff 的 BPI／ESPN 歷史預測，不作跨研究 Accuracy 排名。
 11. **Practical Relevance:** 未事前定義部署成本效益門檻；Loss 微小下降不是薪資報酬、醫療效果或球隊決策收益。
+
+12. **Scenario Support and Feasibility:** Composition Hull與NN門檻僅為Development資料支持診斷，不保證合約、能力、輪替或NBA簽約可行；Model Spread不是CI，Minutes規格未控制Payroll。
 
 ### 7.5 Future Work
 
@@ -1400,8 +1547,9 @@ Snapshot-vintage 未證、final roster 非每場 Available Payroll、Unknown Sal
 | Roster Continuity | Historical Retention 未改善其共同 F0；不等於否定 Pairwise Shared Success。 | 5.4、6.3 |
 | Injury Information | T−60 共同樣本的 Log Loss／AUC／Brier 兩年改善；2024–25 Recall／F1／ECE 未同步改善。 | 5.5、5.6 |
 | Literature Comparison | Cohort、Construct、Horizon 與 Protocol 不同，不以跨資料集 Accuracy 判勝負。 | 6 |
+| RQ-C — Fixed-budget Roster Scenarios | 固定其他輸入後模型對配置有不同反應；OLS較RF/XGB敏感，部分平均方向一致但無共同真實最佳陣容。不是因果效果或新Test性能改善。 | 5.7 |
 
-總結而言，薪資總量與位置薪資配置沒有顯示穩定的增量預測改善；可用資訊、實際投入時間與薪資分配不是同一構念。Minutes 與賽前傷病狀態的探索性發現值得在真正未見資料中再驗證，但不取代原先由 Validation 選定的 **Linear Regression/F7** 與 **LDA/F7**。本研究保留負結果及方法限制，不把 Predictive Association 解釋為 Causality，也不宣稱已驗證真實賽前部署能力。
+總結而言，薪資總量與位置薪資配置沒有顯示穩定的增量預測改善；可用資訊、實際投入時間與薪資分配不是同一構念。Minutes 與賽前傷病狀態的探索性發現值得在真正未見資料中再驗證，但不取代原先由 Validation 選定的 **Linear Regression/F7** 與 **LDA/F7**。Experiment C 進一步顯示相同薪資與歷史條件下的模型內部配置敏感度，但沒有識別真實陣容調整的效果。Ablation、Scenario與Causality回答不同問題。本研究保留負結果及方法限制，不把 Predictive Association 解釋為 Causality，也不宣稱已驗證真實賽前部署能力。
 
 <a name="chapter-16-asml-course-and-eslii-integration"></a>
 <a name="official-article-links-and-reading-boundaries"></a>
@@ -1487,6 +1635,8 @@ py -3.14 -m venv .venv-nba
 ```
 
 該指令只輸出指定 Manifest 本身的 SHA-256，需與預期快照比對；**不是整份資料包已驗證的聲明**。來源下載條款、預期產物與完整流程仍以 Reproducibility Guide 及各原始 Manifest 為準。
+
+Experiment C的公開程式、設定與彙總結果見 [v2 Reproducibility](results/roster_scenario_analysis_20261214_v2/README.md)。原始逐筆Grid／ICE與模型未公開；Public Manifest保留本次公開範圍與來源Hash，原科學Manifest不被改寫。Scenario研究不重新評估Test，也不能由公開彙總重建每個圖上格點。
 
 ### B.4 Complete Frozen Validation Ledger
 
@@ -1669,3 +1819,8 @@ py -3.14 -m venv .venv-nba
 22. ESPN. [NBA Power Rankings, January1,2025](https://africa.espn.com/nba/story/_/id/43240590/nba-power-rankings-30-teams-new-year), [Basketball Power Index](https://www.espn.com/nba/bpi)。編輯背景／系統入口，未取得共同歷史預測，不列公平模型排名。
 
 機器可讀書目與查證記錄見 [原七篇BibTeX](docs/research_consolidation_20261212_v1/verified_references.bib)、[完整書目](docs/publication/references.bib) 及 [逐篇Critical Review](docs/critical_review_20261212_v1/CRITICAL_LITERATURE_REVIEW.md)。課程所需的工具協助聲明保留於 [Project README](README.md#documentation-and-references)，不將工具列作學術主張或實驗結果的獨立證據。
+
+### Scenario Interpretation Method References
+
+- Goldstein, A., Kapelner, A., Bleich, J., & Pitkin, E. (2013; preprint revised 2014). *Peeking Inside the Black Box: Visualizing Statistical Learning with Plots of Individual Conditional Expectation.* [Author preprint, arXiv:1309.6392](https://arxiv.org/abs/1309.6392). 本次閱讀範圍：Abstract；未宣稱已閱讀期刊全文。
+- Apley, D. W., & Zhu, J. (2016; preprint revised 2019). *Visualizing the Effects of Predictor Variables in Black Box Supervised Learning Models.* [Author preprint, arXiv:1612.08468](https://arxiv.org/abs/1612.08468). 本次閱讀範圍：Abstract；未實作ALE。

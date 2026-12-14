@@ -1,0 +1,7 @@
+scenario_id,name,guard_slots,forward_slots,center_slots,total_slots,g,f,c,actual_player_roster
+A,Balanced,6.0,6.0,3,15,0.4,0.4,0.2,False
+B,Guard-heavy,8.0,4.0,3,15,0.5333333333333333,0.26666666666666666,0.2,False
+C,Forward-heavy,4.0,8.0,3,15,0.26666666666666666,0.5333333333333333,0.2,False
+D,More Centers,6.0,4.0,5,15,0.4,0.26666666666666666,0.3333333333333333,False
+E,Fractional G/F,6.5,5.5,3,15,0.43333333333333335,0.36666666666666664,0.2,False
+F,Fractional F/G,5.5,6.5,3,15,0.36666666666666664,0.43333333333333335,0.2,False

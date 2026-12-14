@@ -36,3 +36,13 @@ Full workflow status/rules, snapshots, integrated row datasets, individual predi
 - [Comparative Research Matrix](critical_review_20261212_v1/RESEARCH_COMPARISON_MATRIX.md).
 - [Model Strengths, Limitations and Frozen Scores](critical_review_20261212_v1/MODEL_STRENGTHS_AND_LIMITATIONS.md).
 - [Documentation Amendment / Hash Record](critical_review_20261212_v1/README.md). Original result CSVs and frozen models remain unchanged.
+
+## Experiment C v2 — Frozen Roster Scenario Analysis
+
+- [Integrated report Section 5.7](../RESEARCH_REPORT.md#57-experiment-c--roster-composition-scenario-analysis).
+- [Scientific report and public scope](../results/roster_scenario_analysis_20261214_v2/README.md).
+- [All abstract scenarios](../results/roster_scenario_analysis_20261214_v2/public_results/aggregate_scenario_results.csv), [Balanced ICE](../results/roster_scenario_analysis_20261214_v2/public_results/average_scenario_responses.csv).
+- [15 figure sets and interpretations](../results/roster_scenario_analysis_20261214_v2/FIGURE_INDEX.md), [research handoff](../EXPERIMENT_C_PRESENTATION_HANDOFF.md).
+- [Scientific verification](../results/roster_scenario_analysis_20261214_v2/public_results/scientific_verification_summary.json), [publication manifest](../results/roster_scenario_analysis_20261214_v2/publication_manifest.json).
+
+Post-test Exploratory Model-based Scenario Analysis only. v1 is local historical evidence, not a second formal result. Full grids, individual ICE, observed-game predictions, artifacts and private audits are not published.

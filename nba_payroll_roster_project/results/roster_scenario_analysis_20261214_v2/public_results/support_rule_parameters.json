@@ -1,0 +1,52 @@
+{
+  "A": {
+    "observed_composition_min": [
+      0.2647058823529412,
+      0.2352941176470588,
+      0.0294117647058823
+    ],
+    "observed_composition_max": [
+      0.7058823529411765,
+      0.5588235294117647,
+      0.3235294117647059
+    ],
+    "composition_LOO_P95": 0.5617490731758878,
+    "joint_LOO_P95": 1.9713931167382328,
+    "joint_features": [
+      "lag_winning_percentage",
+      "lag_payroll_ratio",
+      "lag_guard_roster_proportion",
+      "lag_forward_roster_proportion",
+      "lag_guard_salary_share",
+      "lag_forward_salary_share"
+    ]
+  },
+  "B": {
+    "observed_composition_min": [
+      0.2647058823529412,
+      0.2352941176470588,
+      0.0294117647058823
+    ],
+    "observed_composition_max": [
+      0.7058823529411765,
+      0.5588235294117647,
+      0.3235294117647059
+    ],
+    "composition_LOO_P95": 0.5617490731758878,
+    "joint_LOO_P95": 1.7564489589840766,
+    "joint_features": [
+      "lag_winning_percentage_difference",
+      "pregame_cumulative_wp_difference",
+      "pregame_recent5_wp_difference",
+      "pregame_recent10_wp_difference",
+      "rest_days_difference",
+      "home_no_current_season_history",
+      "away_no_current_season_history",
+      "lag_payroll_ratio_difference",
+      "lag_guard_roster_proportion_difference",
+      "lag_forward_roster_proportion_difference",
+      "lag_guard_salary_share_difference",
+      "lag_forward_salary_share_difference"
+    ]
+  }
+}

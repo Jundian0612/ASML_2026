@@ -1,0 +1,15 @@
+varied_fixed_feature,model,common_supported_points,max_response_variation_pp,mean_response_variation_pp,all_simplex_max_response_variation_pp,interpretation
+budget,CART Regression,191,0.0,0.0,0.0,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,KNN Regression,191,12.195121951219523,3.9854424722257717,13.658536585365866,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,Lasso Regression,191,1.1546319456101628e-14,3.4457602565329466e-15,1.2434497875801753e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,Linear Regression,191,1.1546319456101628e-14,4.8431299692025155e-15,1.7763568394002505e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,Random Forest Regressor,191,0.3655958456522779,0.14588028304820005,0.3655958456522779,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,Ridge Regression,191,1.1546319456101628e-14,3.194652221643906e-15,1.4210854715202004e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+budget,XGBoost Regressor,191,0.0,0.0,0.0,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,CART Regression,191,14.183025976601227,3.19303726174792,14.183025976601227,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,KNN Regression,191,14.146341463414625,5.0632103179670525,14.146341463414625,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,Lasso Regression,191,1.1546319456101628e-14,4.6664243150213385e-15,1.5987211554602254e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,Linear Regression,191,1.687538997430238e-14,6.0091547793585695e-15,1.7763568394002505e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,Random Forest Regressor,191,1.5530464022696477,0.4516824804502078,1.5530464022696477,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,Ridge Regression,191,1.1546319456101628e-14,4.034004079004495e-15,1.2434497875801753e-14,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal
+history,XGBoost Regressor,191,5.9604644775390625e-06,1.872397218075098e-06,5.9604644775390625e-06,Difference of scenario-minus-own-reference response across three fixed feature levels; not causal

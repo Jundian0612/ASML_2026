@@ -1,0 +1,64 @@
+task,profile_id,model_1,model_2,n_common_supported,spearman,reason
+A,reference,Linear Regression,Random Forest Regressor,192,0.9404697032683972,Common supported grid; not a confidence interval
+A,reference,Linear Regression,XGBoost Regressor,192,0.7582358184585406,Common supported grid; not a confidence interval
+A,reference,Random Forest Regressor,XGBoost Regressor,192,0.7097341759387812,Common supported grid; not a confidence interval
+A,budget_low_P25,Linear Regression,Random Forest Regressor,191,0.924664089601141,Common supported grid; not a confidence interval
+A,budget_low_P25,Linear Regression,XGBoost Regressor,191,0.7589721583233145,Common supported grid; not a confidence interval
+A,budget_low_P25,Random Forest Regressor,XGBoost Regressor,191,0.719833148420527,Common supported grid; not a confidence interval
+A,budget_median_P50,Linear Regression,Random Forest Regressor,192,0.9404697032683972,Common supported grid; not a confidence interval
+A,budget_median_P50,Linear Regression,XGBoost Regressor,192,0.7582358184585406,Common supported grid; not a confidence interval
+A,budget_median_P50,Random Forest Regressor,XGBoost Regressor,192,0.7097341759387812,Common supported grid; not a confidence interval
+A,budget_high_P75,Linear Regression,Random Forest Regressor,192,0.9404697032683972,Common supported grid; not a confidence interval
+A,budget_high_P75,Linear Regression,XGBoost Regressor,192,0.7582358184585406,Common supported grid; not a confidence interval
+A,budget_high_P75,Random Forest Regressor,XGBoost Regressor,192,0.7097341759387812,Common supported grid; not a confidence interval
+A,history_low_P25,Linear Regression,Random Forest Regressor,192,0.9312353487529678,Common supported grid; not a confidence interval
+A,history_low_P25,Linear Regression,XGBoost Regressor,192,0.7582358184585406,Common supported grid; not a confidence interval
+A,history_low_P25,Random Forest Regressor,XGBoost Regressor,192,0.7307320734186885,Common supported grid; not a confidence interval
+A,history_median_P50,Linear Regression,Random Forest Regressor,192,0.7549169995924055,Common supported grid; not a confidence interval
+A,history_median_P50,Linear Regression,XGBoost Regressor,192,0.7582358184585406,Common supported grid; not a confidence interval
+A,history_median_P50,Random Forest Regressor,XGBoost Regressor,192,0.5774907306262824,Common supported grid; not a confidence interval
+A,history_high_P75,Linear Regression,Random Forest Regressor,191,0.8043764167884062,Common supported grid; not a confidence interval
+A,history_high_P75,Linear Regression,XGBoost Regressor,191,0.7589721583233145,Common supported grid; not a confidence interval
+A,history_high_P75,Random Forest Regressor,XGBoost Regressor,191,0.6280875936227351,Common supported grid; not a confidence interval
+A,GSW,Linear Regression,Random Forest Regressor,184,0.7784660695114302,Common supported grid; not a confidence interval
+A,GSW,Linear Regression,XGBoost Regressor,184,0.7299046209687778,Common supported grid; not a confidence interval
+A,GSW,Random Forest Regressor,XGBoost Regressor,184,0.5837365492769926,Common supported grid; not a confidence interval
+A,PHX,Linear Regression,Random Forest Regressor,189,0.7950788200047554,Common supported grid; not a confidence interval
+A,PHX,Linear Regression,XGBoost Regressor,189,0.7484435694589843,Common supported grid; not a confidence interval
+A,PHX,Random Forest Regressor,XGBoost Regressor,189,0.6131719237998245,Common supported grid; not a confidence interval
+A,OKC,Linear Regression,Random Forest Regressor,168,0.8842639293215364,Common supported grid; not a confidence interval
+A,OKC,Linear Regression,XGBoost Regressor,168,0.7118012142256049,Common supported grid; not a confidence interval
+A,OKC,Random Forest Regressor,XGBoost Regressor,168,0.6555172428540491,Common supported grid; not a confidence interval
+A,BOS,Linear Regression,Random Forest Regressor,178,0.8033921374666899,Common supported grid; not a confidence interval
+A,BOS,Linear Regression,XGBoost Regressor,178,0.7642578055432656,Common supported grid; not a confidence interval
+A,BOS,Random Forest Regressor,XGBoost Regressor,178,0.6117275465010598,Common supported grid; not a confidence interval
+B,reference,Logistic Regression,LDA,174,0.999453287394288,Common supported grid; not a confidence interval
+B,reference,Logistic Regression,Random Forest Classifier,174,0.9614516782148416,Common supported grid; not a confidence interval
+B,reference,Logistic Regression,XGBoost Classifier,174,0.41258270789791235,Common supported grid; not a confidence interval
+B,reference,LDA,Random Forest Classifier,174,0.9593875042504232,Common supported grid; not a confidence interval
+B,reference,LDA,XGBoost Classifier,174,0.41214791283346097,Common supported grid; not a confidence interval
+B,reference,Random Forest Classifier,XGBoost Classifier,174,0.41587448014720996,Common supported grid; not a confidence interval
+B,GSW,Logistic Regression,LDA,184,0.999537670243301,Common supported grid; not a confidence interval
+B,GSW,Logistic Regression,Random Forest Classifier,184,-0.03716719800563671,Common supported grid; not a confidence interval
+B,GSW,Logistic Regression,XGBoost Classifier,184,0.745357147191031,Common supported grid; not a confidence interval
+B,GSW,LDA,Random Forest Classifier,184,-0.014563076417540597,Common supported grid; not a confidence interval
+B,GSW,LDA,XGBoost Classifier,184,0.7517199521060763,Common supported grid; not a confidence interval
+B,GSW,Random Forest Classifier,XGBoost Classifier,184,0.21475428455500054,Common supported grid; not a confidence interval
+B,PHX,Logistic Regression,LDA,189,0.9995716240957003,Common supported grid; not a confidence interval
+B,PHX,Logistic Regression,Random Forest Classifier,189,0.954894990855165,Common supported grid; not a confidence interval
+B,PHX,Logistic Regression,XGBoost Classifier,189,0.7628123336383211,Common supported grid; not a confidence interval
+B,PHX,LDA,Random Forest Classifier,189,0.957194280717274,Common supported grid; not a confidence interval
+B,PHX,LDA,XGBoost Classifier,189,0.7687288835945186,Common supported grid; not a confidence interval
+B,PHX,Random Forest Classifier,XGBoost Classifier,189,0.7875700585327465,Common supported grid; not a confidence interval
+B,OKC,Logistic Regression,LDA,168,0.9993951235314664,Common supported grid; not a confidence interval
+B,OKC,Logistic Regression,Random Forest Classifier,168,0.5685139978109656,Common supported grid; not a confidence interval
+B,OKC,Logistic Regression,XGBoost Classifier,168,0.41704275811221164,Common supported grid; not a confidence interval
+B,OKC,LDA,Random Forest Classifier,168,0.5631919943897222,Common supported grid; not a confidence interval
+B,OKC,LDA,XGBoost Classifier,168,0.4190274946172073,Common supported grid; not a confidence interval
+B,OKC,Random Forest Classifier,XGBoost Classifier,168,0.30098442855861185,Common supported grid; not a confidence interval
+B,BOS,Logistic Regression,LDA,178,0.9994914509500186,Common supported grid; not a confidence interval
+B,BOS,Logistic Regression,Random Forest Classifier,178,0.731568814325003,Common supported grid; not a confidence interval
+B,BOS,Logistic Regression,XGBoost Classifier,178,0.5584336090554801,Common supported grid; not a confidence interval
+B,BOS,LDA,Random Forest Classifier,178,0.715566115614384,Common supported grid; not a confidence interval
+B,BOS,LDA,XGBoost Classifier,178,0.5600946251442829,Common supported grid; not a confidence interval
+B,BOS,Random Forest Classifier,XGBoost Classifier,178,0.5339357866965345,Common supported grid; not a confidence interval

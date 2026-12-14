@@ -1,0 +1,7 @@
+task,path,total_profiles,common_supported_n,roster_mean_difference_pp,minutes_mean_difference_pp,roster_mean_absolute_difference_pp,minutes_mean_absolute_difference_pp,mean_unknown_share,minutes_controls_payroll,interpretation
+A,Center to Forward,90,65,-1.2223246437370805,0.06761794694557288,1.2223246437370805,0.06761794694557288,0.012240840371481628,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
+A,Center to Guard,90,66,0.7079667337401914,1.8213888158449305,0.7079667337401914,1.8213888158449305,0.012307365007515633,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
+A,Forward to Guard,90,65,1.930291377477273,1.7539671595427393,1.930291377477273,1.7539671595427393,0.012199382614812298,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
+B,Center to Forward,90,65,-0.9429782527754972,0.09183155604836601,0.9429782527754972,0.09183155604836601,0.012240840371481628,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
+B,Center to Guard,90,66,0.37483997398096913,1.348770080795034,0.37483997398096913,1.348770080795034,0.012307365007515635,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
+B,Forward to Guard,90,67,1.304381768308407,1.2534591511242583,1.304381768308407,1.2534591511242583,0.012033685747732056,False,Different frozen specifications; sensitivity difference is not pure Feature Effect
