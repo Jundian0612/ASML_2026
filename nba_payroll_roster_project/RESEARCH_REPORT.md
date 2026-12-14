@@ -1800,7 +1800,7 @@ Experiment C的公開程式、設定與彙總結果見 [v2 Reproducibility](resu
 
 6. Tilmann Gneiting;  Adrian E Raftery (2007). *Strictly Proper Scoring Rules, Prediction, and Estimation*. Journal of the American Statistical Association, 102(477), 359-378. [DOI](https://doi.org/10.1198/016214506000001437). Author-hosted full text available; abstract/definitions/quadratic-score selections read.
 
-7. Leonard J. Tashman (2000). *Out-of-sample tests of forecasting accuracy: an analysis and review*. International Journal of Forecasting, 16(4), 437-450. [DOI](https://doi.org/10.1016/s0169-2070(00) 00065-0). Original article PDF on author ResearchGate profile available; abstract/sections2-4 selections read.
+7. Leonard J. Tashman (2000). *Out-of-sample tests of forecasting accuracy: an analysis and review*. International Journal of Forecasting, 16(4), 437-450. [DOI](<https://doi.org/10.1016/S0169-2070(00)00065-0>). Original article PDF on author ResearchGate profile available; abstract/sections2-4 selections read.
 
 8. Kim, S., Oh, T., Andrew, D., & Zheng, J. (2020). *Pay dispersion and team performance in the National Basketball Association*. International Journal of Applied Sports Sciences,32(1),1–14. [DOI](https://doi.org/10.24985/ijass.2020.32.1.1)。本研究僅讀作者機構 Abstract／書目。
 9. Ouyang, Y., et al. (2024). *Integration of machine learning XGBoost and SHAP models for NBA game outcome prediction and quantitative analysis methodology*. PLOS ONE,e0307478. [DOI](https://doi.org/10.1371/journal.pone.0307478)。已讀方法／結果／結論選段。
