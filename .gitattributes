@@ -28,3 +28,4 @@ nba_payroll_roster_project/data/processed/README.md -text
 nba_payroll_roster_project/docs/DATA_SOURCES.md -text
 nba_payroll_roster_project/figures/README.md -text
 nba_payroll_roster_project/figures/**/README.md -text
+nba_payroll_roster_project/figures/** -text

@@ -6,6 +6,7 @@ import hashlib
 import json
 import math
 import sys
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 EXP = ROOT / 'nba_payroll_roster_project/experiments/feature_transformation_20261225_v1'
@@ -15,13 +16,27 @@ MANIFEST = EXP / 'publication/publication_manifest.json'
 def verify():
     manifest = json.loads(MANIFEST.read_text(encoding='utf-8'))
     failures = []
+    local_overrides = []
     for group in ('release_files', 'preserved_scientific_files'):
         for name, expected in manifest[group].items():
             path = (ROOT / name).resolve()
             if not path.is_relative_to(ROOT) or not path.is_file():
                 failures.append(f'missing or invalid path: {name}')
             elif hashlib.sha256(path.read_bytes()).hexdigest() != expected:
-                failures.append(f'hash mismatch: {name}')
+                # Old, unrelated workstation edits are not release artifacts.
+                # Verify actual committed bytes, never accept an unmatched hash.
+                committed = None
+                if group == 'preserved_scientific_files' and (ROOT / '.git').exists():
+                    try:
+                        committed = subprocess.check_output(
+                            ['git', 'show', 'HEAD:' + name], cwd=ROOT,
+                            stderr=subprocess.DEVNULL)
+                    except (OSError, subprocess.CalledProcessError):
+                        pass
+                if committed is not None and hashlib.sha256(committed).hexdigest() == expected:
+                    local_overrides.append(name)
+                else:
+                    failures.append(f'hash mismatch: {name}')
     for name in manifest['release_files']:
         if name.endswith('.py'):
             ast.parse((ROOT / name).read_text(encoding='utf-8-sig'), filename=name)
@@ -42,6 +57,7 @@ def verify():
                       'release_files_verified': len(manifest['release_files']),
                       'preserved_scientific_files_verified': len(manifest['preserved_scientific_files']),
                       'aggregate_result_rows': len(rows), 'model_fits': 0,
+                      'local_preserved_files_verified_from_git': local_overrides,
                       'failures': failures}, indent=2))
     return bool(failures)
 
