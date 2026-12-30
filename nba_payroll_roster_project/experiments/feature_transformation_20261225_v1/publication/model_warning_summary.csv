@@ -1,0 +1,2 @@
+candidate_id,task,model,transformation,phase,category,message
+tuned_A_0119,A,Lasso Regression,T5,initial_training,ConvergenceWarning,"Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.696e-03, tolerance: 1.010e-04"

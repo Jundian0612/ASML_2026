@@ -1,0 +1,2242 @@
+[
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T0",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T0",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T0",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T1",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T2",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T3",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T4",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T5",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T1",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T2",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T3",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T4",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T5",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T1",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T2",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T3",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T4",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T5",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T0",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T1",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T2",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T3",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T4",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "T5",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"alpha\": 10.0}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"alpha\": 1.0}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"alpha\": 10.0}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"alpha\": 10.0}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"alpha\": 0.0001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"alpha\": 0.0001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"n_neighbors\": 20, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"n_neighbors\": 10, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"n_neighbors\": 10, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 10}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 10}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 10}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 2, \"max_features\": 1.0, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 2, \"max_features\": 1.0, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 2, \"max_features\": 1.0, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 2, \"max_features\": 1.0, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 2, \"max_features\": 1.0, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 3, \"max_features\": 0.7, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "T5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 0.1, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 0.1, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 0.1, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 0.1, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T0",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T1",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T2",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T3",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T4",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "T5",
+    "hyperparameters": "{\"shrinkage\": 0.1, \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T0",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T1",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T2",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T3",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T4",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "T5",
+    "hyperparameters": "{\"reg_param\": 0.9}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 100}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"max_depth\": 5, \"max_features\": 0.7, \"min_samples_leaf\": 60, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "T5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 20, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T0",
+    "hyperparameters": "{\"C\": 10.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T1",
+    "hyperparameters": "{\"C\": 0.1, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T2",
+    "hyperparameters": "{\"C\": 0.1, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T3",
+    "hyperparameters": "{\"C\": 0.1, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T4",
+    "hyperparameters": "{\"C\": 0.1, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "T5",
+    "hyperparameters": "{\"C\": 0.1, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H0",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H1",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H2",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H3",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H4",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H5",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H6",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Linear Regression",
+    "transformation": "H7",
+    "hyperparameters": "{}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H0",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H1",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H2",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H3",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H4",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H5",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H6",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Ridge Regression",
+    "transformation": "H7",
+    "hyperparameters": "{\"alpha\": 0.1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H0",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H1",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H2",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H3",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H4",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H5",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H6",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Lasso Regression",
+    "transformation": "H7",
+    "hyperparameters": "{\"alpha\": 0.001, \"max_iter\": 10000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H0",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H1",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H2",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H3",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H4",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H5",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H6",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "KNN Regression",
+    "transformation": "H7",
+    "hyperparameters": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H2",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H6",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "CART Regression",
+    "transformation": "H7",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H0",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H1",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H2",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H3",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H4",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H5",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H6",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "Random Forest Regressor",
+    "transformation": "H7",
+    "hyperparameters": "{\"max_depth\": 2, \"min_samples_leaf\": 5, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H6",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "A",
+    "model": "XGBoost Regressor",
+    "transformation": "H7",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 1, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H0",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H1",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H2",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H3",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H4",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H5",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H6",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Logistic Regression",
+    "transformation": "H7",
+    "hyperparameters": "{\"C\": 10.0, \"max_iter\": 2000}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H0",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H1",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H2",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H3",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H4",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H5",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H6",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "KNN Classifier",
+    "transformation": "H7",
+    "hyperparameters": "{\"n_neighbors\": 75, \"weights\": \"uniform\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H0",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H1",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H2",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H3",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H4",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H5",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H6",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "LDA",
+    "transformation": "H7",
+    "hyperparameters": "{\"shrinkage\": \"auto\", \"solver\": \"lsqr\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H0",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H1",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H2",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H3",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H4",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H5",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H6",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "QDA",
+    "transformation": "H7",
+    "hyperparameters": "{\"reg_param\": 0.5}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H0",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H1",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H2",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H3",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H4",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H5",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H6",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "CART Classifier",
+    "transformation": "H7",
+    "hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 50}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H0",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H1",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H2",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H3",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H4",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H5",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H6",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "RBF SVM",
+    "transformation": "H7",
+    "hyperparameters": "{\"C\": 0.1, \"gamma\": \"scale\", \"kernel\": \"rbf\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H0",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H1",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H2",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H3",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H4",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H5",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H6",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Random Forest Classifier",
+    "transformation": "H7",
+    "hyperparameters": "{\"max_depth\": 5, \"min_samples_leaf\": 30, \"n_estimators\": 200, \"n_jobs\": 1}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H0",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H1",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H2",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H3",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H4",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H5",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H6",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "XGBoost Classifier",
+    "transformation": "H7",
+    "hyperparameters": "{\"device\": \"cpu\", \"learning_rate\": 0.03, \"max_depth\": 2, \"n_estimators\": 100, \"n_jobs\": 1, \"reg_lambda\": 10, \"tree_method\": \"hist\"}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H0",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H1",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H2",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H3",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H4",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H5",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H6",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  },
+  {
+    "stage": "historical_control",
+    "task": "B",
+    "model": "Linear SVM",
+    "transformation": "H7",
+    "hyperparameters": "{\"C\": 1.0, \"kernel\": \"linear\", \"probability\": false}"
+  }
+]

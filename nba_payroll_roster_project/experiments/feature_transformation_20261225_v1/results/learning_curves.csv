@@ -1,0 +1,33 @@
+task,model,transformation,cutoff,train_n,validation_n,selection_scope,status,error,warnings,training_loss,validation_loss,n_features,rank,condition
+A,Linear Regression,T0,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.1102825821771521,0.12822244849585168,6,7,4.2718927771909145
+A,Linear Regression,T0,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09996040472730697,0.1261792925846083,6,7,5.28652073694065
+A,Linear Regression,T1,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.10766992917750863,0.14639997744969138,7,8,14.441040134312374
+A,Linear Regression,T1,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09992314742058546,0.12511930400542637,7,8,11.733933814540185
+A,Ridge Regression,T0,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.11028305281487212,0.12826505935591778,6,7,4.2718927771909145
+A,Ridge Regression,T0,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09996050555848898,0.12620030461428802,6,7,5.28652073694065
+A,Ridge Regression,T1,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.10775839508423742,0.14215080093657206,7,8,14.441040134312374
+A,Ridge Regression,T1,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09992381456226175,0.12526739783040794,7,8,11.733933814540185
+A,Random Forest Regressor,T0,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.10476015595653332,0.1324050167572518,6,7,4.2718927771909145
+A,Random Forest Regressor,T0,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09043002655885334,0.13285305251689586,6,7,5.28652073694065
+A,Random Forest Regressor,T5,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09597947429861509,0.13597299402336815,27,28,1193.0024900766182
+A,Random Forest Regressor,T5,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.08003246324833245,0.13112420400553862,27,28,401.8437145033197
+A,XGBoost Regressor,T0,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.10749174140212911,0.1412763255068757,6,7,4.2718927771909145
+A,XGBoost Regressor,T0,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.09662171435645028,0.13955794595360407,6,7,5.28652073694065
+A,XGBoost Regressor,T5,2022,30,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.07624830131049078,0.136514718253043,27,28,1193.0024900766182
+A,XGBoost Regressor,T5,2023,60,30,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.0686765390343816,0.13298460274045676,27,28,401.8437145033197
+B,Logistic Regression,T0,2022-01-01,533,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6411410383246375,0.6417197828055707,12,13,7.115422774221502
+B,Logistic Regression,T0,2022-04-15,1230,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6448694945342794,0.6311311744826598,12,13,6.9848625553715635
+B,Logistic Regression,T0,2023-01-01,1779,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6497091584981834,0.6334229173334972,12,13,6.933660527548758
+B,Logistic Regression,T0,2023-04-15,2460,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6471599958799965,0.6301190661752802,12,13,6.949191733150157
+B,Logistic Regression,T1,2022-01-01,533,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6410819809001786,0.6399000918690309,13,14,16.81576896423684
+B,Logistic Regression,T1,2022-04-15,1230,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6434019675582084,0.6411950053772358,13,14,16.16005640265152
+B,Logistic Regression,T1,2023-01-01,1779,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6495650145419624,0.6357792381454189,13,14,13.468409612824383
+B,Logistic Regression,T1,2023-04-15,2460,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6471356866617837,0.629465007122658,13,14,13.039245670109155
+B,LDA,T0,2022-01-01,533,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6416066414452377,0.6403849270761691,12,13,7.115422774221502
+B,LDA,T0,2022-04-15,1230,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6451606725528864,0.63053058039409,12,13,6.9848625553715635
+B,LDA,T0,2023-01-01,1779,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6500098216315766,0.6323657531675735,12,13,6.933660527548758
+B,LDA,T0,2023-04-15,2460,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6474571272133611,0.629528547822353,12,13,6.949191733150157
+B,LDA,T2,2022-01-01,533,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6412073236081802,0.6400382064215123,17,18,70.01995329890907
+B,LDA,T2,2022-04-15,1230,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6447374135449909,0.6309656579580964,17,18,67.44550812695806
+B,LDA,T2,2023-01-01,1779,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6499220615699524,0.6321997295543756,17,18,59.95805281344904
+B,LDA,T2,2023-04-15,2460,1230,"Chosen on same Validation; descriptive learning diagnostic, not independent assessment",ok,,[],0.6471573332151568,0.6292331254718772,17,18,63.00055961210255

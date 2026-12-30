@@ -2,7 +2,7 @@
 
 ## 做了什麼、怎麼做
 
-讀取 [team-season baseline](../../data/processed/team_season_complete_analysis.csv)，保留四季 120 個點，在 payroll、roster-share、salary-share scatter plots 標出固定的 2021-22 球隊示例；Figure 2 改為 Guard／Forward share 降冪的兩張橫向 stacked bars。未訓練模型，也未重新 fit regression lines。
+讀取 本機封存的 team-season baseline（逐筆 CSV 不公開），保留四季 120 個點，在 payroll、roster-share、salary-share scatter plots 標出固定的 2021-22 球隊示例；Figure 2 改為 Guard／Forward share 降冪的兩張橫向 stacked bars。未訓練模型，也未重新 fit regression lines。
 
 ## 內容
 

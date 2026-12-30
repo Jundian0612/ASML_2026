@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "selected_result_rows": 320,
+  "test_prediction_groups_verified": 320,
+  "independently_recomputed_test_metric_cells": 1860,
+  "equal_tuning_budget_and_grids": true,
+  "chronological_svm_calibration": true,
+  "test_configuration_freeze_verified": true,
+  "old_artifacts_preserved": 719,
+  "failures_retained": 0,
+  "scope": "Saved scientific verification from completed 2026-12-25 run; not a fresh model fit. Documentation and Git index subsequently change for authorized publication.",
+  "publication_read_only_metric_recheck": {
+    "status": "PASS",
+    "selected_groups": 320,
+    "metric_cells": 2720,
+    "maximum_absolute_difference": 9.71445146547012e-17,
+    "model_fits": 0,
+    "scope": "Read-only recheck of saved local predictions; no rows exported."
+  }
+}

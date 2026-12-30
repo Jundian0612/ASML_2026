@@ -2,7 +2,7 @@
 
 ## 做了什麼、怎麼做
 
-使用 [team-season baseline](../../data/processed/team_season_complete_analysis.csv) 的四季 120 筆資料。Figure 1、3、4 保留全部點、以 season 著色，標示 GSW、OKC、PHX、BOS、DEN 的 2021-22 點；Figure 2 另提供 Guard／Forward share 降冪排序，僅在比例相同時按隊名排序。
+使用 本機封存的 team-season baseline（逐筆 CSV 不公開） 的四季 120 筆資料。Figure 1、3、4 保留全部點、以 season 著色，標示 GSW、OKC、PHX、BOS、DEN 的 2021-22 點；Figure 2 另提供 Guard／Forward share 降冪排序，僅在比例相同時按隊名排序。
 
 粗體球隊與圖內百分比用於講解；球員人數比例不等同上場時間或五人陣容。未重新 fit 任何模型，原 Figure 1–9 與 Notebook 結果不變。
 

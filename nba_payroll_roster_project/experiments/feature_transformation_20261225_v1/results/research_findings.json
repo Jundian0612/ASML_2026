@@ -1,0 +1,86 @@
+[
+  {
+    "stage": "frozen",
+    "task": "A",
+    "model_families": 7,
+    "validation_selected_non_T0": 5,
+    "test_improved_after_validation_selection": 2,
+    "best_validation_row": {
+      "stage": "frozen",
+      "task": "A",
+      "model": "Linear Regression",
+      "validation_selected_transformation": "T1",
+      "original_validation_loss": 0.1261792925846083,
+      "selected_validation_loss": 0.12511930400542637,
+      "original_test_loss": 0.13427348713386175,
+      "selected_test_loss": 0.13312154478699317,
+      "delta_test_loss": -0.0011519423468685785,
+      "lowest_observed_test_transformation": "T4",
+      "lowest_observed_test_loss": 0.12006581479859763,
+      "test_used_to_select": false
+    }
+  },
+  {
+    "stage": "frozen",
+    "task": "B",
+    "model_families": 9,
+    "validation_selected_non_T0": 4,
+    "test_improved_after_validation_selection": 2,
+    "best_validation_row": {
+      "stage": "frozen",
+      "task": "B",
+      "model": "Logistic Regression",
+      "validation_selected_transformation": "T1",
+      "original_validation_loss": 0.6301190661752802,
+      "selected_validation_loss": 0.629465007122658,
+      "original_test_loss": 0.6285838386468738,
+      "selected_test_loss": 0.6277914530663612,
+      "delta_test_loss": -0.0007923855805126445,
+      "lowest_observed_test_transformation": "T4",
+      "lowest_observed_test_loss": 0.622771934487696,
+      "test_used_to_select": false
+    }
+  },
+  {
+    "stage": "tuned",
+    "task": "A",
+    "model_families": 7,
+    "validation_selected_non_T0": 6,
+    "test_improved_after_validation_selection": 3,
+    "best_validation_row": {
+      "stage": "tuned",
+      "task": "A",
+      "model": "Linear Regression",
+      "validation_selected_transformation": "T1",
+      "original_validation_loss": 0.1261792925846083,
+      "selected_validation_loss": 0.12511930400542637,
+      "original_test_loss": 0.13427348713386175,
+      "selected_test_loss": 0.13312154478699317,
+      "delta_test_loss": -0.0011519423468685785,
+      "lowest_observed_test_transformation": "T4",
+      "lowest_observed_test_loss": 0.12006581479859763,
+      "test_used_to_select": false
+    }
+  },
+  {
+    "stage": "tuned",
+    "task": "B",
+    "model_families": 9,
+    "validation_selected_non_T0": 5,
+    "test_improved_after_validation_selection": 3,
+    "best_validation_row": {
+      "stage": "tuned",
+      "task": "B",
+      "model": "LDA",
+      "validation_selected_transformation": "T2",
+      "original_validation_loss": 0.629528547822353,
+      "selected_validation_loss": 0.6292331254718772,
+      "original_test_loss": 0.6278199795895446,
+      "selected_test_loss": 0.6271789187925547,
+      "delta_test_loss": -0.0006410607969898896,
+      "lowest_observed_test_transformation": "T4",
+      "lowest_observed_test_loss": 0.6268767577172909,
+      "test_used_to_select": false
+    }
+  }
+]

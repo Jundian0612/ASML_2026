@@ -46,3 +46,12 @@ Primary models remain Linear/F7 and LDA/F7. Test rankings never reselect them. O
 - [Scientific verification](../results/roster_scenario_analysis_20261214_v2/public_results/scientific_verification_summary.json), [publication manifest](../results/roster_scenario_analysis_20261214_v2/publication_manifest.json).
 
 Post-test Exploratory Model-based Scenario Analysis only. v1 is local historical evidence, not a second formal result. Full grids, individual ICE, observed-game predictions, artifacts and private audits are not published.
+
+## Feature Transformation and Learning Diagnostics — 2026-12-25
+
+- [Experiment overview](../experiments/feature_transformation_20261225_v1/README.md), [full report](../experiments/feature_transformation_20261225_v1/FEATURE_TRANSFORMATION_REPORT.md), [RQ answers](../experiments/feature_transformation_20261225_v1/RQ_ANSWERS.md).
+- [320 aggregate results](../experiments/feature_transformation_20261225_v1/results/all_selected_train_validation_test_results.csv), [same-model transformations](../experiments/feature_transformation_20261225_v1/results/same_model_transformation_comparison.csv), [Validation selections](../experiments/feature_transformation_20261225_v1/results/validation_selected_model_comparison.csv).
+- [Historical controls](../experiments/feature_transformation_20261225_v1/results/historical_baseline_control.csv), [chronological learning curves](../experiments/feature_transformation_20261225_v1/results/learning_curves.csv), [14-figure index](../experiments/feature_transformation_20261225_v1/figures/figure_index.csv).
+- [Current public verification and hashes](../experiments/feature_transformation_20261225_v1/publication/publication_manifest.json); [reproducibility boundaries](REPRODUCIBILITY.md).
+
+Post-test Exploratory only; formal A/B and official Experiment C v2 remain unchanged. Frozen and tuned stages have different selected hyperparameters and must be compared within stage. No raw sources, row predictions, models or machine logs are included.

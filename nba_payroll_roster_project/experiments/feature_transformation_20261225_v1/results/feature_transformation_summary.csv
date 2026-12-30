@@ -1,0 +1,7 @@
+transformation,method,A_defined_features,B_defined_features,A_retained_training,B_retained_training
+T0,Original F7,6,12,6,12
+T1,F7+log PR,7,13,7,13
+T2,F7+5 team squares,11,17,11,17
+T3,F7+8 team interactions,14,20,14,20
+T4,F7+5 squares+8 interactions,19,25,19,25
+T5,F7+all degree2 continuous input monomials,27,67,27,67

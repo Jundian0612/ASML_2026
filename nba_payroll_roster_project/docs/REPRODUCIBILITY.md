@@ -11,7 +11,7 @@ Windows CPython 3.14.0; [requirements](../../requirements-nba.txt); seed42. Core
 ```powershell
 py -3.14 -m venv .venv-nba
 .\.venv-nba\Scripts\python.exe -m pip install -r requirements-nba.txt
-.\.venv-nba\Scripts\python.exe -B nba_payroll_roster_project\verify_publication.py
+.\.venv-nba\Scripts\python.exe -B nba_payroll_roster_project/scripts/verify_public_release.py
 ```
 
 The verifier makes no network request, model fit or new prediction. Numerical processes set OMP/OpenBLAS/MKL/NUMEXPR threads=1 before imports. Original RF/XGB use n_jobs1; XGB uses CPU/hist. No global settings are changed. Fixed seeds do not guarantee cross-platform bitwise identity.
@@ -46,3 +46,11 @@ Phase 2 saves 300 candidate scores,132 frozen configurations, models and diagnos
 Documentation assembly verified original Phase1/2/3 output hashes32/207/216. Earlier saved-prediction checking recomputed3,592 metric values without training. Public checks cover available artifacts only and cannot recompute all prediction-based metrics without the intentionally withheld individual predictions.
 
 [Artifact Manifest](publication/artifact_manifest.json) hashes unchanged original public artifacts. [Publication Manifest](publication/publication_manifest.json) inventories reviewed release files and check scope. Public metadata are separate derivatives, not modifications of original scientific manifests.
+
+## Current Release and Version-specific Seals
+
+[Feature Transformation](../experiments/feature_transformation_20261225_v1/README.md) publishes its eight original scripts, two scientific configuration files, frozen selected configurations, aggregate CSVs and 14 PNGs. [Current public manifest](../experiments/feature_transformation_20261225_v1/publication/publication_manifest.json) seals reviewed release bytes and unchanged formal/scenario scientific artifacts. The public verifier uses only the standard library and does not fit models or require withheld inputs. Feature unit tests require the pinned numerical environment and use synthetic data only.
+
+Earlier publication manifests describe earlier document snapshots. Their original hashes remain historical evidence; updated README/report bytes are deliberately sealed separately. In particular, the original transformation completed-run verifier includes private preservation/index checks and is not expected to validate a later authorized publication index. The new verifier does not relax or overwrite those historical checks.
+
+Full replay requires lawful source access, original prediction splits, saved model/configuration archive and exact dependency versions. Original scripts retain their input/output paths; do not run an existing output directory or silently change locked downstream dependencies. No clean-clone full replay is claimed. Private source/integrated rows, local logs, workflow rules, predictions and models are excluded. The nine legacy raw/processed CSV files are retained locally but removed from the current Git tree because redistribution permission is not established; older Git history is not rewritten. Public dictionaries/manifests and source links preserve provenance.

@@ -1,4 +1,4 @@
-# Predicting NBA Team Performance Using Payroll and Roster Composition
+# Team Payroll and Roster Position Composition: Incremental Predictive Value for NBA Winning Outcomes
 
 ## Abstract
 
@@ -126,3 +126,11 @@ The historical verifier does not train, but its original 18-chapter and document
 - [Dictionary](docs/publication/data_dictionary.md), [dataset metadata](docs/publication/dataset_manifest.json), [publication scope](docs/publication/PUBLICATION_SCOPE.md).
 
 ASML Weeks 1–12 and selected ESLII chapters support the methods. OpenAI Codex assisted code development, data processing and verification, source organization, mathematical explanations and drafting. Numerical findings come from saved experiments; the researcher reviews assumptions, citations and conclusions. AI assistance is not independent scientific evidence. This statement remains available for course-submission disclosure requirements.
+
+## Latest Completed Exploratory Experiment
+
+[Feature Transformation, 2026-12-25](experiments/feature_transformation_20261225_v1/README.md) compares T0–T5 on the original F7 under frozen and equally budgeted tuned settings. Limited log transformations modestly help some linear models, while full second-order expansion risks overfitting and regularization only partly mitigates it. No stable nonlinear financial/roster increment over historical performance is established. Learning curves do not identify sample size as the main cause of weaker complex models.
+
+Frozen OLS T1 Test RMSE is 0.133122 versus its T0 0.134273; frozen LDA T1 Test Log Loss is 0.628042 versus 0.628417. These exploratory changes do not replace the formal Validation-selected OLS/F7 and LDA/F7, and are still above their F0 losses of 0.131047 and 0.626310. [All 320 aggregate rows](experiments/feature_transformation_20261225_v1/results/all_selected_train_validation_test_results.csv), [definitions](experiments/feature_transformation_20261225_v1/configs/feature_definitions.json), [figures](experiments/feature_transformation_20261225_v1/figures/figure_index.csv) and [RQ answers](experiments/feature_transformation_20261225_v1/RQ_ANSWERS.md) preserve the complete comparison.
+
+The official [Experiment C v2](results/roster_scenario_analysis_20261214_v2/README.md) and original A/B scientific outputs are unchanged. Historical v1 and all unconfirmed source datasets remain local. Use the [current verification guide](docs/REPRODUCIBILITY.md), rather than treating an earlier document-hash seal as a verifier of the current report.

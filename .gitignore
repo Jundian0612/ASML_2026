@@ -65,3 +65,20 @@ Thumbs.db
 /nba_payroll_roster_project/results/salary_stage3_checks_20261130_v1/validation.json
 /nba_payroll_roster_project/results/salary_validation_checks_20261130_v1/environment_versions.json
 /nba_payroll_roster_project/results/salary_validation_checks_20261130_v1/validation.json
+
+# Reviewed public release: local sources and unconfirmed writing workspaces
+/ML_NBA_SALARY/
+/nba_payroll_roster_project/data/raw/*.csv
+/nba_payroll_roster_project/data/processed/*.csv
+/nba_payroll_roster_project/results/roster_scenario_analysis_20261214_v1/
+# Experiment outputs are not all public research outputs.
+/nba_payroll_roster_project/experiments/**/logs/
+/nba_payroll_roster_project/experiments/**/models/
+/nba_payroll_roster_project/experiments/**/cache/
+/nba_payroll_roster_project/experiments/**/*predictions*.csv
+/nba_payroll_roster_project/experiments/**/experiment_manifest.json
+/nba_payroll_roster_project/experiments/**/analysis_completion_manifest.json
+/nba_payroll_roster_project/experiments/feature_transformation_20261225_v1/configs/response_reference.json
+/nba_payroll_roster_project/experiments/feature_transformation_20261225_v1/configs/validation_choices_frozen.json
+/nba_payroll_roster_project/experiments/feature_transformation_20261225_v1/configs/development_refit_completed_before_test.json
+/nba_payroll_roster_project/experiments/feature_transformation_20261225_v1/results/nonlinear_response_curves.csv

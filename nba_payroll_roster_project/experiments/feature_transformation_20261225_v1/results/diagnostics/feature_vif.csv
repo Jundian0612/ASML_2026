@@ -1,0 +1,239 @@
+task,transformation,scope,feature,VIF
+A,T0,train,lag_winning_percentage,1.510545571511182
+A,T0,train,lag_payroll_ratio,1.409619317816206
+A,T0,train,lag_guard_roster_proportion,2.801189909837074
+A,T0,train,lag_forward_roster_proportion,2.6394784355857746
+A,T0,train,lag_guard_salary_share,4.535224393354158
+A,T0,train,lag_forward_salary_share,4.233967537834127
+A,T1,train,lag_winning_percentage,1.5105736910496261
+A,T1,train,lag_payroll_ratio,24.14961261462783
+A,T1,train,lag_guard_roster_proportion,2.902123012813071
+A,T1,train,lag_forward_roster_proportion,2.7091632630688176
+A,T1,train,lag_guard_salary_share,4.621862513011121
+A,T1,train,lag_forward_salary_share,4.433019121791471
+A,T1,train,log_PR,23.45446231742655
+A,T2,train,lag_winning_percentage,2.199758394513724
+A,T2,train,lag_payroll_ratio,33.2392509080541
+A,T2,train,lag_guard_roster_proportion,138.85844952785817
+A,T2,train,lag_forward_roster_proportion,282.0443426585919
+A,T2,train,lag_guard_salary_share,77.12443118490896
+A,T2,train,lag_forward_salary_share,129.55155377402997
+A,T2,train,PR_squared,33.647047696838335
+A,T2,train,RC_G_squared,157.45096681361176
+A,T2,train,RC_F_squared,252.66980379046728
+A,T2,train,SS_G_squared,95.68974427312195
+A,T2,train,SS_F_squared,99.02881333553134
+A,T3,train,lag_winning_percentage,2.1330198655045587
+A,T3,train,lag_payroll_ratio,415.76273816315614
+A,T3,train,lag_guard_roster_proportion,372.1477736852534
+A,T3,train,lag_forward_roster_proportion,188.8512372885498
+A,T3,train,lag_guard_salary_share,292.98410638430175
+A,T3,train,lag_forward_salary_share,319.3508728830716
+A,T3,train,PR_times_RC_G,379.2519553038818
+A,T3,train,PR_times_RC_F,242.3251882796378
+A,T3,train,RC_G_times_RC_F,42.15113729841594
+A,T3,train,PR_times_SS_G,188.36539736624042
+A,T3,train,PR_times_SS_F,268.82318440833023
+A,T3,train,SS_G_times_SS_F,8.985345663655998
+A,T3,train,RC_G_times_SS_G,285.28561007539236
+A,T3,train,RC_F_times_SS_F,155.01763640331225
+A,T4,train,lag_winning_percentage,2.4518971055082286
+A,T4,train,lag_payroll_ratio,744.414613439677
+A,T4,train,lag_guard_roster_proportion,1708.793303667291
+A,T4,train,lag_forward_roster_proportion,1389.454111211196
+A,T4,train,lag_guard_salary_share,1996.7220858704889
+A,T4,train,lag_forward_salary_share,2162.6569861878033
+A,T4,train,PR_squared,70.21748341649644
+A,T4,train,RC_G_squared,796.8086082066608
+A,T4,train,RC_F_squared,650.8754083820729
+A,T4,train,SS_G_squared,650.0397814120352
+A,T4,train,SS_F_squared,675.1896574598447
+A,T4,train,PR_times_RC_G,574.0915673077725
+A,T4,train,PR_times_RC_F,428.1921931581592
+A,T4,train,RC_G_times_RC_F,224.0298249038699
+A,T4,train,PR_times_SS_G,254.21141461499326
+A,T4,train,PR_times_SS_F,440.0103701111193
+A,T4,train,SS_G_times_SS_F,191.97712861649705
+A,T4,train,RC_G_times_SS_G,554.8223965246776
+A,T4,train,RC_F_times_SS_F,326.6617587809892
+A,T5,train,lag_winning_percentage,1301.4953454350175
+A,T5,train,lag_payroll_ratio,1539.0645967114672
+A,T5,train,lag_guard_roster_proportion,2459.875104262725
+A,T5,train,lag_forward_roster_proportion,1796.354463176415
+A,T5,train,lag_guard_salary_share,3128.913971950218
+A,T5,train,lag_forward_salary_share,3861.375303863868
+A,T5,train,poly__lag_winning_percentage^2,166.52648786988394
+A,T5,train,poly__lag_winning_percentage lag_payroll_ratio,381.362409194897
+A,T5,train,poly__lag_winning_percentage lag_guard_roster_proportion,516.2173148897597
+A,T5,train,poly__lag_winning_percentage lag_forward_roster_proportion,461.9859664675093
+A,T5,train,poly__lag_winning_percentage lag_guard_salary_share,275.11516071244864
+A,T5,train,poly__lag_winning_percentage lag_forward_salary_share,467.71228648166294
+A,T5,train,poly__lag_payroll_ratio^2,249.25485729704934
+A,T5,train,poly__lag_payroll_ratio lag_guard_roster_proportion,777.9047605655404
+A,T5,train,poly__lag_payroll_ratio lag_forward_roster_proportion,564.3358888741367
+A,T5,train,poly__lag_payroll_ratio lag_guard_salary_share,683.5078771416946
+A,T5,train,poly__lag_payroll_ratio lag_forward_salary_share,849.9224192113169
+A,T5,train,poly__lag_guard_roster_proportion^2,2181.50296504923
+A,T5,train,poly__lag_guard_roster_proportion lag_forward_roster_proportion,770.6371023791186
+A,T5,train,poly__lag_guard_roster_proportion lag_guard_salary_share,5113.0018709280175
+A,T5,train,poly__lag_guard_roster_proportion lag_forward_salary_share,1611.52301831489
+A,T5,train,poly__lag_forward_roster_proportion^2,1107.9259405703635
+A,T5,train,poly__lag_forward_roster_proportion lag_guard_salary_share,1767.8257976834143
+A,T5,train,poly__lag_forward_roster_proportion lag_forward_salary_share,1920.0078766929341
+A,T5,train,poly__lag_guard_salary_share^2,2180.9423132728907
+A,T5,train,poly__lag_guard_salary_share lag_forward_salary_share,643.5602268508329
+A,T5,train,poly__lag_forward_salary_share^2,1637.1874036453542
+B,T0,train,lag_winning_percentage_difference,1.889523622301911
+B,T0,train,pregame_cumulative_wp_difference,3.5003773191475642
+B,T0,train,pregame_recent5_wp_difference,3.135127676762395
+B,T0,train,pregame_recent10_wp_difference,4.99582091189425
+B,T0,train,rest_days_difference,1.0016618983252263
+B,T0,train,home_no_current_season_history,7.755648492020703
+B,T0,train,away_no_current_season_history,7.757059536393604
+B,T0,train,lag_payroll_ratio_difference,1.4257416534202214
+B,T0,train,lag_guard_roster_proportion_difference,2.753001657729276
+B,T0,train,lag_forward_roster_proportion_difference,2.6533750836287515
+B,T0,train,lag_guard_salary_share_difference,4.445978149012785
+B,T0,train,lag_forward_salary_share_difference,4.242120820760708
+B,T1,train,lag_winning_percentage_difference,1.8917560958548028
+B,T1,train,pregame_cumulative_wp_difference,3.5222522490727
+B,T1,train,pregame_recent5_wp_difference,3.1359039485549864
+B,T1,train,pregame_recent10_wp_difference,5.005454088240048
+B,T1,train,rest_days_difference,1.0033234043692851
+B,T1,train,home_no_current_season_history,7.756196660306896
+B,T1,train,away_no_current_season_history,7.757236421805268
+B,T1,train,lag_payroll_ratio_difference,24.35880594785932
+B,T1,train,lag_guard_roster_proportion_difference,2.8350474213035115
+B,T1,train,lag_forward_roster_proportion_difference,2.7151236441059874
+B,T1,train,lag_guard_salary_share_difference,4.526544844247536
+B,T1,train,lag_forward_salary_share_difference,4.454615113547569
+B,T1,train,log_PR,23.62546243474704
+B,T2,train,lag_winning_percentage_difference,2.5331067194312404
+B,T2,train,pregame_cumulative_wp_difference,3.647616328623392
+B,T2,train,pregame_recent5_wp_difference,3.1370920437701084
+B,T2,train,pregame_recent10_wp_difference,5.063326511733379
+B,T2,train,rest_days_difference,1.0036277099363353
+B,T2,train,home_no_current_season_history,7.799012298309273
+B,T2,train,away_no_current_season_history,7.7935775307102855
+B,T2,train,lag_payroll_ratio_difference,33.69564563850108
+B,T2,train,lag_guard_roster_proportion_difference,141.66334395684322
+B,T2,train,lag_forward_roster_proportion_difference,292.42592672128563
+B,T2,train,lag_guard_salary_share_difference,78.99721798605472
+B,T2,train,lag_forward_salary_share_difference,133.7152887866363
+B,T2,train,PR_squared,34.14137889035669
+B,T2,train,RC_G_squared,160.22244898861604
+B,T2,train,RC_F_squared,261.68131256025805
+B,T2,train,SS_G_squared,98.55009339834506
+B,T2,train,SS_F_squared,102.2619268580813
+B,T3,train,lag_winning_percentage_difference,2.4184471599835873
+B,T3,train,pregame_cumulative_wp_difference,3.62290261075511
+B,T3,train,pregame_recent5_wp_difference,3.137162428633757
+B,T3,train,pregame_recent10_wp_difference,5.0505999990380746
+B,T3,train,rest_days_difference,1.0037203586462913
+B,T3,train,home_no_current_season_history,7.802306121937308
+B,T3,train,away_no_current_season_history,7.797378412592497
+B,T3,train,lag_payroll_ratio_difference,420.23942020004824
+B,T3,train,lag_guard_roster_proportion_difference,366.0405411606785
+B,T3,train,lag_forward_roster_proportion_difference,188.13675813755822
+B,T3,train,lag_guard_salary_share_difference,287.8084896408767
+B,T3,train,lag_forward_salary_share_difference,320.26565198625724
+B,T3,train,PR_times_RC_G,384.5152081418249
+B,T3,train,PR_times_RC_F,250.30432300712448
+B,T3,train,RC_G_times_RC_F,42.229563291878165
+B,T3,train,PR_times_SS_G,190.9104316638141
+B,T3,train,PR_times_SS_F,265.839966587998
+B,T3,train,SS_G_times_SS_F,9.099905944865982
+B,T3,train,RC_G_times_SS_G,280.9927411175776
+B,T3,train,RC_F_times_SS_F,160.6952389566844
+B,T4,train,lag_winning_percentage_difference,2.795620181337709
+B,T4,train,pregame_cumulative_wp_difference,3.8348210544122474
+B,T4,train,pregame_recent5_wp_difference,3.143703358583544
+B,T4,train,pregame_recent10_wp_difference,5.1498907598888195
+B,T4,train,rest_days_difference,1.005566672359241
+B,T4,train,home_no_current_season_history,7.834164374539105
+B,T4,train,away_no_current_season_history,7.825567506075691
+B,T4,train,lag_payroll_ratio_difference,747.4471852784166
+B,T4,train,lag_guard_roster_proportion_difference,1730.4727303057664
+B,T4,train,lag_forward_roster_proportion_difference,1405.1456125367363
+B,T4,train,lag_guard_salary_share_difference,1957.830478198707
+B,T4,train,lag_forward_salary_share_difference,2182.059298681108
+B,T4,train,PR_squared,71.19779076108333
+B,T4,train,RC_G_squared,800.297332480908
+B,T4,train,RC_F_squared,669.04087994862
+B,T4,train,SS_G_squared,632.3372567555614
+B,T4,train,SS_F_squared,694.527010055304
+B,T4,train,PR_times_RC_G,583.0516528860088
+B,T4,train,PR_times_RC_F,434.9148250715544
+B,T4,train,RC_G_times_RC_F,229.33370288178062
+B,T4,train,PR_times_SS_G,258.98118456494075
+B,T4,train,PR_times_SS_F,440.96035735624014
+B,T4,train,SS_G_times_SS_F,194.49936625936203
+B,T4,train,RC_G_times_SS_G,548.4559652491295
+B,T4,train,RC_F_times_SS_F,341.32628860169586
+B,T5,train,lag_winning_percentage_difference,1.9587112324011142
+B,T5,train,pregame_cumulative_wp_difference,3.7153012508986434
+B,T5,train,pregame_recent5_wp_difference,3.315956027965041
+B,T5,train,pregame_recent10_wp_difference,5.295376116583704
+B,T5,train,rest_days_difference,1.0803430886211487
+B,T5,train,home_no_current_season_history,7.8228191494617105
+B,T5,train,away_no_current_season_history,7.821642728414869
+B,T5,train,lag_payroll_ratio_difference,1.489736725520056
+B,T5,train,lag_guard_roster_proportion_difference,2.8811089700824466
+B,T5,train,lag_forward_roster_proportion_difference,2.7555148867817976
+B,T5,train,lag_guard_salary_share_difference,4.5527390272615
+B,T5,train,lag_forward_salary_share_difference,4.396253406791037
+B,T5,train,poly__lag_winning_percentage_difference^2,3.3779701383366207
+B,T5,train,poly__lag_winning_percentage_difference pregame_cumulative_wp_difference,8.75539959961246
+B,T5,train,poly__lag_winning_percentage_difference pregame_recent5_wp_difference,6.056493667939728
+B,T5,train,poly__lag_winning_percentage_difference pregame_recent10_wp_difference,9.85998239676627
+B,T5,train,poly__lag_winning_percentage_difference rest_days_difference,2.1929976050386877
+B,T5,train,poly__lag_winning_percentage_difference lag_payroll_ratio_difference,4.499224174691089
+B,T5,train,poly__lag_winning_percentage_difference lag_guard_roster_proportion_difference,5.580824152816204
+B,T5,train,poly__lag_winning_percentage_difference lag_forward_roster_proportion_difference,4.543295285189596
+B,T5,train,poly__lag_winning_percentage_difference lag_guard_salary_share_difference,10.87365274070252
+B,T5,train,poly__lag_winning_percentage_difference lag_forward_salary_share_difference,10.259171542861399
+B,T5,train,poly__pregame_cumulative_wp_difference^2,33.273258259543944
+B,T5,train,poly__pregame_cumulative_wp_difference pregame_recent5_wp_difference,28.419521205401182
+B,T5,train,poly__pregame_cumulative_wp_difference pregame_recent10_wp_difference,76.82549028359642
+B,T5,train,poly__pregame_cumulative_wp_difference rest_days_difference,3.558207104117337
+B,T5,train,poly__pregame_cumulative_wp_difference lag_payroll_ratio_difference,5.828608748193253
+B,T5,train,poly__pregame_cumulative_wp_difference lag_guard_roster_proportion_difference,10.179964267055588
+B,T5,train,poly__pregame_cumulative_wp_difference lag_forward_roster_proportion_difference,9.717567598212758
+B,T5,train,poly__pregame_cumulative_wp_difference lag_guard_salary_share_difference,17.773311065181282
+B,T5,train,poly__pregame_cumulative_wp_difference lag_forward_salary_share_difference,16.407292992884642
+B,T5,train,poly__pregame_recent5_wp_difference^2,8.45611962713923
+B,T5,train,poly__pregame_recent5_wp_difference pregame_recent10_wp_difference,40.940895439284084
+B,T5,train,poly__pregame_recent5_wp_difference rest_days_difference,3.3906189133829367
+B,T5,train,poly__pregame_recent5_wp_difference lag_payroll_ratio_difference,4.854826362785716
+B,T5,train,poly__pregame_recent5_wp_difference lag_guard_roster_proportion_difference,8.512625658931869
+B,T5,train,poly__pregame_recent5_wp_difference lag_forward_roster_proportion_difference,7.990173351731133
+B,T5,train,poly__pregame_recent5_wp_difference lag_guard_salary_share_difference,15.2042171271587
+B,T5,train,poly__pregame_recent5_wp_difference lag_forward_salary_share_difference,13.92623697582217
+B,T5,train,poly__pregame_recent10_wp_difference^2,26.945958569476332
+B,T5,train,poly__pregame_recent10_wp_difference rest_days_difference,4.735828842079315
+B,T5,train,poly__pregame_recent10_wp_difference lag_payroll_ratio_difference,8.006415548147324
+B,T5,train,poly__pregame_recent10_wp_difference lag_guard_roster_proportion_difference,13.537487665912682
+B,T5,train,poly__pregame_recent10_wp_difference lag_forward_roster_proportion_difference,12.713117247962272
+B,T5,train,poly__pregame_recent10_wp_difference lag_guard_salary_share_difference,24.020727007548526
+B,T5,train,poly__pregame_recent10_wp_difference lag_forward_salary_share_difference,21.9878953650342
+B,T5,train,poly__rest_days_difference^2,1.1595155731356108
+B,T5,train,poly__rest_days_difference lag_payroll_ratio_difference,1.6681704073182386
+B,T5,train,poly__rest_days_difference lag_guard_roster_proportion_difference,2.5428597267137794
+B,T5,train,poly__rest_days_difference lag_forward_roster_proportion_difference,2.7161682691889544
+B,T5,train,poly__rest_days_difference lag_guard_salary_share_difference,4.79175616775891
+B,T5,train,poly__rest_days_difference lag_forward_salary_share_difference,5.215171662433614
+B,T5,train,poly__lag_payroll_ratio_difference^2,2.8824507563454
+B,T5,train,poly__lag_payroll_ratio_difference lag_guard_roster_proportion_difference,4.294175619842612
+B,T5,train,poly__lag_payroll_ratio_difference lag_forward_roster_proportion_difference,3.8948542442662917
+B,T5,train,poly__lag_payroll_ratio_difference lag_guard_salary_share_difference,6.629216664927352
+B,T5,train,poly__lag_payroll_ratio_difference lag_forward_salary_share_difference,6.957127043155477
+B,T5,train,poly__lag_guard_roster_proportion_difference^2,13.52924198656009
+B,T5,train,poly__lag_guard_roster_proportion_difference lag_forward_roster_proportion_difference,26.290861142098613
+B,T5,train,poly__lag_guard_roster_proportion_difference lag_guard_salary_share_difference,35.942039798950404
+B,T5,train,poly__lag_guard_roster_proportion_difference lag_forward_salary_share_difference,24.717274032222942
+B,T5,train,poly__lag_forward_roster_proportion_difference^2,8.324740298368145
+B,T5,train,poly__lag_forward_roster_proportion_difference lag_guard_salary_share_difference,20.88896406544683
+B,T5,train,poly__lag_forward_roster_proportion_difference lag_forward_salary_share_difference,18.250949589972045
+B,T5,train,poly__lag_guard_salary_share_difference^2,22.813540736075122
+B,T5,train,poly__lag_guard_salary_share_difference lag_forward_salary_share_difference,57.84396629965258
+B,T5,train,poly__lag_forward_salary_share_difference^2,18.988591588413197

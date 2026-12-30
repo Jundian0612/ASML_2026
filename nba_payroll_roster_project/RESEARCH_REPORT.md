@@ -1,6 +1,6 @@
-# Predicting NBA Team Performance Using Payroll and Roster Composition: A Statistical Machine Learning Approach
+# Team Payroll and Roster Position Composition: Incremental Predictive Value for NBA Winning Outcomes
 
-利用球隊薪資與陣容組成預測 NBA 球隊表現：統計機器學習方法
+球隊薪資與陣容位置組成：對 NBA 勝負結果的增量預測價值
 
 ## Abstract
 
@@ -17,6 +17,8 @@
 薪資集中度效果較小且不穩，Retention 未改善共同基準。研究定位為 **Retrospective Out-of-sample Prediction**，不宣稱已驗證真實歷史部署或因果效果。
 
 Experiment C 進一步以既有凍結 F7 模型執行 **Post-test Exploratory Model-based Scenario Analysis**：固定薪資、歷史戰績與其他輸入，只沿合法 G/F/C 組成替換路徑改變陣容。主 Reference 下，OLS 的 +5 pp Forward→Guard 反應為 +1.930291 個勝率百分點，RF／XGBoost 的平衡 cohort 平均反應僅 +0.303701／+0.025882 pp。此為條件模型反應，不是新的預測性能驗證、因果效果或真實最佳陣容。
+
+另以獨立的 **Post-test Exploratory Feature Transformation Experiment** 比較 T0–T5、固定與有限同預算調參，以及 Historical Controls。Frozen OLS 的 T1 Log Transformation 將 Test RMSE 由 0.134273 降至 0.133122；Frozen LDA 的 T1 將 Log Loss 由 0.628417 降至 0.628042，仍未優於各自 F0。完整二階展開有 Overfitting 警訊，Regularization 可部分緩和；時間順序 Learning Curves 不足以確認樣本數為複雜模型表現較差的主要原因。所有新增比較沿用已查看的年度，不構成新的獨立 Confirmatory Testing。
 
 ## Contents
 
@@ -35,6 +37,7 @@ Experiment C 進一步以既有凍結 F7 模型執行 **Post-test Exploratory Mo
   - [5.5 Injury and Player Availability](#55-injury-and-player-availability)
   - [5.6 Extended Experimental Results](#56-extended-experimental-results)
   - [5.7 Experiment C — Roster Composition Scenario Analysis](#57-experiment-c--roster-composition-scenario-analysis)
+  - [5.8 Feature Transformation and Learning Curve Analysis](#58-feature-transformation-and-learning-curve-analysis)
 - [Chapter 6. Literature Review and Comparative Evaluation](#chapter-6-literature-review-and-comparative-evaluation)
 - [Chapter 7. Discussion and Research Limitations](#chapter-7-discussion-and-research-limitations)
 - [Chapter 8. Conclusions](#chapter-8-conclusions)
@@ -1338,6 +1341,61 @@ $$
 
 完整方法見 [Experiment C Report](results/roster_scenario_analysis_20261214_v2/ROSTER_SCENARIO_ANALYSIS.md)，每張圖的實際解釋與PNG/PDF見 [Figure Index](results/roster_scenario_analysis_20261214_v2/FIGURE_INDEX.md)，可直接引用的研究成果見 [Research Handoff](EXPERIMENT_C_PRESENTATION_HANDOFF.md)。
 
+
+### 5.8 Feature Transformation and Learning Curve Analysis
+
+#### 5.8.1 Research Question and Controlled Design
+
+本延伸問題是：保留原 F7 與 Historical Performance 後，有限的薪資／陣容非線性轉換是否改善預測，以及較高複雜度是否穩定泛化？這不是新增正式主模型，也不是用 Test 重新選模。資料、Target、年度切分與原 A/B 相同；Frozen Stage 保留原 F7 Hyperparameters，Tuned Stage 在同一模型家族的各 T 使用完全相同有限 Grid，依 Validation RMSE／Log Loss 選擇。SVM 保留時間順序校準，Imputation／Scaling 只 fit 當階段 Training／Development。完整方法與 320 組結果見 [獨立實驗報告](experiments/feature_transformation_20261225_v1/FEATURE_TRANSFORMATION_REPORT.md)、[RQ1–RQ10](experiments/feature_transformation_20261225_v1/RQ_ANSWERS.md) 及 [Protocol](experiments/feature_transformation_20261225_v1/configs/predeclared_protocol.json)。
+
+| Transformation | Added terms over original F7 | A columns | B columns |
+|---|---|---:|---:|
+| T0 | None | 6 | 12 |
+| T1 | Log payroll ratio | 7 | 13 |
+| T2 | Five financial/composition squares | 11 | 17 |
+| T3 | Eight selected financial/composition interactions | 14 | 20 |
+| T4 | T2 and T3 terms | 19 | 25 |
+| T5 | All second-order continuous-input monomials | 27 | 67 |
+
+A 的 T1 新增 $`\log(PR)`$；B 的 T1 新增 $`\log(PR_H)-\log(PR_A)`$，不是對可能為負的 Difference 直接取 Log。B 的 T1–T4 先在各隊原始欄位做轉換再取 Home−Away；T5 則對模型原有 10 個連續輸入（包含差值）作二階展開，保留兩個 Binary Flags，不平方 Flags、不加入額外 Intercept。確切欄位見 [Feature Definitions](experiments/feature_transformation_20261225_v1/configs/feature_definitions.json)。轉換產生的 NA 保留到 fit-only Median Imputation，不將 Unknown Salary 改為 0。
+
+#### 5.8.2 Matched Results and Selection Boundaries
+
+下表均為各自 Stage／同模型 T0 對照；正向 Improvement 定義為 Baseline Loss − Extended Loss。原 CSV 若記錄 Extended − Baseline 的 Delta，改善方向相反，不可混用。來源：[Validation-selected comparison](experiments/feature_transformation_20261225_v1/results/validation_selected_model_comparison.csv)、[完整結果](experiments/feature_transformation_20261225_v1/results/all_selected_train_validation_test_results.csv)。
+
+| Stage / Model | Validation-selected T | T0 Validation | Selected Validation | T0 Test | Selected Test | Positive Test Improvement |
+|---|---|---:|---:|---:|---:|---:|
+| Frozen / OLS, RMSE | T1 | 0.126179 | 0.125119 | 0.134273 | 0.133122 | 0.001152 |
+| Frozen / Logistic, Log Loss | T1 | 0.630119 | 0.629465 | 0.628584 | 0.627791 | 0.000792 |
+| Frozen / LDA, Log Loss | T1 | 0.629941 | 0.629910 | 0.628417 | 0.628042 | 0.000375 |
+| Tuned / LDA, Log Loss | T2 | 0.629529 | 0.629233 | 0.627820 | 0.627179 | 0.000641 |
+
+Tuned LDA 的 T0 也已重新依有限 Grid 選擇，不等同 Frozen LDA T0；不得跨 Stage 歸因於 Transformation。Frozen／Tuned OLS 都在 Validation 選 T1；雖 OLS/T4 的觀測 Test RMSE 為 0.120066，其 Validation RMSE 為 0.167000，不能根據較低 Test 改選。所有正式主模型及 Chapter 4 結果不變。
+
+在 Validation 選非 T0 的家族中，Test 改善比例為 Frozen A 2/5、Tuned A 3/6、Frozen B 2/4、Tuned B 3/5；這不是獨立顯著性檢定。RF／XGBoost Regressor 在兩階段均選 T5，但 Test 都比各自 T0 差。對非線性薪資與陣容增量，不存在跨家族、年度與控制組的一致正向證據。H0–H7 的 [Historical Controls](experiments/feature_transformation_20261225_v1/results/historical_baseline_control.csv) 另檢查歷史平方；部分僅在 Test 改善而未獲 Validation 支持，不能宣稱穩定增量。
+
+![Frozen regression transformation comparison](experiments/feature_transformation_20261225_v1/figures/frozen_A_original_transformed_and_complexity.png)
+
+圖中同一模型的原 F7、Validation 所選轉換與完整二階展開分開比較；跨模型名次不直接代表 Feature Effect。
+
+![Tuned classification transformation comparison](experiments/feature_transformation_20261225_v1/figures/tuned_B_original_transformed_and_complexity.png)
+
+#### 5.8.3 Complexity, Regularization and Numerical Diagnostics
+
+OLS/T0 Training／Validation／Test RMSE 為 0.099960／0.126179／0.134273，T5 為 0.078593／0.180174／0.145450。Training 改善、Validation 與 Test 惡化符合 Overfitting 警訊；不是所有 Polynomial 模型必然較差。Tuned Ridge/T5 的 $`\alpha=10`$ 將三者改為 0.098677／0.127401／0.131808，可部分緩和，但其 Validation 仍不如 T1。B 的所有九個家族在兩個 Stage 的 T5 Test Log Loss 均比各自 T0 差。矩陣滿秩不代表估計穩定；A T5 只有 60 筆 Training 與 27 個欄位。QDA/T5 通過數值 Gate，但泛化較差，不能稱為訓練失敗。
+
+276 列有限調參候選保留所有結果；其中一個 Lasso/T5 候選未收斂並排除選擇，未擴增搜尋或修改迭代以追分。96 Frozen、96 Tuned 與 128 Controls 共 320 組選定／控制結果完成。T0 的 16 家族與原研究核心指標在 $`10^{-10}`$ 容許誤差內吻合；先前保存的逐筆預測已獨立重算 1,860 個 Test Metric Cells。本次公開整理不重訓或改變原 CSV。
+
+#### 5.8.4 Chronological Learning Curves and Response Curves
+
+A 僅以完整歷史年度累積 Training N=30、60 兩點；RF/T0 Validation RMSE 由 0.132405 變成 0.132853，並未改善。B 的 Training 前綴為 533／1,230／1,779／2,460，亦非單調。樣本量與時期／球隊組成同時改變，且 Validation 已用於模型選擇；因此不能識別小樣本是複雜模型較差的主要原因，也不能外推更多資料一定改善。來源：[Learning Diagnostics](experiments/feature_transformation_20261225_v1/results/learning_curves.csv)。
+
+![Chronological learning curves](experiments/feature_transformation_20261225_v1/figures/chronological_learning_curves.png)
+
+![Nonlinear prediction relationships](experiments/feature_transformation_20261225_v1/figures/nonlinear_prediction_relationships.png)
+
+Response Curves 僅使用 Training-fit 模型與 Training Reference／Support；Roster 沿 Guard↔Forward 路徑保持 Center 與總和 1。此處與 Experiment C 同樣只是模型敏感度，不是因果效果或真實最佳陣容。全部 14 張圖見 [Figure Index](experiments/feature_transformation_20261225_v1/figures/figure_index.csv)。公開包僅包含合法自有程式、Aggregate Results、設定與 PNG；逐筆 Predictions、Grid、Models 與 Machine-specific Manifests 不公開。
+
 <a name="literature-and-external-analytics"></a>
 <a name="critical-literature-review-and-comparative-evaluation--documentation-amendment"></a>
 
@@ -1524,6 +1582,10 @@ Experiment C 將「Feature加入後Loss有無改善」與「固定模型改輸�
 
 12. **Scenario Support and Feasibility:** Composition Hull與NN門檻僅為Development資料支持診斷，不保證合約、能力、輪替或NBA簽約可行；Model Spread不是CI，Minutes規格未控制Payroll。
 
+#### 7.4.1 Feature Transformation Interpretation
+
+有限 Log Transformation 的小幅改善不是一般性非線性優勢。OLS／LDA 的原 F0 Test Loss 仍低於 Validation 所選轉換；完整二階展開會提高 Variance，Regularization 可以緩和但不是保證。這項證據補充 Chapter 6 的 Model Complexity／Validation Protocol 比較，不能以不同 Dataset 的文獻 Accuracy 排名本研究，也不宣稱首創性。時間順序 Learning Curves 同時改變資料時期與 N，尚不足以將 Ensemble 表現歸因於小樣本。
+
 ### 7.5 Future Work
 
 合理的後續方向是事前規劃未見賽季與 Rolling Evaluation、保存 Publication Vintages、驗證 Game-date Membership，再視合法資料可得性研究 Quality-weighted Availability 與 Pairwise Shared Success。Dependence-aware Uncertainty、完整分布預測及同場外部機率比較也仍不足。這些是尚待解決的研究缺口，不是本研究已完成的分析，也不保證更多模型能逆轉目前負結果。
@@ -1553,6 +1615,8 @@ Experiment C 將「Feature加入後Loss有無改善」與「固定模型改輸�
 
 <a name="chapter-16-asml-course-and-eslii-integration"></a>
 <a name="official-article-links-and-reading-boundaries"></a>
+
+Feature Transformation 的最終答案是：部分簡單模型在有限轉換後有小幅觀測改善，但金融與陣容資訊仍未呈現穩定增量；完整 Polynomial 可能 Overfit，Regularization 僅部分緩和。Learning Curves 無法證明小樣本是主因。這些結果保留負面證據，不更換原 A/B 主模型、不追加獨立 Confirmatory Testing 的主張。
 
 ## Appendix A. ASML Course and ESLII Integration
 

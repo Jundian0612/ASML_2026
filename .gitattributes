@@ -21,3 +21,10 @@ nba_payroll_roster_project/results/extension_completion_20261212_v2/figures/** -
 nba_payroll_roster_project/docs/critical_review_20261212_v1/** -text
 nba_payroll_roster_project/results/roster_scenario_analysis_20261214_v2/** -text
 nba_payroll_roster_project/EXPERIMENT_C_PRESENTATION_HANDOFF.md -text
+
+nba_payroll_roster_project/experiments/feature_transformation_20261225_v1/** -text
+nba_payroll_roster_project/scripts/verify_public_release.py -text
+nba_payroll_roster_project/data/processed/README.md -text
+nba_payroll_roster_project/docs/DATA_SOURCES.md -text
+nba_payroll_roster_project/figures/README.md -text
+nba_payroll_roster_project/figures/**/README.md -text
